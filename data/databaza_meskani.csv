@@ -108859,3 +108859,32 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-11-28 19:37:53;2026-11-28;19;Saturday;mešká 15-29 minút;11;8.94 %;8
 2026-11-28 19:37:53;2026-11-28;19;Saturday;mešká 30-59 minút;2;1.63 %;1
 2026-11-28 19:37:53;2026-11-28;19;Saturday;mešká 60 a viac minút;4;3.25 %;3
+2026-11-28 19:47:53;2026-11-28;19;Saturday;Ex 610 TATRAN;Bratislava hlavná stanica;v cieli meškal 11 min.;11
+2026-11-28 19:47:53;2026-11-28;19;Saturday;Ex 621 TATRAN;Košice;v cieli meškal 5 min.;5
+2026-11-28 19:47:53;2026-11-28;19;Saturday;Ex 618 TATRAN;Bratislava hlavná stanica;v cieli meškal 6 min.;6
+2026-11-28 19:47:53;2026-11-28;19;Saturday;Ex 614 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-11-28 19:47:53;2026-11-28;19;Saturday;Ex 620 TATRAN;Leopoldov;mešká 51 min.;51
+2026-11-28 19:47:53;2026-11-28;19;Saturday;EC 189 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 367 minút= 6 hod, 7 min.;727
+2026-11-28 19:47:53;2026-11-28;19;Saturday;EC 191 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 247 minút= 4 hod, 7 min.;487
+2026-11-28 19:47:53;2026-11-28;19;Saturday;EC 193 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 127 minút= 2 hod, 7 min.;247
+2026-11-28 19:47:53;2026-11-28;19;Saturday;REx 1928smer Košice;Čeľovceodišiel pred 8 min.;+ 81 minút= 1 hod, 21 min.;141
+2026-11-28 19:47:53;2026-11-28;19;Saturday;Ex 620 TATRANsmer Bratislava hlavná stanica;Leopoldovprišiel teraz;+ 51 minút;51
+2026-11-28 19:47:53;2026-11-28;19;Saturday;RJ 1011 REGIOJETsmer Košice;Čadcapred 8 min.;+ 44 minút;44
+2026-11-28 19:47:53;2026-11-28;19;Saturday;Ex 624 TATRANsmer Bratislava hlavná stanica;Potok odb.prešiel stanicou teraz;+ 29 minút;29
+2026-11-28 19:47:53;2026-11-28;19;Saturday;R 844 URPÍNsmer Bratislava hlavná stanica;Hliník nad Hronomprešiel stanicou teraz;+ 24 minút;24
+2026-11-28 19:47:53;2026-11-28;19;Saturday;EC 281 METROPOLITANsmer Štúrovo št. hr. - Budapest-Nyugati;Štúrovo tranzitná skupinaprešiel stanicou pred 5 min.;+ 21 minút;21
+2026-11-28 19:47:53;2026-11-28;19;Saturday;Os 6228smer Zvolen osobná stanica;Zvolen osobná stanicaprišiel teraz;v cieli+ 20 minút;20
+2026-11-28 19:47:53;2026-11-28;19;Saturday;Os 8532smer Prešov;Veľký Horešodišiel pred 7 min.;+ 20 minút;20
+2026-11-28 19:47:53;2026-11-28;19;Saturday;Os 7529smer Prievidza;Sklené pri Handlovejodišiel pred 9 min.;+ 19 minút;19
+2026-11-28 19:47:53;2026-11-28;19;Saturday;Os 6131smer Zvolen osobná stanica;Kremnické Baneodišiel pred 7 min.;+ 19 minút;19
+2026-11-28 19:47:53;2026-11-28;19;Saturday;Os 8929smer Medzilaborce mesto;Radvaň nad Laborcomodišiel pred 2 min.;+ 18 minút;18
+2026-11-28 19:47:53;2026-11-28;19;Saturday;Os 4730smer Bratislava hlavná stanica;Senecodišiel pred 4 min.;+ 18 minút;18
+2026-11-28 19:47:53;2026-11-28;19;Saturday;Os 3932smer Skalité;Ľubochňaodišiel pred 2 min.;+ 16 minút;16
+2026-11-28 19:47:53;2026-11-28;19;Saturday;EN 442 SLOVAKIAsmer Čadca št. hr. - Praha jih;Humennéteraz;+ 16 minút;16
+2026-11-28 19:47:53;2026-11-28;19;Saturday;R 922 GEMERANsmer Zvolen osobná stanica;Fiľakovo St. 3prešiel stanicou pred 2 min.;+ 15 minút;15
+2026-11-28 19:47:53;2026-11-28;19;Saturday;RJ 1223 REGIOJETsmer Košice;Slovenské Nové Mestoprešiel stanicou pred 7 min.;+ 15 minút;15
+2026-11-28 19:47:53;2026-11-28;19;Saturday;mešká do 5 minút;72;57.60 %;57
+2026-11-28 19:47:53;2026-11-28;19;Saturday;mešká 5-14 minút;34;27.20 %;27
+2026-11-28 19:47:53;2026-11-28;19;Saturday;mešká 15-29 minút;13;10.40 %;10
+2026-11-28 19:47:53;2026-11-28;19;Saturday;mešká 30-59 minút;2;1.60 %;1
+2026-11-28 19:47:53;2026-11-28;19;Saturday;mešká 60 a viac minút;4;3.20 %;3
