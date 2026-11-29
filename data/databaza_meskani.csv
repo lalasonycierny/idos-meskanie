@@ -110308,3 +110308,19 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-11-29 07:37:52;2026-11-29;7;Sunday;mešká 15-29 minút;4;3.33 %;3
 2026-11-29 07:37:52;2026-11-29;7;Sunday;mešká 30-59 minút;2;1.67 %;1
 2026-11-29 07:37:52;2026-11-29;7;Sunday;mešká 60 a viac minút;1;0.83 %;0
+2026-11-29 07:47:53;2026-11-29;7;Sunday;Ex 610 TATRAN;Bratislava hlavná stanica;v cieli meškal 11 min.;11
+2026-11-29 07:47:53;2026-11-29;7;Sunday;Ex 621 TATRAN;Košice;v cieli meškal 5 min.;5
+2026-11-29 07:47:53;2026-11-29;7;Sunday;Ex 618 TATRAN;Bratislava hlavná stanica;v cieli meškal 6 min.;6
+2026-11-29 07:47:53;2026-11-29;7;Sunday;Ex 614 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-11-29 07:47:53;2026-11-29;7;Sunday;Ex 620 TATRAN;Bratislava hlavná stanica;v cieli meškal 53 min.;53
+2026-11-29 07:47:53;2026-11-29;7;Sunday;RJ 1021 REGIOJETsmer Košice;Krompachyprešiel stanicou pred 3 min.;+ 129 minút= 2 hod, 9 min.;249
+2026-11-29 07:47:53;2026-11-29;7;Sunday;REx 7705smer Bratislava-Petržalka;Bratislava-Petržalkateraz;+ 66 minút= 1 hod, 6 min.;126
+2026-11-29 07:47:53;2026-11-29;7;Sunday;RJ 1008 REGIOJETsmer Čadca št. hr. - Praha-Malešice;Krásno nad Kysucouprešiel stanicou pred 2 min.;+ 37 minút;37
+2026-11-29 07:47:53;2026-11-29;7;Sunday;Ex 502 KRIVÁŇsmer Bratislava hlavná stanica;Liptovský Hrádokprešiel stanicou teraz;+ 21 minút;21
+2026-11-29 07:47:53;2026-11-29;7;Sunday;Os 7807smer Košice;Markušovceodišiel pred 6 min.;+ 19 minút;19
+2026-11-29 07:47:53;2026-11-29;7;Sunday;Os 7802smer Svit;Poprad-Tatryodišiel pred 9 min.;+ 16 minút;16
+2026-11-29 07:47:53;2026-11-29;7;Sunday;mešká do 5 minút;89;78.76 %;78
+2026-11-29 07:47:53;2026-11-29;7;Sunday;mešká 5-14 minút;18;15.93 %;15
+2026-11-29 07:47:53;2026-11-29;7;Sunday;mešká 15-29 minút;3;2.65 %;2
+2026-11-29 07:47:53;2026-11-29;7;Sunday;mešká 30-59 minút;1;0.88 %;0
+2026-11-29 07:47:53;2026-11-29;7;Sunday;mešká 60 a viac minút;2;1.77 %;1
