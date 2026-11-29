@@ -111049,3 +111049,40 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-11-29 12:17:53;2026-11-29;12;Sunday;mešká 15-29 minút;17;13.28 %;13
 2026-11-29 12:17:53;2026-11-29;12;Sunday;mešká 30-59 minút;5;3.91 %;3
 2026-11-29 12:17:53;2026-11-29;12;Sunday;mešká 60 a viac minút;4;3.13 %;3
+2026-11-29 12:27:54;2026-11-29;12;Sunday;Ex 610 TATRAN;Vrútky;mešká 18 min.;18
+2026-11-29 12:27:54;2026-11-29;12;Sunday;Ex 621 TATRAN;Košice;v cieli meškal 5 min.;5
+2026-11-29 12:27:54;2026-11-29;12;Sunday;Ex 618 TATRAN;Bratislava hlavná stanica;v cieli meškal 6 min.;6
+2026-11-29 12:27:54;2026-11-29;12;Sunday;Ex 614 TATRAN;Vydrník;mešká 10 min.;10
+2026-11-29 12:27:54;2026-11-29;12;Sunday;Ex 620 TATRAN;Bratislava hlavná stanica;v cieli meškal 53 min.;53
+2026-11-29 12:27:54;2026-11-29;12;Sunday;RJ 1222 REGIOJETsmer Čierna nad Tisou št. hr.;Čierna nad Tisouteraz;+ 184 minút= 3 hod, 4 min.;364
+2026-11-29 12:27:54;2026-11-29;12;Sunday;RJ 1012 REGIOJETsmer Čadca št. hr. - Praha-Malešice;Vrútky nákladná stanicaprešiel stanicou teraz;+ 108 minút= 1 hod, 48 min.;168
+2026-11-29 12:27:54;2026-11-29;12;Sunday;Os 7815smer Košice;Markušovceodišiel pred 2 min.;+ 65 minút= 1 hod, 5 min.;125
+2026-11-29 12:27:54;2026-11-29;12;Sunday;SC 241 PENDOLINO KOŠIČANsmer Košice;Ľubochňaprešiel stanicou pred 3 min.;+ 64 minút= 1 hod, 4 min.;124
+2026-11-29 12:27:54;2026-11-29;12;Sunday;Os 7810smer Svit;Svitteraz;v cieli+ 59 minút;59
+2026-11-29 12:27:54;2026-11-29;12;Sunday;R 961smer Košice;Slovenské Nové Mestoodišiel pred 3 min.;+ 56 minút;56
+2026-11-29 12:27:54;2026-11-29;12;Sunday;Ex 604 TATRANsmer Bratislava hlavná stanica;Odb. Vinohradyprešiel stanicou teraz;+ 50 minút;50
+2026-11-29 12:27:54;2026-11-29;12;Sunday;Ex 612 TATRANsmer Bratislava hlavná stanica;Poprad-Tatryodišiel teraz;+ 49 minút;49
+2026-11-29 12:27:54;2026-11-29;12;Sunday;R 10717 POVAŽANsmer Žilina;Bratislava-Račaodišiel teraz;+ 31 minút;31
+2026-11-29 12:27:54;2026-11-29;12;Sunday;Os 7814smer Svit;Výh. Ružínprešiel stanicou teraz;+ 30 minút;30
+2026-11-29 12:27:54;2026-11-29;12;Sunday;R 916 GEMERANsmer Zvolen osobná stanica;Hrhovprešiel stanicou teraz;+ 27 minút;27
+2026-11-29 12:27:54;2026-11-29;12;Sunday;Os 3916smer Skalité;Vrútkyodišiel pred 4 min.;+ 27 minút;27
+2026-11-29 12:27:54;2026-11-29;12;Sunday;Os 8513smer Čierna nad Tisou;Michaľanyteraz;+ 26 minút;26
+2026-11-29 12:27:54;2026-11-29;12;Sunday;R 914 GEMERANsmer Zvolen osobná stanica;Lovinobaňaprešiel stanicou pred 5 min.;+ 26 minút;26
+2026-11-29 12:27:54;2026-11-29;12;Sunday;Os 8816smer Košice;Michaľanyodišiel pred 4 min.;+ 22 minút;22
+2026-11-29 12:27:54;2026-11-29;12;Sunday;Os 9017smer Trebišov;Michaľanyodišiel teraz;+ 22 minút;22
+2026-11-29 12:27:54;2026-11-29;12;Sunday;REx 1783smer Margecany;Margecanyprišiel pred 11 min.;v cieli+ 22 minút;22
+2026-11-29 12:27:54;2026-11-29;12;Sunday;REx 1784smer Banská Bystrica;Margecanypred 6 min.;+ 22 minút;22
+2026-11-29 12:27:54;2026-11-29;12;Sunday;Os 2015smer Bratislava hlavná stanica;Bratislava hlavná stanicaprišiel pred 14 min.;v cieli+ 21 minút;21
+2026-11-29 12:27:54;2026-11-29;12;Sunday;REx 1782smer Banská Bystrica;Červená Skalaprišiel teraz;+ 20 minút;20
+2026-11-29 12:27:54;2026-11-29;12;Sunday;REx 1785smer Margecany;Červená Skalateraz;+ 20 minút;20
+2026-11-29 12:27:54;2026-11-29;12;Sunday;REx 1954smer Lipany;Drienovská Nová Vesprišiel teraz;+ 18 minút;18
+2026-11-29 12:27:54;2026-11-29;12;Sunday;R 962 ZAKARPATIAsmer Čierna nad Tisou št. hr. - MUKACEVO;Dobráprešiel stanicou teraz;+ 18 minút;18
+2026-11-29 12:27:54;2026-11-29;12;Sunday;Ex 606 TATRANsmer Bratislava hlavná stanica;Trnava nákladná stanicaprešiel stanicou teraz;+ 18 minút;18
+2026-11-29 12:27:54;2026-11-29;12;Sunday;Ex 610 TATRANsmer Bratislava hlavná stanica;Vrútkyprišiel teraz;+ 18 minút;18
+2026-11-29 12:27:54;2026-11-29;12;Sunday;Os 2615smer Trnava;Bolerázodišiel pred 3 min.;+ 17 minút;17
+2026-11-29 12:27:54;2026-11-29;12;Sunday;Os 4014smer Makov;Makovprišiel pred 14 min.;v cieli+ 16 minút;16
+2026-11-29 12:27:54;2026-11-29;12;Sunday;mešká do 5 minút;66;54.55 %;54
+2026-11-29 12:27:54;2026-11-29;12;Sunday;mešká 5-14 minút;28;23.14 %;23
+2026-11-29 12:27:54;2026-11-29;12;Sunday;mešká 15-29 minút;17;14.05 %;14
+2026-11-29 12:27:54;2026-11-29;12;Sunday;mešká 30-59 minút;6;4.96 %;4
+2026-11-29 12:27:54;2026-11-29;12;Sunday;mešká 60 a viac minút;4;3.31 %;3
