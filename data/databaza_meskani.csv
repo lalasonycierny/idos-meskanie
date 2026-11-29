@@ -111596,3 +111596,27 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-11-29 15:17:52;2026-11-29;15;Sunday;mešká 15-29 minút;10;7.52 %;7
 2026-11-29 15:17:52;2026-11-29;15;Sunday;mešká 30-59 minút;5;3.76 %;3
 2026-11-29 15:17:52;2026-11-29;15;Sunday;mešká 60 a viac minút;2;1.50 %;1
+2026-11-29 15:27:52;2026-11-29;15;Sunday;Ex 610 TATRAN;Bratislava hlavná stanica;v cieli meškal 13 min.;13
+2026-11-29 15:27:52;2026-11-29;15;Sunday;Ex 621 TATRAN;Považská Bystrica;mešká 15 min.;15
+2026-11-29 15:27:52;2026-11-29;15;Sunday;Ex 618 TATRAN;Poprad-Tatry;mešká 55 min.;55
+2026-11-29 15:27:52;2026-11-29;15;Sunday;Ex 614 TATRAN;Trenčianska Teplá;mešká 11 min.;11
+2026-11-29 15:27:52;2026-11-29;15;Sunday;Ex 620 TATRAN;Vydrník;mešká 13 min.;13
+2026-11-29 15:27:52;2026-11-29;15;Sunday;EC 189 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 107 minút= 1 hod, 47 min.;167
+2026-11-29 15:27:52;2026-11-29;15;Sunday;EC 1216 LEO EXPRESSsmer Kúty št. hr. - Praha hl.n.;Kútyprešiel stanicou pred 2 min.;+ 68 minút= 1 hod, 8 min.;128
+2026-11-29 15:27:52;2026-11-29;15;Sunday;Ex 618 TATRANsmer Bratislava hlavná stanica;Poprad-Tatryprišiel pred 2 min.;+ 55 minút;55
+2026-11-29 15:27:52;2026-11-29;15;Sunday;Ex 612 TATRANsmer Bratislava hlavná stanica;Nové Mesto nad Váhomprišiel teraz;+ 54 minút;54
+2026-11-29 15:27:52;2026-11-29;15;Sunday;Os 7823smer Košice;Výh. Letanovceprešiel stanicou pred 8 min.;+ 49 minút;49
+2026-11-29 15:27:52;2026-11-29;15;Sunday;EC 140 OSTRAVANsmer Čadca št. hr. - Praha jih;Krásno nad Kysucouprešiel stanicou pred 9 min.;+ 28 minút;28
+2026-11-29 15:27:52;2026-11-29;15;Sunday;Os 8520smer Prešov;Košiceodišiel pred 2 min.;+ 27 minút;27
+2026-11-29 15:27:52;2026-11-29;15;Sunday;Os 8517smer Čierna nad Tisou;Čierna nad Tisouprišiel pred 9 min.;v cieli+ 26 minút;26
+2026-11-29 15:27:52;2026-11-29;15;Sunday;SC 240 PENDOLINO KOŠIČANsmer Čadca št. hr. - Praha jih;Kysakteraz;+ 26 minút;26
+2026-11-29 15:27:52;2026-11-29;15;Sunday;R 963 ZAKARPATIAsmer Košice;Slovenské Nové Mestoprešiel stanicou pred 10 min.;+ 26 minút;26
+2026-11-29 15:27:52;2026-11-29;15;Sunday;Ex 622 TATRANsmer Bratislava hlavná stanica;Kysakprišiel teraz;+ 20 minút;20
+2026-11-29 15:27:52;2026-11-29;15;Sunday;Os 8521smer Čierna nad Tisou;Košiceteraz;+ 20 minút;20
+2026-11-29 15:27:52;2026-11-29;15;Sunday;Os 7818smer Svit;Vydrníkodišiel pred 5 min.;+ 19 minút;19
+2026-11-29 15:27:52;2026-11-29;15;Sunday;Ex 621 TATRANsmer Košice;Považská Bystricaodišiel teraz;+ 15 minút;15
+2026-11-29 15:27:52;2026-11-29;15;Sunday;mešká do 5 minút;88;68.75 %;68
+2026-11-29 15:27:52;2026-11-29;15;Sunday;mešká 5-14 minút;26;20.31 %;20
+2026-11-29 15:27:52;2026-11-29;15;Sunday;mešká 15-29 minút;9;7.03 %;7
+2026-11-29 15:27:52;2026-11-29;15;Sunday;mešká 30-59 minút;3;2.34 %;2
+2026-11-29 15:27:52;2026-11-29;15;Sunday;mešká 60 a viac minút;2;1.56 %;1
