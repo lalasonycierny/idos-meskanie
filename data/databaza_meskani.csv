@@ -111786,3 +111786,27 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-11-29 16:37:55;2026-11-29;16;Sunday;mešká 15-29 minút;10;7.30 %;7
 2026-11-29 16:37:55;2026-11-29;16;Sunday;mešká 30-59 minút;3;2.19 %;2
 2026-11-29 16:37:55;2026-11-29;16;Sunday;mešká 60 a viac minút;2;1.46 %;1
+2026-11-29 16:47:53;2026-11-29;16;Sunday;Ex 610 TATRAN;Bratislava hlavná stanica;v cieli meškal 13 min.;13
+2026-11-29 16:47:53;2026-11-29;16;Sunday;Ex 621 TATRAN;Liptovská Teplá;mešká 14 min.;14
+2026-11-29 16:47:53;2026-11-29;16;Sunday;Ex 618 TATRAN;Kraľovany;mešká 50 min.;50
+2026-11-29 16:47:53;2026-11-29;16;Sunday;Ex 614 TATRAN;Odb. Vinohrady;mešká 6 min.;6
+2026-11-29 16:47:53;2026-11-29;16;Sunday;Ex 620 TATRAN;Ružomberok;mešká 11 min.;11
+2026-11-29 16:47:53;2026-11-29;16;Sunday;EC 189 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 187 minút= 3 hod, 7 min.;367
+2026-11-29 16:47:53;2026-11-29;16;Sunday;EC 191 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Košiceteraz;+ 72 minút= 1 hod, 12 min.;132
+2026-11-29 16:47:53;2026-11-29;16;Sunday;Ex 612 TATRANsmer Bratislava hlavná stanica;Bratislava hlavná stanicapred 9 min.;v cieli+ 54 minút;54
+2026-11-29 16:47:53;2026-11-29;16;Sunday;Ex 618 TATRANsmer Bratislava hlavná stanica;Kraľovanyodišiel pred 3 min.;+ 50 minút;50
+2026-11-29 16:47:53;2026-11-29;16;Sunday;SC 240 PENDOLINO KOŠIČANsmer Čadca št. hr. - Praha jih;Spišská Nová Vesodišiel pred 10 min.;+ 46 minút;46
+2026-11-29 16:47:53;2026-11-29;16;Sunday;Ex 617 TATRANsmer Košice;Spišské Vlachyprešiel stanicou pred 3 min.;+ 23 minút;23
+2026-11-29 16:47:53;2026-11-29;16;Sunday;Os 7822smer Svit;Spišské Vlachyodišiel pred 2 min.;+ 23 minút;23
+2026-11-29 16:47:53;2026-11-29;16;Sunday;Os 7823smer Košice;Kysakodišiel pred 7 min.;+ 23 minút;23
+2026-11-29 16:47:53;2026-11-29;16;Sunday;Os 8521smer Čierna nad Tisou;Streda nad Bodrogomodišiel teraz;+ 23 minút;23
+2026-11-29 16:47:53;2026-11-29;16;Sunday;Os 2025smer Bratislava hlavná stanica;Zohorteraz;+ 20 minút;20
+2026-11-29 16:47:53;2026-11-29;16;Sunday;Os 6325 6325smer Jesenské;Hajnáčkateraz;+ 18 minút;18
+2026-11-29 16:47:53;2026-11-29;16;Sunday;EC 131 BATHORYsmer Štúrovo št. hr. - Budapest-Nyugati;Zohorteraz;+ 16 minút;16
+2026-11-29 16:47:53;2026-11-29;16;Sunday;EC 279 METROPOLITANsmer Štúrovo št. hr. - Budapest-Nyugati;Galantaprešiel stanicou teraz;+ 15 minút;15
+2026-11-29 16:47:53;2026-11-29;16;Sunday;Os 9025smer Trebišov;Trebišovprišiel pred 6 min.;v cieli+ 15 minút;15
+2026-11-29 16:47:53;2026-11-29;16;Sunday;mešká do 5 minút;82;65.08 %;65
+2026-11-29 16:47:53;2026-11-29;16;Sunday;mešká 5-14 minút;30;23.81 %;23
+2026-11-29 16:47:53;2026-11-29;16;Sunday;mešká 15-29 minút;9;7.14 %;7
+2026-11-29 16:47:53;2026-11-29;16;Sunday;mešká 30-59 minút;3;2.38 %;2
+2026-11-29 16:47:53;2026-11-29;16;Sunday;mešká 60 a viac minút;2;1.59 %;1
