@@ -110273,3 +110273,21 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-11-29 07:17:51;2026-11-29;7;Sunday;mešká 15-29 minút;3;2.34 %;2
 2026-11-29 07:17:51;2026-11-29;7;Sunday;mešká 30-59 minút;2;1.56 %;1
 2026-11-29 07:17:51;2026-11-29;7;Sunday;mešká 60 a viac minút;1;0.78 %;0
+2026-11-29 07:27:53;2026-11-29;7;Sunday;Ex 610 TATRAN;Bratislava hlavná stanica;v cieli meškal 11 min.;11
+2026-11-29 07:27:53;2026-11-29;7;Sunday;Ex 621 TATRAN;Košice;v cieli meškal 5 min.;5
+2026-11-29 07:27:53;2026-11-29;7;Sunday;Ex 618 TATRAN;Bratislava hlavná stanica;v cieli meškal 6 min.;6
+2026-11-29 07:27:53;2026-11-29;7;Sunday;Ex 614 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-11-29 07:27:53;2026-11-29;7;Sunday;Ex 620 TATRAN;Bratislava hlavná stanica;v cieli meškal 53 min.;53
+2026-11-29 07:27:53;2026-11-29;7;Sunday;RJ 1021 REGIOJETsmer Košice;Markušovceodišiel pred 3 min.;+ 138 minút= 2 hod, 18 min.;258
+2026-11-29 07:27:53;2026-11-29;7;Sunday;REx 7705smer Bratislava-Petržalka;Bratislava-Petržalkateraz;+ 46 minút;46
+2026-11-29 07:27:53;2026-11-29;7;Sunday;RJ 1008 REGIOJETsmer Čadca št. hr. - Praha-Malešice;Výh. Váhprešiel stanicou pred 3 min.;+ 36 minút;36
+2026-11-29 07:27:53;2026-11-29;7;Sunday;Ex 502 KRIVÁŇsmer Bratislava hlavná stanica;Výh. Lučivnáprešiel stanicou pred 3 min.;+ 20 minút;20
+2026-11-29 07:27:53;2026-11-29;7;Sunday;R 912 GEMERANsmer Zvolen osobná stanica;Košiceteraz;+ 20 minút;20
+2026-11-29 07:27:53;2026-11-29;7;Sunday;Os 7802smer Svit;Výh. Gánovceprešiel stanicou teraz;+ 16 minút;16
+2026-11-29 07:27:53;2026-11-29;7;Sunday;Os 7807smer Košice;Spišská Nová Vesodišiel teraz;+ 15 minút;15
+2026-11-29 07:27:53;2026-11-29;7;Sunday;Ex 604 TATRANsmer Bratislava hlavná stanica;Výh. Letanovceprešiel stanicou teraz;+ 15 minút;15
+2026-11-29 07:27:53;2026-11-29;7;Sunday;mešká do 5 minút;98;80.33 %;80
+2026-11-29 07:27:53;2026-11-29;7;Sunday;mešká 5-14 minút;16;13.11 %;13
+2026-11-29 07:27:53;2026-11-29;7;Sunday;mešká 15-29 minút;5;4.10 %;4
+2026-11-29 07:27:53;2026-11-29;7;Sunday;mešká 30-59 minút;2;1.64 %;1
+2026-11-29 07:27:53;2026-11-29;7;Sunday;mešká 60 a viac minút;1;0.82 %;0
