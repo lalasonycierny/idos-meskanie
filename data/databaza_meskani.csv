@@ -113406,3 +113406,35 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-11-30 00:17:53;2026-11-30;0;Monday;mešká 15-29 minút;4;11.43 %;11
 2026-11-30 00:17:53;2026-11-30;0;Monday;mešká 30-59 minút;9;25.71 %;25
 2026-11-30 00:17:53;2026-11-30;0;Monday;mešká 60 a viac minút;9;25.71 %;25
+2026-11-30 00:27:54;2026-11-30;0;Monday;Ex 610 TATRAN;Bratislava hlavná stanica;v cieli meškal 13 min.;13
+2026-11-30 00:27:54;2026-11-30;0;Monday;Ex 621 TATRAN;Košice;v cieli meškal 33 min.;33
+2026-11-30 00:27:54;2026-11-30;0;Monday;Ex 618 TATRAN;Bratislava hlavná stanica;v cieli meškal 53 min.;53
+2026-11-30 00:27:54;2026-11-30;0;Monday;Ex 614 TATRAN;Bratislava hlavná stanica;v cieli meškal 6 min.;6
+2026-11-30 00:27:54;2026-11-30;0;Monday;Ex 620 TATRAN;Bratislava hlavná stanica;v cieli meškal 12 min.;12
+2026-11-30 00:27:54;2026-11-30;0;Monday;EC 189 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 647 minút= 10 hod, 47 min.;1247
+2026-11-30 00:27:54;2026-11-30;0;Monday;EC 191 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Košiceteraz;+ 532 minút= 8 hod, 52 min.;1012
+2026-11-30 00:27:54;2026-11-30;0;Monday;Os 6325 6325smer Jesenské;Hajnáčkateraz;+ 478 minút= 7 hod, 58 min.;898
+2026-11-30 00:27:54;2026-11-30;0;Monday;EC 193 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 407 minút= 6 hod, 47 min.;767
+2026-11-30 00:27:54;2026-11-30;0;Monday;Ex 622 TATRANsmer Bratislava hlavná stanica;Výh. Potvoriceprešiel stanicou teraz;+ 289 minút= 4 hod, 49 min.;529
+2026-11-30 00:27:54;2026-11-30;0;Monday;Ex 526 KRIVÁŇsmer Bratislava hlavná stanica;Trnava nákladná stanicaprešiel stanicou pred 3 min.;+ 136 minút= 2 hod, 16 min.;256
+2026-11-30 00:27:54;2026-11-30;0;Monday;Os 7834smer Spišská Nová Ves;Markušovceodišiel pred 8 min.;+ 90 minút= 1 hod, 30 min.;150
+2026-11-30 00:27:54;2026-11-30;0;Monday;Os 7873smer Margecany;Spišská Nová Vesteraz;+ 75 minút= 1 hod, 15 min.;135
+2026-11-30 00:27:54;2026-11-30;0;Monday;EN 442 SLOVAKIAsmer Čadca št. hr. - Praha jih;Výh. Gánovceprešiel stanicou teraz;+ 74 minút= 1 hod, 14 min.;134
+2026-11-30 00:27:54;2026-11-30;0;Monday;Os 3249smer Púchov;Púchovteraz;+ 59 minút;59
+2026-11-30 00:27:54;2026-11-30;0;Monday;Os 4038smer Makov;Turzovkaodišiel pred 7 min.;+ 48 minút;48
+2026-11-30 00:27:54;2026-11-30;0;Monday;Ex 628 TATRANsmer Bratislava hlavná stanica;Odb. Vinohradyprešiel stanicou pred 4 min.;+ 46 minút;46
+2026-11-30 00:27:54;2026-11-30;0;Monday;REx 1976smer Lipany;Sabinovodišiel pred 2 min.;+ 44 minút;44
+2026-11-30 00:27:54;2026-11-30;0;Monday;RJ 1020 REGIOJETsmer Čadca št. hr. - Praha-Malešice;Výh. Paludzaprešiel stanicou teraz;+ 39 minút;39
+2026-11-30 00:27:54;2026-11-30;0;Monday;Os 7237smer Brezno mesto;Breznoodišiel pred 13 min.;+ 35 minút;35
+2026-11-30 00:27:54;2026-11-30;0;Monday;REx 1939smer Humenné;Trebišovodišiel pred 3 min.;+ 32 minút;32
+2026-11-30 00:27:54;2026-11-30;0;Monday;Os 8937smer Medzilaborce mesto;Medzilaborceodišiel pred 3 min.;+ 31 minút;31
+2026-11-30 00:27:54;2026-11-30;0;Monday;Os 8537smer Čierna nad Tisou;Kuzmiceodišiel pred 4 min.;+ 29 minút;29
+2026-11-30 00:27:54;2026-11-30;0;Monday;Ex 631 TATRANsmer Košice;Kostoľany nad Hornádomprešiel stanicou pred 14 min.;+ 25 minút;25
+2026-11-30 00:27:54;2026-11-30;0;Monday;R 10739 POVAŽANsmer Trenčín;Výh. Nivyprešiel stanicou teraz;+ 23 minút;23
+2026-11-30 00:27:54;2026-11-30;0;Monday;Os 33385smer Nitra;Alekšinceodišiel pred 2 min.;+ 16 minút;16
+2026-11-30 00:27:54;2026-11-30;0;Monday;R 681 ZEMPLÍNsmer Humenné;Výh. Potvoriceprešiel stanicou pred 3 min.;+ 16 minút;16
+2026-11-30 00:27:54;2026-11-30;0;Monday;mešká do 5 minút;6;18.75 %;18
+2026-11-30 00:27:54;2026-11-30;0;Monday;mešká 5-14 minút;4;12.50 %;12
+2026-11-30 00:27:54;2026-11-30;0;Monday;mešká 15-29 minút;5;15.63 %;15
+2026-11-30 00:27:54;2026-11-30;0;Monday;mešká 30-59 minút;8;25.00 %;25
+2026-11-30 00:27:54;2026-11-30;0;Monday;mešká 60 a viac minút;9;28.13 %;28
