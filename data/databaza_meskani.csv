@@ -115062,3 +115062,42 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-11-30 10:37:54;2026-11-30;10;Monday;mešká 15-29 minút;12;9.09 %;9
 2026-11-30 10:37:54;2026-11-30;10;Monday;mešká 30-59 minút;6;4.55 %;4
 2026-11-30 10:37:54;2026-11-30;10;Monday;mešká 60 a viac minút;11;8.33 %;8
+2026-11-30 10:47:57;2026-11-30;10;Monday;Ex 610 TATRAN;Spišské Vlachy;mešká 72 min.;72
+2026-11-30 10:47:57;2026-11-30;10;Monday;Ex 621 TATRAN;Košice;v cieli meškal 33 min.;33
+2026-11-30 10:47:57;2026-11-30;10;Monday;Ex 618 TATRAN;Bratislava hlavná stanica;v cieli meškal 53 min.;53
+2026-11-30 10:47:57;2026-11-30;10;Monday;Ex 614 TATRAN;Bratislava hlavná stanica;v cieli meškal 6 min.;6
+2026-11-30 10:47:57;2026-11-30;10;Monday;Ex 620 TATRAN;Bratislava hlavná stanica;v cieli meškal 12 min.;12
+2026-11-30 10:47:57;2026-11-30;10;Monday;Os 6325 6325smer Jesenské;Hajnáčkateraz;+ 1098 minút= 18 hod, 18 min.;2178
+2026-11-30 10:47:57;2026-11-30;10;Monday;RJ 1021 REGIOJETsmer Košice;Spišská Nová Vesteraz;+ 349 minút= 5 hod, 49 min.;649
+2026-11-30 10:47:57;2026-11-30;10;Monday;RJ 1222 REGIOJETsmer Čierna nad Tisou št. hr.;Košiceteraz;+ 231 minút= 3 hod, 51 min.;411
+2026-11-30 10:47:57;2026-11-30;10;Monday;R 961smer Košice;Čierna nad Tisouteraz;+ 90 minút= 1 hod, 30 min.;150
+2026-11-30 10:47:57;2026-11-30;10;Monday;Os 7808smer Spišské Vlachy;Spišské Vlachyteraz;+ 86 minút= 1 hod, 26 min.;146
+2026-11-30 10:47:57;2026-11-30;10;Monday;Ex 606 TATRANsmer Bratislava hlavná stanica;Liptovská Tepláprešiel stanicou teraz;+ 77 minút= 1 hod, 17 min.;137
+2026-11-30 10:47:57;2026-11-30;10;Monday;Ex 603 TATRANsmer Košice;Krompachyprešiel stanicou pred 5 min.;+ 74 minút= 1 hod, 14 min.;134
+2026-11-30 10:47:57;2026-11-30;10;Monday;Os 7811smer Košice;Markušovceodišiel pred 12 min.;+ 73 minút= 1 hod, 13 min.;133
+2026-11-30 10:47:57;2026-11-30;10;Monday;Ex 610 TATRANsmer Bratislava hlavná stanica;Spišské Vlachyteraz;+ 72 minút= 1 hod, 12 min.;132
+2026-11-30 10:47:57;2026-11-30;10;Monday;EC 185 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Košiceteraz;+ 65 minút= 1 hod, 5 min.;125
+2026-11-30 10:47:57;2026-11-30;10;Monday;Os 7806smer Svit;Poprad-Tatryodišiel pred 2 min.;+ 62 minút= 1 hod, 2 min.;122
+2026-11-30 10:47:57;2026-11-30;10;Monday;Os 7810smer Svit;Kysakodišiel teraz;+ 56 minút;56
+2026-11-30 10:47:57;2026-11-30;10;Monday;Ex 608 TATRANsmer Bratislava hlavná stanica;Štrbapred 8 min.;+ 49 minút;49
+2026-11-30 10:47:57;2026-11-30;10;Monday;Ex 502 KRIVÁŇsmer Bratislava hlavná stanica;Trnavaprišiel teraz;+ 41 minút;41
+2026-11-30 10:47:57;2026-11-30;10;Monday;REx 1868smer Bratislava hlavná stanica;Senecodišiel pred 3 min.;+ 38 minút;38
+2026-11-30 10:47:57;2026-11-30;10;Monday;Ex 505 KRIVÁŇsmer Košice;Spišské Vlachyprešiel stanicou pred 4 min.;+ 32 minút;32
+2026-11-30 10:47:57;2026-11-30;10;Monday;Ex 607 TATRANsmer Košice;Štrbaodišiel teraz;+ 31 minút;31
+2026-11-30 10:47:57;2026-11-30;10;Monday;SC 241 PENDOLINO KOŠIČANsmer Košice;Krásno nad Kysucouprešiel stanicou pred 5 min.;+ 27 minút;27
+2026-11-30 10:47:57;2026-11-30;10;Monday;Os 8512smer Prešov;Krásna nad Hornádomteraz;+ 27 minút;27
+2026-11-30 10:47:57;2026-11-30;10;Monday;Os 8509smer Čierna nad Tisou;Streda nad Bodrogomprišiel teraz;+ 26 minút;26
+2026-11-30 10:47:57;2026-11-30;10;Monday;ra 273 METROPOLITANsmer Štúrovo št. hr. - Budapest-Nyugati;Senecteraz;+ 26 minút;26
+2026-11-30 10:47:57;2026-11-30;10;Monday;Os 4712smer Bratislava hlavná stanica;Sládkovičovoodišiel pred 12 min.;+ 23 minút;23
+2026-11-30 10:47:57;2026-11-30;10;Monday;R 10710 POVAŽANsmer Bratislava hlavná stanica;Bratislava hlavná stanicaprišiel pred 7 min.;v cieli+ 22 minút;22
+2026-11-30 10:47:57;2026-11-30;10;Monday;Os 3012smer Bratislava hlavná stanica;Bratislava hlavná stanicaprišiel pred 5 min.;v cieli+ 21 minút;21
+2026-11-30 10:47:57;2026-11-30;10;Monday;EC 182 HORNÁDsmer Košice;Košiceprišiel pred 13 min.;v cieli+ 17 minút;17
+2026-11-30 10:47:57;2026-11-30;10;Monday;Os 2644smer Kúty;Senicateraz;+ 17 minút;17
+2026-11-30 10:47:57;2026-11-30;10;Monday;Os 2652smer Senica;Senicaprišiel pred 3 min.;v cieli+ 17 minút;17
+2026-11-30 10:47:57;2026-11-30;10;Monday;Ex 1041 REGIOJETsmer Bratislava hlavná stanica;Kútypred 10 min.;+ 16 minút;16
+2026-11-30 10:47:57;2026-11-30;10;Monday;Os 7812smer Spišské Vlachy;Košiceodišiel teraz;+ 15 minút;15
+2026-11-30 10:47:57;2026-11-30;10;Monday;mešká do 5 minút;72;57.60 %;57
+2026-11-30 10:47:57;2026-11-30;10;Monday;mešká 5-14 minút;24;19.20 %;19
+2026-11-30 10:47:57;2026-11-30;10;Monday;mešká 15-29 minút;12;9.60 %;9
+2026-11-30 10:47:57;2026-11-30;10;Monday;mešká 30-59 minút;6;4.80 %;4
+2026-11-30 10:47:57;2026-11-30;10;Monday;mešká 60 a viac minút;11;8.80 %;8
