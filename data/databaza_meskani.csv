@@ -113511,3 +113511,25 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-11-30 00:57:55;2026-11-30;0;Monday;mešká 15-29 minút;1;6.25 %;6
 2026-11-30 00:57:55;2026-11-30;0;Monday;mešká 30-59 minút;4;25.00 %;25
 2026-11-30 00:57:55;2026-11-30;0;Monday;mešká 60 a viac minút;7;43.75 %;43
+2026-11-30 01:07:54;2026-11-30;1;Monday;Ex 610 TATRAN;Bratislava hlavná stanica;v cieli meškal 13 min.;13
+2026-11-30 01:07:54;2026-11-30;1;Monday;Ex 621 TATRAN;Košice;v cieli meškal 33 min.;33
+2026-11-30 01:07:54;2026-11-30;1;Monday;Ex 618 TATRAN;Bratislava hlavná stanica;v cieli meškal 53 min.;53
+2026-11-30 01:07:54;2026-11-30;1;Monday;Ex 614 TATRAN;Bratislava hlavná stanica;v cieli meškal 6 min.;6
+2026-11-30 01:07:54;2026-11-30;1;Monday;Ex 620 TATRAN;Bratislava hlavná stanica;v cieli meškal 12 min.;12
+2026-11-30 01:07:54;2026-11-30;1;Monday;EC 189 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 687 minút= 11 hod, 27 min.;1347
+2026-11-30 01:07:54;2026-11-30;1;Monday;EC 191 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Košiceteraz;+ 572 minút= 9 hod, 32 min.;1112
+2026-11-30 01:07:54;2026-11-30;1;Monday;Os 6325 6325smer Jesenské;Hajnáčkateraz;+ 518 minút= 8 hod, 38 min.;998
+2026-11-30 01:07:54;2026-11-30;1;Monday;EC 193 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 447 minút= 7 hod, 27 min.;867
+2026-11-30 01:07:54;2026-11-30;1;Monday;Ex 622 TATRANsmer Bratislava hlavná stanica;Trnava nákladná stanicaprešiel stanicou pred 2 min.;+ 296 minút= 4 hod, 56 min.;536
+2026-11-30 01:07:54;2026-11-30;1;Monday;Os 3249smer Púchov;Púchovteraz;+ 99 minút= 1 hod, 39 min.;159
+2026-11-30 01:07:54;2026-11-30;1;Monday;Os 7873smer Margecany;Krompachyodišiel teraz;+ 82 minút= 1 hod, 22 min.;142
+2026-11-30 01:07:54;2026-11-30;1;Monday;EN 442 SLOVAKIAsmer Čadca št. hr. - Praha jih;Východnáteraz;+ 66 minút= 1 hod, 6 min.;126
+2026-11-30 01:07:54;2026-11-30;1;Monday;RJ 1020 REGIOJETsmer Čadca št. hr. - Praha-Malešice;Vrútky nákladná stanicaprešiel stanicou pred 2 min.;+ 42 minút;42
+2026-11-30 01:07:54;2026-11-30;1;Monday;R 680 ZEMPLÍNsmer Bratislava hlavná stanica;Spišské Vlachyodišiel pred 7 min.;+ 32 minút;32
+2026-11-30 01:07:54;2026-11-30;1;Monday;REx 1939smer Humenné;Humennépred 7 min.;v cieli+ 30 minút;30
+2026-11-30 01:07:54;2026-11-30;1;Monday;Os 8537smer Čierna nad Tisou;Pribeníkodišiel teraz;+ 26 minút;26
+2026-11-30 01:07:54;2026-11-30;1;Monday;mešká do 5 minút;0;0.00 %;0
+2026-11-30 01:07:54;2026-11-30;1;Monday;mešká 5-14 minút;2;14.29 %;14
+2026-11-30 01:07:54;2026-11-30;1;Monday;mešká 15-29 minút;1;7.14 %;7
+2026-11-30 01:07:54;2026-11-30;1;Monday;mešká 30-59 minút;3;21.43 %;21
+2026-11-30 01:07:54;2026-11-30;1;Monday;mešká 60 a viac minút;8;57.14 %;57
