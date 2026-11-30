@@ -114457,3 +114457,42 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-11-30 07:57:54;2026-11-30;7;Monday;mešká 15-29 minút;16;9.58 %;9
 2026-11-30 07:57:54;2026-11-30;7;Monday;mešká 30-59 minút;8;4.79 %;4
 2026-11-30 07:57:54;2026-11-30;7;Monday;mešká 60 a viac minút;5;2.99 %;2
+2026-11-30 08:07:54;2026-11-30;8;Monday;Ex 610 TATRAN;Bratislava hlavná stanica;v cieli meškal 13 min.;13
+2026-11-30 08:07:54;2026-11-30;8;Monday;Ex 621 TATRAN;Košice;v cieli meškal 33 min.;33
+2026-11-30 08:07:54;2026-11-30;8;Monday;Ex 618 TATRAN;Bratislava hlavná stanica;v cieli meškal 53 min.;53
+2026-11-30 08:07:54;2026-11-30;8;Monday;Ex 614 TATRAN;Bratislava hlavná stanica;v cieli meškal 6 min.;6
+2026-11-30 08:07:54;2026-11-30;8;Monday;Ex 620 TATRAN;Bratislava hlavná stanica;v cieli meškal 12 min.;12
+2026-11-30 08:07:54;2026-11-30;8;Monday;Os 6325 6325smer Jesenské;Hajnáčkateraz;+ 938 minút= 15 hod, 38 min.;1838
+2026-11-30 08:07:54;2026-11-30;8;Monday;RJ 1021 REGIOJETsmer Košice;Liptovský Mikulášteraz;+ 257 minút= 4 hod, 17 min.;497
+2026-11-30 08:07:54;2026-11-30;8;Monday;Ex 604 TATRANsmer Bratislava hlavná stanica;Spišské Vlachyteraz;+ 79 minút= 1 hod, 19 min.;139
+2026-11-30 08:07:54;2026-11-30;8;Monday;RJ 1222 REGIOJETsmer Čierna nad Tisou št. hr.;Košiceteraz;+ 71 minút= 1 hod, 11 min.;131
+2026-11-30 08:07:54;2026-11-30;8;Monday;EN 477 METROPOLsmer Štúrovo št. hr. - Budapest-Nyugati;Dvory nad Žitavouprešiel stanicou teraz;+ 64 minút= 1 hod, 4 min.;124
+2026-11-30 08:07:54;2026-11-30;8;Monday;RJ 1008 REGIOJETsmer Čadca št. hr. - Praha-Malešice;Kysucké Nové Mestoprešiel stanicou pred 4 min.;+ 60 minút= 1 hod, 0 min.;120
+2026-11-30 08:07:54;2026-11-30;8;Monday;EN 443 SLOVAKIAsmer Humenné;Spišská Nová Vesteraz;+ 59 minút;59
+2026-11-30 08:07:54;2026-11-30;8;Monday;REx 1906smer Košice;Trebišovodišiel pred 3 min.;+ 52 minút;52
+2026-11-30 08:07:54;2026-11-30;8;Monday;Os 7804smer Spišské Vlachy;Spišské Vlachyteraz;+ 46 minút;46
+2026-11-30 08:07:54;2026-11-30;8;Monday;Ex 643 TATRANsmer Košice;Svitprešiel stanicou teraz;+ 43 minút;43
+2026-11-30 08:07:54;2026-11-30;8;Monday;Ex 600 TATRANsmer Bratislava hlavná stanica;Výh. Váhprešiel stanicou pred 4 min.;+ 41 minút;41
+2026-11-30 08:07:54;2026-11-30;8;Monday;Os 3405smer Liptovský Hrádok;Liptovský Mikulášodišiel pred 2 min.;+ 41 minút;41
+2026-11-30 08:07:54;2026-11-30;8;Monday;Os 7843smer Poprad-Tatry;Poprad-Tatrypred 3 min.;v cieli+ 40 minút;40
+2026-11-30 08:07:54;2026-11-30;8;Monday;Os 3207smer Púchov;Púchovteraz;+ 39 minút;39
+2026-11-30 08:07:54;2026-11-30;8;Monday;Os 7805smer Košice;Košicepred 2 min.;v cieli+ 33 minút;33
+2026-11-30 08:07:54;2026-11-30;8;Monday;Ex 606 TATRANsmer Bratislava hlavná stanica;Spišské Vlachyteraz;+ 32 minút;32
+2026-11-30 08:07:54;2026-11-30;8;Monday;R 960 ZAKARPATIAsmer Čierna nad Tisou št. hr. - MUKACEVO;Čierna nad Tisoupred 5 min.;+ 30 minút;30
+2026-11-30 08:07:54;2026-11-30;8;Monday;Ex 603 TATRANsmer Košice;Liptovský Mikulášteraz;+ 27 minút;27
+2026-11-30 08:07:54;2026-11-30;8;Monday;REx 2506smer Bratislava hlavná stanica;Devínska Nová Vespred 6 min.;+ 27 minút;27
+2026-11-30 08:07:54;2026-11-30;8;Monday;Ex 502 KRIVÁŇsmer Bratislava hlavná stanica;Liptovský Mikulášodišiel pred 6 min.;+ 26 minút;26
+2026-11-30 08:07:54;2026-11-30;8;Monday;Os 7807smer Košice;Spišské Vlachyodišiel pred 2 min.;+ 25 minút;25
+2026-11-30 08:07:54;2026-11-30;8;Monday;REx 1908smer Košice;Strážskeodišiel pred 4 min.;+ 22 minút;22
+2026-11-30 08:07:54;2026-11-30;8;Monday;R 910 GEMERANsmer Zvolen osobná stanica;Výh. Holišaprešiel stanicou pred 5 min.;+ 21 minút;21
+2026-11-30 08:07:54;2026-11-30;8;Monday;REx 1865smer Nové Zámky;Bernolákovoodišiel teraz;+ 18 minút;18
+2026-11-30 08:07:54;2026-11-30;8;Monday;Ex 607 TATRANsmer Košice;Ilavaprešiel stanicou teraz;+ 17 minút;17
+2026-11-30 08:07:54;2026-11-30;8;Monday;Ex 641 TATRANsmer Košice;Malá Lodinaprešiel stanicou pred 7 min.;+ 16 minút;16
+2026-11-30 08:07:54;2026-11-30;8;Monday;Os 8305smer Stará Ľubovňa;Podolínecodišiel pred 7 min.;+ 16 minút;16
+2026-11-30 08:07:54;2026-11-30;8;Monday;Os 9108smer Prešov;Strážskeodišiel teraz;+ 16 minút;16
+2026-11-30 08:07:54;2026-11-30;8;Monday;Os 7806smer Svit;Malá Lodinateraz;+ 15 minút;15
+2026-11-30 08:07:54;2026-11-30;8;Monday;mešká do 5 minút;103;61.68 %;61
+2026-11-30 08:07:54;2026-11-30;8;Monday;mešká 5-14 minút;35;20.96 %;20
+2026-11-30 08:07:54;2026-11-30;8;Monday;mešká 15-29 minút;12;7.19 %;7
+2026-11-30 08:07:54;2026-11-30;8;Monday;mešká 30-59 minút;11;6.59 %;6
+2026-11-30 08:07:54;2026-11-30;8;Monday;mešká 60 a viac minút;6;3.59 %;3
