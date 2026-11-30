@@ -1,7 +1,6 @@
 ﻿Vlak;Zaznamov;Priemer;Median;P90;Max;Std;Meskaju_pct;Nad5_pct;Nad15_pct;Nad60_pct
 Os 6232smer Zvolen osobná stanica;11;26.82;20.0;46.0;56;13.35;100.0;100.0;100.0;0.0
-Os 7857smer Poprad-Tatry;17;28.94;27.0;40.4;41;9.95;100.0;100.0;100.0;0.0
-Os 4320smer Bratislava hlavná stanica;20;20.8;20.5;26.0;29;3.44;100.0;100.0;100.0;0.0
+Os 7872smer Margecany;77;43.83;27.0;123.0;137;36.26;100.0;100.0;100.0;14.29
 Os 7874smer Poprad-Tatry;10;122.7;123.5;124.2;126;2.11;100.0;100.0;100.0;100.0
 Os 4318smer Bratislava hlavná stanica;22;27.45;26.0;40.9;42;7.95;100.0;100.0;100.0;0.0
 Os 4316smer Bratislava-Nové Mesto;7;22.43;22.0;25.0;25;2.3;100.0;100.0;100.0;0.0
@@ -14,3 +13,4 @@ Os 7911smer Trstená;50;20.84;22.0;24.0;26;2.69;100.0;100.0;100.0;0.0
 Os 4310smer Bratislava-Nové Mesto;8;20.38;21.0;26.0;26;4.17;100.0;100.0;100.0;0.0
 Os 4309smer Dunajská Streda;62;33.45;27.0;54.9;124;17.06;100.0;100.0;100.0;1.61
 Os 7924smer Kraľovany;6;17.33;17.5;18.5;19;1.21;100.0;100.0;100.0;0.0
+Os 4308smer Bratislava hlavná stanica;27;41.52;25.0;85.0;126;33.52;100.0;100.0;100.0;11.11

@@ -114905,3 +114905,42 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-11-30 09:57:53;2026-11-30;9;Monday;mešká 15-29 minút;14;10.94 %;10
 2026-11-30 09:57:53;2026-11-30;9;Monday;mešká 30-59 minút;10;7.81 %;7
 2026-11-30 09:57:53;2026-11-30;9;Monday;mešká 60 a viac minút;6;4.69 %;4
+2026-11-30 10:07:54;2026-11-30;10;Monday;Ex 610 TATRAN;Spišské Vlachy;mešká 32 min.;32
+2026-11-30 10:07:54;2026-11-30;10;Monday;Ex 621 TATRAN;Košice;v cieli meškal 33 min.;33
+2026-11-30 10:07:54;2026-11-30;10;Monday;Ex 618 TATRAN;Bratislava hlavná stanica;v cieli meškal 53 min.;53
+2026-11-30 10:07:54;2026-11-30;10;Monday;Ex 614 TATRAN;Bratislava hlavná stanica;v cieli meškal 6 min.;6
+2026-11-30 10:07:54;2026-11-30;10;Monday;Ex 620 TATRAN;Bratislava hlavná stanica;v cieli meškal 12 min.;12
+2026-11-30 10:07:54;2026-11-30;10;Monday;Os 6325 6325smer Jesenské;Hajnáčkateraz;+ 1058 minút= 17 hod, 38 min.;2078
+2026-11-30 10:07:54;2026-11-30;10;Monday;RJ 1222 REGIOJETsmer Čierna nad Tisou št. hr.;Košiceteraz;+ 191 minút= 3 hod, 11 min.;371
+2026-11-30 10:07:54;2026-11-30;10;Monday;EN 443 SLOVAKIAsmer Humenné;Košiceteraz;+ 115 minút= 1 hod, 55 min.;175
+2026-11-30 10:07:54;2026-11-30;10;Monday;Ex 606 TATRANsmer Bratislava hlavná stanica;Štrbateraz;+ 76 minút= 1 hod, 16 min.;136
+2026-11-30 10:07:54;2026-11-30;10;Monday;Ex 603 TATRANsmer Košice;Spišská Nová Vesteraz;+ 69 minút= 1 hod, 9 min.;129
+2026-11-30 10:07:54;2026-11-30;10;Monday;Ex 643 TATRANsmer Košice;Kostoľany nad Hornádomprešiel stanicou pred 7 min.;+ 64 minút= 1 hod, 4 min.;124
+2026-11-30 10:07:54;2026-11-30;10;Monday;Os 7806smer Svit;Markušovceodišiel pred 5 min.;+ 59 minút;59
+2026-11-30 10:07:54;2026-11-30;10;Monday;Os 7811smer Košice;Spišská Nová Vesteraz;+ 56 minút;56
+2026-11-30 10:07:54;2026-11-30;10;Monday;Os 7808smer Spišské Vlachy;Margecanyodišiel pred 6 min.;+ 55 minút;55
+2026-11-30 10:07:54;2026-11-30;10;Monday;Ex 608 TATRANsmer Bratislava hlavná stanica;Výh. Letanovceprešiel stanicou pred 2 min.;+ 55 minút;55
+2026-11-30 10:07:54;2026-11-30;10;Monday;R 961smer Košice;Čierna nad Tisouteraz;+ 50 minút;50
+2026-11-30 10:07:54;2026-11-30;10;Monday;Ex 502 KRIVÁŇsmer Bratislava hlavná stanica;Trenčín-Zlatovceodišiel pred 2 min.;+ 43 minút;43
+2026-11-30 10:07:54;2026-11-30;10;Monday;Os 7810smer Svit;Košiceteraz;+ 41 minút;41
+2026-11-30 10:07:54;2026-11-30;10;Monday;Ex 600 TATRANsmer Bratislava hlavná stanica;Výh. Svätý Jurprešiel stanicou pred 2 min.;+ 40 minút;40
+2026-11-30 10:07:54;2026-11-30;10;Monday;Os 4811smer Komárno;Komárnoteraz;v cieli+ 36 minút;36
+2026-11-30 10:07:54;2026-11-30;10;Monday;Ex 505 KRIVÁŇsmer Košice;Spišská Nová Vesteraz;+ 33 minút;33
+2026-11-30 10:07:54;2026-11-30;10;Monday;Ex 610 TATRANsmer Bratislava hlavná stanica;Spišské Vlachyteraz;+ 32 minút;32
+2026-11-30 10:07:54;2026-11-30;10;Monday;R 343 KYSUČANsmer Žilina;Žilinaprišiel pred 13 min.;v cieli+ 29 minút;29
+2026-11-30 10:07:54;2026-11-30;10;Monday;Os 7809smer Košice;Košiceprišiel pred 5 min.;v cieli+ 29 minút;29
+2026-11-30 10:07:54;2026-11-30;10;Monday;Ex 607 TATRANsmer Košice;Výh. Paludzaprešiel stanicou pred 3 min.;+ 28 minút;28
+2026-11-30 10:07:54;2026-11-30;10;Monday;Os 3910smer Skalité;Krásno nad Kysucouodišiel teraz;+ 23 minút;23
+2026-11-30 10:07:54;2026-11-30;10;Monday;Os 8509smer Čierna nad Tisou;Slanecodišiel teraz;+ 23 minút;23
+2026-11-30 10:07:54;2026-11-30;10;Monday;R 10710 POVAŽANsmer Bratislava hlavná stanica;Cíferodišiel pred 5 min.;+ 21 minút;21
+2026-11-30 10:07:54;2026-11-30;10;Monday;Os 4711smer Galanta;Senecodišiel pred 10 min.;+ 21 minút;21
+2026-11-30 10:07:54;2026-11-30;10;Monday;Os 3012smer Bratislava hlavná stanica;Cíferodišiel teraz;+ 20 minút;20
+2026-11-30 10:07:54;2026-11-30;10;Monday;Os 2652smer Senica;Šelpiceodišiel pred 2 min.;+ 19 minút;19
+2026-11-30 10:07:54;2026-11-30;10;Monday;REx 1868smer Bratislava hlavná stanica;Galantaodišiel teraz;+ 17 minút;17
+2026-11-30 10:07:54;2026-11-30;10;Monday;Os 4911smer Štúrovo;Štúrovoprišiel teraz;v cieli+ 16 minút;16
+2026-11-30 10:07:54;2026-11-30;10;Monday;Os 5312smer Chynorany;Trenčínodišiel pred 3 min.;+ 15 minút;15
+2026-11-30 10:07:54;2026-11-30;10;Monday;mešká do 5 minút;72;55.81 %;55
+2026-11-30 10:07:54;2026-11-30;10;Monday;mešká 5-14 minút;28;21.71 %;21
+2026-11-30 10:07:54;2026-11-30;10;Monday;mešká 15-29 minút;12;9.30 %;9
+2026-11-30 10:07:54;2026-11-30;10;Monday;mešká 30-59 minút;11;8.53 %;8
+2026-11-30 10:07:54;2026-11-30;10;Monday;mešká 60 a viac minút;6;4.65 %;4

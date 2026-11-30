@@ -1,7 +1,6 @@
 ﻿Stanica_Poloha;Zaznamov;Priemer;Median;P90;Max;Std;Meskaju_pct;Nad5_pct;Nad15_pct;Nad60_pct
 Žilinateraz;7;57.29;44.0;89.0;134;35.01;100.0;100.0;100.0;14.29
-Šaľaprešiel stanicou pred 3 min.;5;23.8;22.0;29.2;32;5.22;100.0;100.0;100.0;0.0
-Odb. Dolná Štubňaprešiel stanicou teraz;18;23.89;18.0;42.3;54;11.67;100.0;100.0;100.0;0.0
+Zohorprešiel stanicou pred 8 min.;21;52.19;32.0;131.0;241;57.89;100.0;100.0;100.0;19.05
 Odb. Dolná Štubňaprešiel stanicou pred 7 min.;7;23.57;21.0;32.0;38;7.18;100.0;100.0;100.0;0.0
 Odb. Dolná Štubňaprešiel stanicou pred 2 min.;14;36.5;25.0;96.0;123;37.06;100.0;100.0;100.0;14.29
 Nálepkovoodišiel teraz;7;21.86;19.0;29.0;35;6.64;100.0;100.0;100.0;0.0
@@ -12,5 +11,6 @@ Nové Zámkyprišiel pred 9 min.;9;23.0;22.0;26.6;29;4.06;100.0;100.0;100.0;0.0
 Nové Zámkyprišiel pred 2 min.;7;20.29;19.0;24.8;26;3.59;100.0;100.0;100.0;0.0
 Nové Zámkyprišiel pred 11 min.;13;19.31;18.0;26.4;28;4.05;100.0;100.0;100.0;0.0
 Nové Zámkypred 9 min.;8;38.0;37.0;52.9;55;11.84;100.0;100.0;100.0;0.0
-Zohorprešiel stanicou pred 8 min.;21;52.19;32.0;131.0;241;57.89;100.0;100.0;100.0;19.05
-Palárikovoprešiel stanicou pred 3 min.;20;69.8;30.5;163.3;262;77.77;100.0;100.0;100.0;25.0
+Šaľaprešiel stanicou pred 3 min.;5;23.8;22.0;29.2;32;5.22;100.0;100.0;100.0;0.0
+Nové Zámkypred 10 min.;8;60.75;39.5;133.9;143;47.89;100.0;100.0;100.0;25.0
+Palárikovoodišiel pred 8 min.;6;33.0;30.5;45.0;50;10.55;100.0;100.0;100.0;0.0
