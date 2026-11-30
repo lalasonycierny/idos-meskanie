@@ -115449,3 +115449,42 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-11-30 12:07:53;2026-11-30;12;Monday;mešká 15-29 minút;10;7.19 %;7
 2026-11-30 12:07:53;2026-11-30;12;Monday;mešká 30-59 minút;9;6.47 %;6
 2026-11-30 12:07:53;2026-11-30;12;Monday;mešká 60 a viac minút;10;7.19 %;7
+2026-11-30 12:17:53;2026-11-30;12;Monday;Ex 610 TATRAN;Kráľova Lehota;mešká 73 min.;73
+2026-11-30 12:17:53;2026-11-30;12;Monday;Ex 621 TATRAN;Košice;v cieli meškal 33 min.;33
+2026-11-30 12:17:53;2026-11-30;12;Monday;Ex 618 TATRAN;Bratislava hlavná stanica;v cieli meškal 53 min.;53
+2026-11-30 12:17:53;2026-11-30;12;Monday;Ex 614 TATRAN;Margecany;mešká 51 min.;51
+2026-11-30 12:17:53;2026-11-30;12;Monday;Ex 620 TATRAN;Bratislava hlavná stanica;v cieli meškal 12 min.;12
+2026-11-30 12:17:53;2026-11-30;12;Monday;RJ 1021 REGIOJETsmer Košice;Kostoľany nad Hornádomprešiel stanicou pred 8 min.;+ 360 minút= 6 hod, 0 min.;720
+2026-11-30 12:17:53;2026-11-30;12;Monday;RJ 1222 REGIOJETsmer Čierna nad Tisou št. hr.;Košiceteraz;+ 321 minút= 5 hod, 21 min.;621
+2026-11-30 12:17:53;2026-11-30;12;Monday;RJ 1012 REGIOJETsmer Čadca št. hr. - Praha-Malešice;Liptovský Hrádokprešiel stanicou pred 4 min.;+ 149 minút= 2 hod, 29 min.;269
+2026-11-30 12:17:53;2026-11-30;12;Monday;EN 443 SLOVAKIAsmer Humenné;Strážskeodišiel teraz;+ 116 minút= 1 hod, 56 min.;176
+2026-11-30 12:17:53;2026-11-30;12;Monday;Os 7810smer Svit;Spišská Nová Vesteraz;+ 89 minút= 1 hod, 29 min.;149
+2026-11-30 12:17:53;2026-11-30;12;Monday;Ex 608 TATRANsmer Bratislava hlavná stanica;Turanyteraz;+ 77 minút= 1 hod, 17 min.;137
+2026-11-30 12:17:53;2026-11-30;12;Monday;SC 241 PENDOLINO KOŠIČANsmer Košice;Vrútky nákladná stanicateraz;+ 75 minút= 1 hod, 15 min.;135
+2026-11-30 12:17:53;2026-11-30;12;Monday;Ex 610 TATRANsmer Bratislava hlavná stanica;Kráľova Lehotaprešiel stanicou teraz;+ 73 minút= 1 hod, 13 min.;133
+2026-11-30 12:17:53;2026-11-30;12;Monday;Ex 612 TATRANsmer Bratislava hlavná stanica;Spišská Nová Vesprišiel pred 3 min.;+ 70 minút= 1 hod, 10 min.;130
+2026-11-30 12:17:53;2026-11-30;12;Monday;Os 7813smer Košice;Malá Lodinaodišiel pred 7 min.;+ 64 minút= 1 hod, 4 min.;124
+2026-11-30 12:17:53;2026-11-30;12;Monday;Ex 607 TATRANsmer Košice;Spišské Vlachyprešiel stanicou teraz;+ 57 minút;57
+2026-11-30 12:17:53;2026-11-30;12;Monday;R 961smer Košice;Streda nad Bodrogomprešiel stanicou teraz;+ 54 minút;54
+2026-11-30 12:17:53;2026-11-30;12;Monday;Ex 614 TATRANsmer Bratislava hlavná stanica;Margecanyodišiel pred 3 min.;+ 51 minút;51
+2026-11-30 12:17:53;2026-11-30;12;Monday;Os 7815smer Košice;Markušovceodišiel pred 5 min.;+ 50 minút;50
+2026-11-30 12:17:53;2026-11-30;12;Monday;Os 7814smer Svit;Košiceodišiel pred 4 min.;+ 47 minút;47
+2026-11-30 12:17:53;2026-11-30;12;Monday;R 962 ZAKARPATIAsmer Čierna nad Tisou št. hr. - MUKACEVO;Michaľanyprešiel stanicou pred 3 min.;+ 44 minút;44
+2026-11-30 12:17:53;2026-11-30;12;Monday;R 916 GEMERANsmer Zvolen osobná stanica;Moldava nad Bodvouprišiel teraz;+ 35 minút;35
+2026-11-30 12:17:53;2026-11-30;12;Monday;REx 1915smer Humenné;Čeľovceprišiel pred 2 min.;+ 33 minút;33
+2026-11-30 12:17:53;2026-11-30;12;Monday;Os 8513smer Čierna nad Tisou;Slanecodišiel pred 4 min.;+ 33 minút;33
+2026-11-30 12:17:53;2026-11-30;12;Monday;Os 8512smer Prešov;Prešovpred 4 min.;v cieli+ 31 minút;31
+2026-11-30 12:17:53;2026-11-30;12;Monday;ra 273 METROPOLITANsmer Štúrovo št. hr. - Budapest-Nyugati;Štúrovo št. hr.prišiel pred 11 min.;v cieli+ 29 minút;29
+2026-11-30 12:17:53;2026-11-30;12;Monday;Ex 613 TATRANsmer Košice;Vrútkyteraz;+ 27 minút;27
+2026-11-30 12:17:53;2026-11-30;12;Monday;Os 3916smer Skalité;Vrútky nákladná stanicateraz;+ 27 minút;27
+2026-11-30 12:17:53;2026-11-30;12;Monday;Os 4714smer Bratislava hlavná stanica;Bratislava hlavná stanicaprišiel pred 3 min.;v cieli+ 25 minút;25
+2026-11-30 12:17:53;2026-11-30;12;Monday;R 10717 POVAŽANsmer Žilina;Bratislava-Račaprišiel teraz;+ 23 minút;23
+2026-11-30 12:17:53;2026-11-30;12;Monday;REx 1870smer Bratislava hlavná stanica;Sládkovičovoteraz;+ 22 minút;22
+2026-11-30 12:17:53;2026-11-30;12;Monday;Os 4715smer Galanta;Sládkovičovoodišiel pred 8 min.;+ 19 minút;19
+2026-11-30 12:17:53;2026-11-30;12;Monday;Os 2015smer Bratislava hlavná stanica;Bratislava hlavná stanicaprišiel pred 13 min.;v cieli+ 16 minút;16
+2026-11-30 12:17:53;2026-11-30;12;Monday;Os 4915smer Štúrovo;Štúrovoprišiel pred 9 min.;v cieli+ 15 minút;15
+2026-11-30 12:17:53;2026-11-30;12;Monday;mešká do 5 minút;75;56.39 %;56
+2026-11-30 12:17:53;2026-11-30;12;Monday;mešká 5-14 minút;29;21.80 %;21
+2026-11-30 12:17:53;2026-11-30;12;Monday;mešká 15-29 minút;9;6.77 %;6
+2026-11-30 12:17:53;2026-11-30;12;Monday;mešká 30-59 minút;10;7.52 %;7
+2026-11-30 12:17:53;2026-11-30;12;Monday;mešká 60 a viac minút;10;7.52 %;7
