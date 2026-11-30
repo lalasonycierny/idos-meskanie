@@ -118299,3 +118299,41 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-11-30 23:07:52;2026-11-30;23;Monday;mešká 15-29 minút;16;17.20 %;17
 2026-11-30 23:07:52;2026-11-30;23;Monday;mešká 30-59 minút;4;4.30 %;4
 2026-11-30 23:07:52;2026-11-30;23;Monday;mešká 60 a viac minút;6;6.45 %;6
+2026-11-30 23:17:53;2026-11-30;23;Monday;Ex 610 TATRAN;Bratislava hlavná stanica;v cieli meškal 114 min.;114
+2026-11-30 23:17:53;2026-11-30;23;Monday;Ex 621 TATRAN;Košice;v cieli meškal 53 min.;53
+2026-11-30 23:17:53;2026-11-30;23;Monday;Ex 618 TATRAN;Bratislava hlavná stanica;v cieli meškal 37 min.;37
+2026-11-30 23:17:53;2026-11-30;23;Monday;Ex 614 TATRAN;Bratislava hlavná stanica;v cieli meškal 54 min.;54
+2026-11-30 23:17:53;2026-11-30;23;Monday;Ex 620 TATRAN;Bratislava hlavná stanica;v cieli meškal 12 min.;12
+2026-11-30 23:17:53;2026-11-30;23;Monday;EC 189 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 577 minút= 9 hod, 37 min.;1117
+2026-11-30 23:17:53;2026-11-30;23;Monday;EC 191 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 457 minút= 7 hod, 37 min.;877
+2026-11-30 23:17:53;2026-11-30;23;Monday;EC 193 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 337 minút= 5 hod, 37 min.;637
+2026-11-30 23:17:53;2026-11-30;23;Monday;Ex 624 TATRANsmer Bratislava hlavná stanica;Odb. Vinohradyprešiel stanicou pred 4 min.;+ 98 minút= 1 hod, 38 min.;158
+2026-11-30 23:17:53;2026-11-30;23;Monday;Ex 628 TATRANsmer Bratislava hlavná stanica;Trenčianska Tepláprešiel stanicou pred 2 min.;+ 63 minút= 1 hod, 3 min.;123
+2026-11-30 23:17:53;2026-11-30;23;Monday;REx 1764smer Poprad-Tatry;Výh. Letanovceprešiel stanicou teraz;+ 62 minút= 1 hod, 2 min.;122
+2026-11-30 23:17:53;2026-11-30;23;Monday;Os 7856smer Liptovský Mikuláš;Poprad-Tatryteraz;+ 42 minút;42
+2026-11-30 23:17:53;2026-11-30;23;Monday;Os 9237smer Bardejov;Kapušany pri Prešoveprišiel teraz;+ 42 minút;42
+2026-11-30 23:17:53;2026-11-30;23;Monday;Os 7873smer Margecany;Poprad-Tatryteraz;+ 38 minút;38
+2026-11-30 23:17:53;2026-11-30;23;Monday;EN 476 METROPOLsmer Kúty št. hr. - Břeclav os.n.;Malackyprešiel stanicou teraz;+ 34 minút;34
+2026-11-30 23:17:53;2026-11-30;23;Monday;RJ 1020 REGIOJETsmer Čadca št. hr. - Praha-Malešice;Spišská Nová Vesodišiel pred 4 min.;+ 33 minút;33
+2026-11-30 23:17:53;2026-11-30;23;Monday;Os 7571smer Horná Štubňa;Diviakyodišiel teraz;+ 31 minút;31
+2026-11-30 23:17:53;2026-11-30;23;Monday;Ex 642 TATRANsmer Žilina;Ľubochňaprešiel stanicou teraz;+ 29 minút;29
+2026-11-30 23:17:53;2026-11-30;23;Monday;REx 1974smer Lipany;Sabinovodišiel pred 5 min.;+ 29 minút;29
+2026-11-30 23:17:53;2026-11-30;23;Monday;Ex 526 KRIVÁŇsmer Bratislava hlavná stanica;Bratislava hlavná stanicaprišiel pred 13 min.;v cieli+ 25 minút;25
+2026-11-30 23:17:53;2026-11-30;23;Monday;Ex 629 TATRANsmer Košice;Košiceteraz;+ 23 minút;23
+2026-11-30 23:17:53;2026-11-30;23;Monday;Os 4537smer Galanta;Sereďodišiel pred 3 min.;+ 23 minút;23
+2026-11-30 23:17:53;2026-11-30;23;Monday;Os 7834smer Spišská Nová Ves;Spišská Nová Vesteraz;+ 23 minút;23
+2026-11-30 23:17:53;2026-11-30;23;Monday;Os 5159smer Nitra;Zbehyprešiel stanicou pred 2 min.;+ 22 minút;22
+2026-11-30 23:17:53;2026-11-30;23;Monday;Ex 631 TATRANsmer Košice;Spišská Nová Vesteraz;+ 20 minút;20
+2026-11-30 23:17:53;2026-11-30;23;Monday;EN 442 SLOVAKIAsmer Čadca št. hr. - Praha jih;Markušovceprešiel stanicou pred 7 min.;+ 20 minút;20
+2026-11-30 23:17:53;2026-11-30;23;Monday;EC 283 Metropolitan Slovenská strelasmer Nové Zámky;Palárikovoprešiel stanicou pred 3 min.;+ 18 minút;18
+2026-11-30 23:17:53;2026-11-30;23;Monday;Os 3038smer Bratislava hlavná stanica;Šenkviceodišiel pred 2 min.;+ 18 minút;18
+2026-11-30 23:17:53;2026-11-30;23;Monday;Os 8537smer Čierna nad Tisou;Košiceteraz;+ 18 minút;18
+2026-11-30 23:17:53;2026-11-30;23;Monday;R 10736 POVAŽANsmer Bratislava hlavná stanica;Výh. Svätý Jurprešiel stanicou teraz;+ 18 minút;18
+2026-11-30 23:17:53;2026-11-30;23;Monday;Os 8337smer Stará Ľubovňa;Poprad-Tatryteraz;+ 17 minút;17
+2026-11-30 23:17:53;2026-11-30;23;Monday;REx 1939smer Humenné;Košiceteraz;+ 16 minút;16
+2026-11-30 23:17:53;2026-11-30;23;Monday;Os 6436smer Moldava nad Bodvou mesto;Moldava nad Bodvouprišiel teraz;+ 15 minút;15
+2026-11-30 23:17:53;2026-11-30;23;Monday;mešká do 5 minút;46;52.87 %;52
+2026-11-30 23:17:53;2026-11-30;23;Monday;mešká 5-14 minút;13;14.94 %;14
+2026-11-30 23:17:53;2026-11-30;23;Monday;mešká 15-29 minút;16;18.39 %;18
+2026-11-30 23:17:53;2026-11-30;23;Monday;mešká 30-59 minút;6;6.90 %;6
+2026-11-30 23:17:53;2026-11-30;23;Monday;mešká 60 a viac minút;6;6.90 %;6
