@@ -120528,3 +120528,42 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-01 11:27:54;2026-12-01;11;Tuesday;mešká 15-29 minút;0;0.00 %;0
 2026-12-01 11:27:54;2026-12-01;11;Tuesday;mešká 30-59 minút;10;66.67 %;66
 2026-12-01 11:27:54;2026-12-01;11;Tuesday;mešká 60 a viac minút;5;33.33 %;33
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;Ex 610 TATRAN;Štrba;mešká 6 min.;6
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;Ex 621 TATRAN;Košice;v cieli meškal 53 min.;53
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;Ex 618 TATRAN;Bratislava hlavná stanica;v cieli meškal 37 min.;37
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;Ex 614 TATRAN;Košice;ide načas;0
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;Ex 620 TATRAN;Bratislava hlavná stanica;v cieli meškal 12 min.;12
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;Os 3207smer Púchov;Púchovteraz;+ 249 minút= 4 hod, 9 min.;489
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;RJ 1222 REGIOJETsmer Čierna nad Tisou št. hr.;Čierna nad Tisouteraz;+ 134 minút= 2 hod, 14 min.;254
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;Ex 502 KRIVÁŇsmer Bratislava hlavná stanica;Trenčianske Bohuslaviceprešiel stanicou teraz;+ 94 minút= 1 hod, 34 min.;154
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;Os 5113smer Nové Zámky;Nitrateraz;+ 87 minút= 1 hod, 27 min.;147
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;Os 3912smer Skalité;Kraľovanypred 8 min.;v cieli+ 78 minút= 1 hod, 18 min.;138
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;EN 443 SLOVAKIAsmer Humenné;Bánovce nad Ondavouodišiel pred 5 min.;+ 68 minút= 1 hod, 8 min.;128
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;Os 7815smer Košice;Svitteraz;+ 67 minút= 1 hod, 7 min.;127
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;Os 7811smer Košice;Margecanyprišiel pred 5 min.;+ 65 minút= 1 hod, 5 min.;125
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;Os 5013smer Topoľčany;Lužiankyteraz;+ 65 minút= 1 hod, 5 min.;125
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;REx 1805smer Nitra;Lužiankyteraz;+ 54 minút;54
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;Os 7546smer Skalité;Vrútkyteraz;+ 53 minút;53
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;R 962 ZAKARPATIAsmer Čierna nad Tisou št. hr. - MUKACEVO;Košiceteraz;+ 51 minút;51
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;Os 5146smer Trnava;Nitrateraz;+ 49 minút;49
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;EC 1215 LEO EXPRESSsmer Bratislava hlavná stanica;Kútyteraz;+ 46 minút;46
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;Ex 604 TATRANsmer Bratislava hlavná stanica;Trenčínodišiel pred 3 min.;+ 44 minút;44
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;Ex 606 TATRANsmer Bratislava hlavná stanica;Dolný Hričovodišiel pred 3 min.;+ 26 minút;26
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;R 10712 POVAŽANsmer Bratislava hlavná stanica;Cíferprišiel pred 3 min.;+ 26 minút;26
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;EC 142 OSTRAVANsmer Čadca št. hr. - Praha jih;Žilinaodišiel pred 5 min.;+ 24 minút;24
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;REx 1953smer Košice;Prešovodišiel pred 3 min.;+ 23 minút;23
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;Os 6115smer Zvolen osobná stanica;Horná Štubňateraz;+ 23 minút;23
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;Os 6412smer Moldava nad Bodvou mesto;Barcaodišiel pred 5 min.;+ 22 minút;22
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;REx 1806smer Trnava;Brestovanyodišiel pred 3 min.;+ 19 minút;19
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;R 10713 POVAŽANsmer Žilina;Leopoldovodišiel pred 3 min.;+ 19 minút;19
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;Os 9115smer Humenné;Prešovodišiel pred 5 min.;+ 18 minút;18
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;REx 1440smer Bratislava hlavná stanica;Dunajská Stredaprišiel pred 5 min.;+ 18 minút;18
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;Os 4512smer Trnava;Trnavaprišiel pred 6 min.;v cieli+ 17 minút;17
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;Os 7547smer Martin;Varínprišiel pred 3 min.;+ 16 minút;16
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;Os 2013smer Bratislava hlavná stanica;Devínska Nová Vesprišiel pred 5 min.;+ 16 minút;16
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;Os 3013smer Trnava;Bratislava-Račaodišiel pred 5 min.;+ 16 minút;16
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;mešká do 5 minút;16;30.19 %;30
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;mešká 5-14 minút;8;15.09 %;15
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;mešká 15-29 minút;14;26.42 %;26
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;mešká 30-59 minút;6;11.32 %;11
+2026-12-01 11:37:52;2026-12-01;11;Tuesday;mešká 60 a viac minút;9;16.98 %;16
