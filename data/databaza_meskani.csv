@@ -126913,3 +126913,37 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-02 16:30:18;2026-12-02;16;Wednesday;mešká 15-29 minút;10;5.92 %;5
 2026-12-02 16:30:18;2026-12-02;16;Wednesday;mešká 30-59 minút;10;5.92 %;5
 2026-12-02 16:30:18;2026-12-02;16;Wednesday;mešká 60 a viac minút;3;1.78 %;1
+2026-12-02 16:40:22;2026-12-02;16;Wednesday;Ex 610 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-02 16:40:22;2026-12-02;16;Wednesday;Ex 621 TATRAN;Výh. Paludza;mešká 2 min.;2
+2026-12-02 16:40:22;2026-12-02;16;Wednesday;Ex 618 TATRAN;Kraľovany;mešká 40 min.;40
+2026-12-02 16:40:22;2026-12-02;16;Wednesday;Ex 614 TATRAN;Výh. Svätý Jur;mešká 11 min.;11
+2026-12-02 16:40:22;2026-12-02;16;Wednesday;Ex 620 TATRAN;Ružomberok;ide načas;0
+2026-12-02 16:40:22;2026-12-02;16;Wednesday;Os 14282 NADsmer Brodské;Kútyteraz;+ 210 minút= 3 hod, 30 min.;390
+2026-12-02 16:40:22;2026-12-02;16;Wednesday;EC 189 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 180 minút= 3 hod, 0 min.;360
+2026-12-02 16:40:22;2026-12-02;16;Wednesday;ra 277 METROPOLITANsmer Štúrovo št. hr. - Budapest-Nyugati;Pribetaprešiel stanicou pred 2 min.;+ 91 minút= 1 hod, 31 min.;151
+2026-12-02 16:40:22;2026-12-02;16;Wednesday;EC 1253 LEO EXPRESSsmer Prešov;Čadcateraz;+ 86 minút= 1 hod, 26 min.;146
+2026-12-02 16:40:22;2026-12-02;16;Wednesday;EC 191 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 60 minút= 1 hod, 0 min.;120
+2026-12-02 16:40:22;2026-12-02;16;Wednesday;R 751 BOJNICEsmer Prievidza;Trnavaodišiel pred 2 min.;+ 59 minút;59
+2026-12-02 16:40:22;2026-12-02;16;Wednesday;SC 240 PENDOLINO KOŠIČANsmer Čadca št. hr. - Praha jih;Spišská Nová Vesodišiel pred 2 min.;+ 50 minút;50
+2026-12-02 16:40:22;2026-12-02;16;Wednesday;Os 4323smer Dunajská Streda;Podunajské Biskupiceodišiel teraz;+ 46 minút;46
+2026-12-02 16:40:22;2026-12-02;16;Wednesday;Ex 618 TATRANsmer Bratislava hlavná stanica;Kraľovanyodišiel pred 6 min.;+ 40 minút;40
+2026-12-02 16:40:22;2026-12-02;16;Wednesday;Ex 617 TATRANsmer Košice;Markušovceteraz;+ 35 minút;35
+2026-12-02 16:40:22;2026-12-02;16;Wednesday;Os 7521smer Prievidza;Chrenovecodišiel pred 4 min.;+ 34 minút;34
+2026-12-02 16:40:22;2026-12-02;16;Wednesday;Os 7823smer Košice;Výh. Ružínprešiel stanicou pred 3 min.;+ 33 minút;33
+2026-12-02 16:40:22;2026-12-02;16;Wednesday;EC 127 VALAŠSKÝ EXPRESsmer Púchov;Púchovpred 3 min.;+ 31 minút;31
+2026-12-02 16:40:22;2026-12-02;16;Wednesday;REx 1812smer Trnava;Zbehyodišiel pred 2 min.;+ 29 minút;29
+2026-12-02 16:40:22;2026-12-02;16;Wednesday;Os 5023smer Topoľčany;Topoľčanyprišiel teraz;v cieli+ 29 minút;29
+2026-12-02 16:40:22;2026-12-02;16;Wednesday;Ex 622 TATRANsmer Bratislava hlavná stanica;Výh. Letanovceprešiel stanicou pred 2 min.;+ 28 minút;28
+2026-12-02 16:40:22;2026-12-02;16;Wednesday;Os 5323smer Trenčín;Trenčínteraz;+ 26 minút;26
+2026-12-02 16:40:22;2026-12-02;16;Wednesday;EC 188 HORNÁDsmer Košice;Čaňateraz;+ 26 minút;26
+2026-12-02 16:40:22;2026-12-02;16;Wednesday;Os 4725smer Galanta;Bratislava hlavná stanicaodišiel pred 4 min.;+ 25 minút;25
+2026-12-02 16:40:22;2026-12-02;16;Wednesday;Zr 11446smer Bratislava hlavná stanica;Kvetoslavovodišiel pred 5 min.;+ 22 minút;22
+2026-12-02 16:40:22;2026-12-02;16;Wednesday;EC 131 BATHORYsmer Štúrovo št. hr. - Budapest-Nyugati;Sekuleprešiel stanicou pred 8 min.;+ 21 minút;21
+2026-12-02 16:40:22;2026-12-02;16;Wednesday;Os 8521smer Čierna nad Tisou;Slovenské Nové Mestoodišiel pred 9 min.;+ 17 minút;17
+2026-12-02 16:40:22;2026-12-02;16;Wednesday;R 10721 POVAŽANsmer Žilina;Žilinaprišiel teraz;v cieli+ 17 minút;17
+2026-12-02 16:40:22;2026-12-02;16;Wednesday;R 10724 POVAŽANsmer Bratislava hlavná stanica;Brestovanyprešiel stanicou teraz;+ 15 minút;15
+2026-12-02 16:40:22;2026-12-02;16;Wednesday;mešká do 5 minút;124;68.13 %;68
+2026-12-02 16:40:22;2026-12-02;16;Wednesday;mešká 5-14 minút;34;18.68 %;18
+2026-12-02 16:40:22;2026-12-02;16;Wednesday;mešká 15-29 minút;11;6.04 %;6
+2026-12-02 16:40:22;2026-12-02;16;Wednesday;mešká 30-59 minút;8;4.40 %;4
+2026-12-02 16:40:22;2026-12-02;16;Wednesday;mešká 60 a viac minút;5;2.75 %;2
