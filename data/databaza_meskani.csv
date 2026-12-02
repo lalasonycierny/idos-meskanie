@@ -128154,3 +128154,37 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-02 21:50:21;2026-12-02;21;Wednesday;mešká 15-29 minút;9;8.04 %;8
 2026-12-02 21:50:21;2026-12-02;21;Wednesday;mešká 30-59 minút;6;5.36 %;5
 2026-12-02 21:50:21;2026-12-02;21;Wednesday;mešká 60 a viac minút;7;6.25 %;6
+2026-12-02 22:00:25;2026-12-02;22;Wednesday;Ex 610 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-02 22:00:25;2026-12-02;22;Wednesday;Ex 621 TATRAN;Košice;v cieli meškal 10 min.;10
+2026-12-02 22:00:25;2026-12-02;22;Wednesday;Ex 618 TATRAN;Bratislava hlavná stanica;v cieli meškal 28 min.;28
+2026-12-02 22:00:25;2026-12-02;22;Wednesday;Ex 614 TATRAN;Bratislava hlavná stanica;v cieli meškal 7 min.;7
+2026-12-02 22:00:25;2026-12-02;22;Wednesday;Ex 620 TATRAN;Bratislava hlavná stanica;v cieli meškal 6 min.;6
+2026-12-02 22:00:25;2026-12-02;22;Wednesday;Os 14282 NADsmer Brodské;Kútyteraz;+ 530 minút= 8 hod, 50 min.;1010
+2026-12-02 22:00:25;2026-12-02;22;Wednesday;EC 189 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 500 minút= 8 hod, 20 min.;980
+2026-12-02 22:00:25;2026-12-02;22;Wednesday;EC 191 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 380 minút= 6 hod, 20 min.;740
+2026-12-02 22:00:25;2026-12-02;22;Wednesday;EC 193 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 260 minút= 4 hod, 20 min.;500
+2026-12-02 22:00:25;2026-12-02;22;Wednesday;ra 175 HUNGARIAsmer Štúrovo št. hr. - Budapest-Nyugati;Zohorprešiel stanicou pred 7 min.;+ 135 minút= 2 hod, 15 min.;255
+2026-12-02 22:00:25;2026-12-02;22;Wednesday;ra 270 METROPOLITANsmer Kúty št. hr. - Praha jih;Sekuleprešiel stanicou pred 2 min.;+ 68 minút= 1 hod, 8 min.;128
+2026-12-02 22:00:25;2026-12-02;22;Wednesday;Os 7432smer Nálepkovo;Nálepkovopred 12 min.;v cieli+ 52 minút;52
+2026-12-02 22:00:25;2026-12-02;22;Wednesday;Os 7830smer Svit;Vydrníkodišiel pred 12 min.;+ 44 minút;44
+2026-12-02 22:00:25;2026-12-02;22;Wednesday;R 10736 POVAŽANsmer Bratislava hlavná stanica;Ilavaprišiel teraz;+ 42 minút;42
+2026-12-02 22:00:25;2026-12-02;22;Wednesday;R 755 BOJNICEsmer Prievidza;Veľké Bieliceodišiel pred 8 min.;+ 41 minút;41
+2026-12-02 22:00:25;2026-12-02;22;Wednesday;Os 7454smer Dobšinská Ľadová Jaskyňa;Nálepkovoodišiel pred 12 min.;+ 39 minút;39
+2026-12-02 22:00:25;2026-12-02;22;Wednesday;Ex 642 TATRANsmer Žilina;Poprad-Tatryteraz;+ 31 minút;31
+2026-12-02 22:00:25;2026-12-02;22;Wednesday;Ex 526 KRIVÁŇsmer Bratislava hlavná stanica;Trenčianske Bohuslaviceprešiel stanicou teraz;+ 29 minút;29
+2026-12-02 22:00:25;2026-12-02;22;Wednesday;REx 7765smer Bratislava-Petržalka;Bratislava-Petržalkapred 11 min.;+ 28 minút;28
+2026-12-02 22:00:25;2026-12-02;22;Wednesday;Os 7834smer Spišská Nová Ves;Košiceodišiel pred 7 min.;+ 26 minút;26
+2026-12-02 22:00:25;2026-12-02;22;Wednesday;R 947 FATRANsmer Zvolen osobná stanica;Diviakyprešiel stanicou teraz;+ 25 minút;25
+2026-12-02 22:00:25;2026-12-02;22;Wednesday;Ex 627 TATRANsmer Košice;Malá Lodinaprešiel stanicou pred 4 min.;+ 22 minút;22
+2026-12-02 22:00:25;2026-12-02;22;Wednesday;Os 7536smer Horná Štubňa;Prievidzapred 6 min.;+ 20 minút;20
+2026-12-02 22:00:25;2026-12-02;22;Wednesday;Os 8533smer Čierna nad Tisou;Slanecteraz;+ 20 minút;20
+2026-12-02 22:00:25;2026-12-02;22;Wednesday;RJ 1011 REGIOJETsmer Košice;Štrbaodišiel pred 2 min.;+ 19 minút;19
+2026-12-02 22:00:25;2026-12-02;22;Wednesday;Os 3035smer Trnava;Odb. Vinohradyprešiel stanicou teraz;+ 19 minút;19
+2026-12-02 22:00:25;2026-12-02;22;Wednesday;Ex 628 TATRANsmer Bratislava hlavná stanica;Bytčaprešiel stanicou teraz;+ 18 minút;18
+2026-12-02 22:00:25;2026-12-02;22;Wednesday;Os 7835smer Košice;Spišské Vlachyodišiel pred 2 min.;+ 18 minút;18
+2026-12-02 22:00:25;2026-12-02;22;Wednesday;Os 3334smer Trenčín-Zlatovce;Ladceodišiel teraz;+ 16 minút;16
+2026-12-02 22:00:25;2026-12-02;22;Wednesday;mešká do 5 minút;58;55.24 %;55
+2026-12-02 22:00:25;2026-12-02;22;Wednesday;mešká 5-14 minút;23;21.90 %;21
+2026-12-02 22:00:25;2026-12-02;22;Wednesday;mešká 15-29 minút;12;11.43 %;11
+2026-12-02 22:00:25;2026-12-02;22;Wednesday;mešká 30-59 minút;6;5.71 %;5
+2026-12-02 22:00:25;2026-12-02;22;Wednesday;mešká 60 a viac minút;6;5.71 %;5
