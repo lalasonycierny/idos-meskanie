@@ -125348,3 +125348,51 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-02 10:20:46;2026-12-02;10;Wednesday;mešká 15-29 minút;20;15.38 %;15
 2026-12-02 10:20:46;2026-12-02;10;Wednesday;mešká 30-59 minút;12;9.23 %;9
 2026-12-02 10:20:46;2026-12-02;10;Wednesday;mešká 60 a viac minút;6;4.62 %;4
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;Ex 610 TATRAN;Vydrník;mešká 14 min.;14
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;Ex 621 TATRAN;Košice;v cieli meškal 43 min.;43
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;Ex 618 TATRAN;Bratislava hlavná stanica;v cieli meškal 34 min.;34
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;Ex 614 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;Ex 620 TATRAN;Bratislava hlavná stanica;v cieli meškal 98 min.;98
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;Os 6349smer Fiľakovo;Fiľakovoteraz;+ 910 minút= 15 hod, 10 min.;1810
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;RJ 1222 REGIOJETsmer Čierna nad Tisou št. hr.;Čierna nad Tisoupred 6 min.;+ 150 minút= 2 hod, 30 min.;270
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;REx 7713smer Bratislava-Petržalka;Bratislava-Petržalkateraz;+ 105 minút= 1 hod, 45 min.;165
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;RJ 1012 REGIOJETsmer Čadca št. hr. - Praha-Malešice;Výh. Letanovceprešiel stanicou teraz;+ 98 minút= 1 hod, 38 min.;158
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;R 961smer Košice;Čierna nad Tisouteraz;+ 73 minút= 1 hod, 13 min.;133
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;Os 4311smer Dunajská Streda;Kvetoslavovpred 12 min.;+ 61 minút= 1 hod, 1 min.;121
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;R 745 BOJNICEsmer Prievidza;Cíferprešiel stanicou pred 4 min.;+ 55 minút;55
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;Ex 502 KRIVÁŇsmer Bratislava hlavná stanica;Piešťanyodišiel teraz;+ 44 minút;44
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;Os 8509smer Čierna nad Tisou;Slanecodišiel pred 3 min.;+ 44 minút;44
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;EN 443 SLOVAKIAsmer Humenné;Čeľovceprešiel stanicou pred 5 min.;+ 42 minút;42
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;R 914 GEMERANsmer Zvolen osobná stanica;Výh. Drienovecprešiel stanicou pred 3 min.;+ 40 minút;40
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;REx 1951smer Košice;Drienovská Nová Vesprešiel stanicou teraz;+ 40 minút;40
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;REx 2511smer Devínska Nová Ves št. hr. - Wien Hauptbahnhof (in Wbf;Bratislava hlavná stanicateraz;+ 40 minút;40
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;REx 1948smer Lipany;Sabinovodišiel pred 8 min.;+ 39 minút;39
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;EC 185 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcaodišiel pred 3 min.;+ 38 minút;38
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;REx 7717smer Bratislava-Petržalka;Bratislava-Petržalkapred 9 min.;v cieli+ 37 minút;37
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;Ex 604 TATRANsmer Bratislava hlavná stanica;Považská Bystricaodišiel pred 4 min.;+ 35 minút;35
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;Os 7806smer Svit;Svitpred 7 min.;v cieli+ 32 minút;32
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;Ex 505 KRIVÁŇsmer Košice;Markušovceprešiel stanicou pred 4 min.;+ 29 minút;29
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;Ex 612 TATRANsmer Bratislava hlavná stanica;Kostoľany nad Hornádomprešiel stanicou teraz;+ 29 minút;29
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;Os 4511smer Galanta;Galantaprišiel teraz;v cieli+ 27 minút;27
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;Os 5113smer Nové Zámky;Nitrapred 4 min.;+ 25 minút;25
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;Os 7911smer Trstená;Medzibrodie nad Oravouodišiel teraz;+ 23 minút;23
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;Ex 607 TATRANsmer Košice;Východnáprešiel stanicou pred 4 min.;+ 23 minút;23
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;Ex 603 TATRANsmer Košice;Košiceprišiel teraz;v cieli+ 22 minút;22
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;Os 7811smer Košice;Malá Lodinaodišiel teraz;+ 20 minút;20
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;Ex 613 TATRANsmer Košice;Piešťanyodišiel teraz;+ 20 minút;20
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;EC 182 HORNÁDsmer Košice;Barcaprišiel pred 3 min.;+ 19 minút;19
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;REx 1806smer Trnava;Zbehyodišiel pred 4 min.;+ 18 minút;18
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;Os 2010smer Kúty;Zohorodišiel pred 4 min.;+ 18 minút;18
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;Ex 606 TATRANsmer Bratislava hlavná stanica;Vrútkyodišiel teraz;+ 17 minút;17
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;Ex 608 TATRANsmer Bratislava hlavná stanica;Liptovský Hrádokprešiel stanicou pred 3 min.;+ 17 minút;17
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;Os 3113smer Trenčín;Poriadieodišiel pred 4 min.;+ 17 minút;17
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;Os 5911smer Levice;Želiezovceodišiel teraz;+ 17 minút;17
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;REx 1805smer Nitra;Lužiankypred 9 min.;+ 16 minút;16
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;Os 2611smer Trnava;Šelpiceodišiel teraz;+ 16 minút;16
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;Os 3110smer Myjava;Myjavaprišiel pred 14 min.;v cieli+ 16 minút;16
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;Ex 611 TATRANsmer Košice;Považská Bystricaodišiel pred 4 min.;+ 15 minút;15
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;mešká do 5 minút;49;37.98 %;37
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;mešká 5-14 minút;42;32.56 %;32
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;mešká 15-29 minút;20;15.50 %;15
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;mešká 30-59 minút;12;9.30 %;9
+2026-12-02 10:30:23;2026-12-02;10;Wednesday;mešká 60 a viac minút;6;4.65 %;4
