@@ -128221,3 +128221,39 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-02 22:10:25;2026-12-02;22;Wednesday;mešká 15-29 minút;12;11.76 %;11
 2026-12-02 22:10:25;2026-12-02;22;Wednesday;mešká 30-59 minút;5;4.90 %;4
 2026-12-02 22:10:25;2026-12-02;22;Wednesday;mešká 60 a viac minút;6;5.88 %;5
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;Ex 610 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;Ex 621 TATRAN;Košice;v cieli meškal 10 min.;10
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;Ex 618 TATRAN;Bratislava hlavná stanica;v cieli meškal 28 min.;28
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;Ex 614 TATRAN;Bratislava hlavná stanica;v cieli meškal 7 min.;7
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;Ex 620 TATRAN;Bratislava hlavná stanica;v cieli meškal 6 min.;6
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;Os 14282 NADsmer Brodské;Kútyteraz;+ 550 minút= 9 hod, 10 min.;1090
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;EC 189 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 520 minút= 8 hod, 40 min.;1000
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;EC 191 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 400 minút= 6 hod, 40 min.;760
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;EC 193 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 280 minút= 4 hod, 40 min.;520
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;ra 175 HUNGARIAsmer Štúrovo št. hr. - Budapest-Nyugati;Bratislava-Lamačprešiel stanicou pred 9 min.;+ 135 minút= 2 hod, 15 min.;255
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;EC 1250 Leo Expresssmer Čadca št. hr. - Praha hl.n.;Prešovodišiel teraz;+ 89 minút= 1 hod, 29 min.;149
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;ra 270 METROPOLITANsmer Kúty št. hr. - Praha jih;Kúty št. hr.pred 12 min.;v cieli+ 64 minút= 1 hod, 4 min.;124
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;Os 7830smer Svit;Poprad-Tatryodišiel pred 3 min.;+ 54 minút;54
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;R 10736 POVAŽANsmer Bratislava hlavná stanica;Trenčín-Zlatovceodišiel teraz;+ 40 minút;40
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;R 755 BOJNICEsmer Prievidza;Novákyprišiel teraz;+ 38 minút;38
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;Os 7454smer Dobšinská Ľadová Jaskyňa;Mlynkyodišiel teraz;+ 37 minút;37
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;Ex 642 TATRANsmer Žilina;Výh. Lučivnáprešiel stanicou teraz;+ 36 minút;36
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;Ex 526 KRIVÁŇsmer Bratislava hlavná stanica;Veľké Kostoľanyprešiel stanicou pred 2 min.;+ 28 minút;28
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;Os 7834smer Spišská Nová Ves;Malá Lodinaodišiel teraz;+ 25 minút;25
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;REx 7765smer Bratislava-Petržalka;Bratislava-Petržalkaprišiel pred 8 min.;v cieli+ 24 minút;24
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;Ex 627 TATRANsmer Košice;Košiceprišiel pred 5 min.;v cieli+ 21 minút;21
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;R 947 FATRANsmer Zvolen osobná stanica;Harmanec jaskyňaprešiel stanicou pred 2 min.;+ 21 minút;21
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;RJ 1011 REGIOJETsmer Košice;Poprad-Tatryodišiel pred 3 min.;+ 20 minút;20
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;Os 3035smer Trnava;Pezinokodišiel pred 2 min.;+ 20 minút;20
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;EN 476 METROPOLsmer Kúty št. hr. - Břeclav os.n.;Bratislava hlavná stanicaodišiel teraz;+ 20 minút;20
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;Os 8533smer Čierna nad Tisou;Kuzmiceodišiel pred 6 min.;+ 20 minút;20
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;Os 7835smer Košice;Výh. Ružínprešiel stanicou teraz;+ 18 minút;18
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;Ex 628 TATRANsmer Bratislava hlavná stanica;Púchovodišiel pred 3 min.;+ 17 minút;17
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;Os 3334smer Trenčín-Zlatovce;Trenčianska Tepláodišiel pred 4 min.;+ 16 minút;16
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;Os 3134smer Myjava;Myjavaprišiel pred 3 min.;v cieli+ 15 minút;15
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;R 10737 POVAŽANsmer Považská Bystrica;Pezinokprišiel teraz;+ 15 minút;15
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;mešká do 5 minút;47;48.96 %;48
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;mešká 5-14 minút;23;23.96 %;23
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;mešká 15-29 minút;14;14.58 %;14
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;mešká 30-59 minút;5;5.21 %;5
+2026-12-02 22:20:18;2026-12-02;22;Wednesday;mešká 60 a viac minút;7;7.29 %;7
