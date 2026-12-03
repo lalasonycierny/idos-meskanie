@@ -130815,3 +130815,25 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-03 17:00:16;2026-12-03;17;Thursday;mešká 15-29 minút;7;4.14 %;4
 2026-12-03 17:00:16;2026-12-03;17;Thursday;mešká 30-59 minút;2;1.18 %;1
 2026-12-03 17:00:16;2026-12-03;17;Thursday;mešká 60 a viac minút;2;1.18 %;1
+2026-12-03 17:10:23;2026-12-03;17;Thursday;Ex 610 TATRAN;Bratislava hlavná stanica;v cieli meškal 31 min.;31
+2026-12-03 17:10:23;2026-12-03;17;Thursday;Ex 621 TATRAN;Východná;ide načas;0
+2026-12-03 17:10:23;2026-12-03;17;Thursday;Ex 618 TATRAN;Ilava;mešká 1 min.;1
+2026-12-03 17:10:23;2026-12-03;17;Thursday;Ex 614 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-03 17:10:23;2026-12-03;17;Thursday;Ex 620 TATRAN;Kraľovany;mešká 11 min.;11
+2026-12-03 17:10:23;2026-12-03;17;Thursday;EC 189 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 210 minút= 3 hod, 30 min.;390
+2026-12-03 17:10:23;2026-12-03;17;Thursday;EC 191 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 90 minút= 1 hod, 30 min.;150
+2026-12-03 17:10:23;2026-12-03;17;Thursday;R 10721 POVAŽANsmer Žilina;Žilinateraz;v cieli+ 46 minút;46
+2026-12-03 17:10:23;2026-12-03;17;Thursday;EC 143 OSTRAVANsmer Žilina;Čadcapred 5 min.;+ 23 minút;23
+2026-12-03 17:10:23;2026-12-03;17;Thursday;SC 240 PENDOLINO KOŠIČANsmer Čadca št. hr. - Praha jih;Liptovský Hrádokprešiel stanicou pred 5 min.;+ 22 minút;22
+2026-12-03 17:10:23;2026-12-03;17;Thursday;Ex 623 TATRANsmer Košice;Potok odb.prešiel stanicou pred 10 min.;+ 21 minút;21
+2026-12-03 17:10:23;2026-12-03;17;Thursday;Os 8522smer Prešov;Prešovprišiel pred 6 min.;v cieli+ 21 minút;21
+2026-12-03 17:10:23;2026-12-03;17;Thursday;REx 1812smer Trnava;Brestovanyodišiel pred 6 min.;+ 18 minút;18
+2026-12-03 17:10:23;2026-12-03;17;Thursday;Os 9127smer Humenné;Prešovodišiel pred 5 min.;+ 16 minút;16
+2026-12-03 17:10:23;2026-12-03;17;Thursday;R 751 BOJNICEsmer Prievidza;Bošanyprišiel teraz;+ 16 minút;16
+2026-12-03 17:10:23;2026-12-03;17;Thursday;R 10725 POVAŽANsmer Žilina;Piešťanyodišiel teraz;+ 15 minút;15
+2026-12-03 17:10:23;2026-12-03;17;Thursday;Os 7822smer Svit;Spišská Nová Vesodišiel pred 6 min.;+ 15 minút;15
+2026-12-03 17:10:23;2026-12-03;17;Thursday;mešká do 5 minút;111;64.53 %;64
+2026-12-03 17:10:23;2026-12-03;17;Thursday;mešká 5-14 minút;49;28.49 %;28
+2026-12-03 17:10:23;2026-12-03;17;Thursday;mešká 15-29 minút;9;5.23 %;5
+2026-12-03 17:10:23;2026-12-03;17;Thursday;mešká 30-59 minút;1;0.58 %;0
+2026-12-03 17:10:23;2026-12-03;17;Thursday;mešká 60 a viac minút;2;1.16 %;1
