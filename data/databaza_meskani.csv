@@ -131416,3 +131416,24 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-03 22:20:15;2026-12-03;22;Thursday;mešká 15-29 minút;6;7.14 %;7
 2026-12-03 22:20:15;2026-12-03;22;Thursday;mešká 30-59 minút;3;3.57 %;3
 2026-12-03 22:20:15;2026-12-03;22;Thursday;mešká 60 a viac minút;4;4.76 %;4
+2026-12-03 22:30:15;2026-12-03;22;Thursday;Ex 610 TATRAN;Bratislava hlavná stanica;v cieli meškal 31 min.;31
+2026-12-03 22:30:15;2026-12-03;22;Thursday;Ex 621 TATRAN;Košice;v cieli meškal 12 min.;12
+2026-12-03 22:30:15;2026-12-03;22;Thursday;Ex 618 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-03 22:30:15;2026-12-03;22;Thursday;Ex 614 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-03 22:30:15;2026-12-03;22;Thursday;Ex 620 TATRAN;Žilina predmestie;mešká 7 min.;7
+2026-12-03 22:30:15;2026-12-03;22;Thursday;EC 189 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 529 minút= 8 hod, 49 min.;1009
+2026-12-03 22:30:15;2026-12-03;22;Thursday;EC 191 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 409 minút= 6 hod, 49 min.;769
+2026-12-03 22:30:15;2026-12-03;22;Thursday;EC 193 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 289 minút= 4 hod, 49 min.;529
+2026-12-03 22:30:15;2026-12-03;22;Thursday;Ex 18640 REGIOJETsmer Bratislava hlavná stanica;Malackyprešiel stanicou pred 10 min.;+ 90 minút= 1 hod, 30 min.;150
+2026-12-03 22:30:15;2026-12-03;22;Thursday;ra 175 HUNGARIAsmer Štúrovo št. hr. - Budapest-Nyugati;Štúrovoteraz;+ 65 minút= 1 hod, 5 min.;125
+2026-12-03 22:30:15;2026-12-03;22;Thursday;R 947 FATRANsmer Zvolen osobná stanica;Odb. Dolná Štubňaprešiel stanicou pred 2 min.;+ 46 minút;46
+2026-12-03 22:30:15;2026-12-03;22;Thursday;EC 283 Metropolitan Slovenská strelasmer Nové Zámky;Zohorprešiel stanicou pred 13 min.;+ 40 minút;40
+2026-12-03 22:30:15;2026-12-03;22;Thursday;EN 476 METROPOLsmer Kúty št. hr. - Břeclav os.n.;Bratislava hlavná stanicaodišiel pred 5 min.;+ 25 minút;25
+2026-12-03 22:30:15;2026-12-03;22;Thursday;Ex 642 TATRANsmer Žilina;Liptovský Hrádokprešiel stanicou pred 2 min.;+ 17 minút;17
+2026-12-03 22:30:15;2026-12-03;22;Thursday;Os 7835smer Košice;Malá Lodinaodišiel pred 6 min.;+ 17 minút;17
+2026-12-03 22:30:15;2026-12-03;22;Thursday;Os 5159smer Nitra;Brestovanyodišiel teraz;+ 15 minút;15
+2026-12-03 22:30:15;2026-12-03;22;Thursday;mešká do 5 minút;52;66.67 %;66
+2026-12-03 22:30:15;2026-12-03;22;Thursday;mešká 5-14 minút;15;19.23 %;19
+2026-12-03 22:30:15;2026-12-03;22;Thursday;mešká 15-29 minút;4;5.13 %;5
+2026-12-03 22:30:15;2026-12-03;22;Thursday;mešká 30-59 minút;2;2.56 %;2
+2026-12-03 22:30:15;2026-12-03;22;Thursday;mešká 60 a viac minút;5;6.41 %;6
