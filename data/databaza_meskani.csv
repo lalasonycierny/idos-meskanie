@@ -128755,3 +128755,18 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-03 01:50:20;2026-12-03;1;Thursday;mešká 15-29 minút;1;12.50 %;12
 2026-12-03 01:50:20;2026-12-03;1;Thursday;mešká 30-59 minút;0;0.00 %;0
 2026-12-03 01:50:20;2026-12-03;1;Thursday;mešká 60 a viac minút;3;37.50 %;37
+2026-12-03 02:00:23;2026-12-03;2;Thursday;Ex 610 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-03 02:00:23;2026-12-03;2;Thursday;Ex 621 TATRAN;Košice;v cieli meškal 10 min.;10
+2026-12-03 02:00:23;2026-12-03;2;Thursday;Ex 618 TATRAN;Bratislava hlavná stanica;v cieli meškal 28 min.;28
+2026-12-03 02:00:23;2026-12-03;2;Thursday;Ex 614 TATRAN;Bratislava hlavná stanica;v cieli meškal 7 min.;7
+2026-12-03 02:00:23;2026-12-03;2;Thursday;Ex 620 TATRAN;Bratislava hlavná stanica;v cieli meškal 6 min.;6
+2026-12-03 02:00:23;2026-12-03;2;Thursday;EC 191 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 620 minút= 10 hod, 20 min.;1220
+2026-12-03 02:00:23;2026-12-03;2;Thursday;EC 193 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 500 minút= 8 hod, 20 min.;980
+2026-12-03 02:00:23;2026-12-03;2;Thursday;EC 1250 Leo Expresssmer Čadca št. hr. - Praha hl.n.;Čadcapred 7 min.;v cieli+ 70 minút= 1 hod, 10 min.;130
+2026-12-03 02:00:23;2026-12-03;2;Thursday;EC 1263smer Prešov;Čadcateraz;+ 61 minút= 1 hod, 1 min.;121
+2026-12-03 02:00:23;2026-12-03;2;Thursday;R 680 ZEMPLÍNsmer Bratislava hlavná stanica;Liptovský Hrádokprešiel stanicou pred 4 min.;+ 15 minút;15
+2026-12-03 02:00:23;2026-12-03;2;Thursday;mešká do 5 minút;3;37.50 %;37
+2026-12-03 02:00:23;2026-12-03;2;Thursday;mešká 5-14 minút;0;0.00 %;0
+2026-12-03 02:00:23;2026-12-03;2;Thursday;mešká 15-29 minút;1;12.50 %;12
+2026-12-03 02:00:23;2026-12-03;2;Thursday;mešká 30-59 minút;0;0.00 %;0
+2026-12-03 02:00:23;2026-12-03;2;Thursday;mešká 60 a viac minút;4;50.00 %;50
