@@ -131624,3 +131624,24 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-03 23:50:15;2026-12-03;23;Thursday;mešká 15-29 minút;7;20.59 %;20
 2026-12-03 23:50:15;2026-12-03;23;Thursday;mešká 30-59 minút;3;8.82 %;8
 2026-12-03 23:50:15;2026-12-03;23;Thursday;mešká 60 a viac minút;3;8.82 %;8
+2026-12-04 00:00:16;2026-12-04;0;Friday;Ex 610 TATRAN;Bratislava hlavná stanica;v cieli meškal 31 min.;31
+2026-12-04 00:00:16;2026-12-04;0;Friday;Ex 621 TATRAN;Košice;v cieli meškal 12 min.;12
+2026-12-04 00:00:16;2026-12-04;0;Friday;Ex 618 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-04 00:00:16;2026-12-04;0;Friday;Ex 614 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-04 00:00:16;2026-12-04;0;Friday;Ex 620 TATRAN;Žilina predmestie;mešká 7 min.;7
+2026-12-04 00:00:16;2026-12-04;0;Friday;EC 189 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcapred 2 min.;+ 618 minút= 10 hod, 18 min.;1218
+2026-12-04 00:00:16;2026-12-04;0;Friday;EC 191 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcapred 2 min.;+ 498 minút= 8 hod, 18 min.;978
+2026-12-04 00:00:16;2026-12-04;0;Friday;EC 193 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcapred 2 min.;+ 378 minút= 6 hod, 18 min.;738
+2026-12-04 00:00:16;2026-12-04;0;Friday;Os 7237smer Brezno mesto;Dubováodišiel pred 2 min.;+ 43 minút;43
+2026-12-04 00:00:16;2026-12-04;0;Friday;Os 5138smer Nitra;Bánovodišiel pred 3 min.;+ 33 minút;33
+2026-12-04 00:00:16;2026-12-04;0;Friday;RJ 1020 REGIOJETsmer Čadca št. hr. - Praha-Malešice;Východnáprešiel stanicou pred 8 min.;+ 29 minút;29
+2026-12-04 00:00:16;2026-12-04;0;Friday;Ex 631 TATRANsmer Košice;Malá Lodinaprešiel stanicou pred 2 min.;+ 24 minút;24
+2026-12-04 00:00:16;2026-12-04;0;Friday;Os 7873smer Margecany;Spišské Vlachyodišiel pred 2 min.;+ 18 minút;18
+2026-12-04 00:00:16;2026-12-04;0;Friday;REx 1939smer Humenné;Výh. Slivníkprešiel stanicou pred 7 min.;+ 17 minút;17
+2026-12-04 00:00:16;2026-12-04;0;Friday;Os 8537smer Čierna nad Tisou;Slanecodišiel pred 2 min.;+ 16 minút;16
+2026-12-04 00:00:16;2026-12-04;0;Friday;RJ 1011 REGIOJETsmer Košice;Kostoľany nad Hornádomprešiel stanicou pred 5 min.;+ 15 minút;15
+2026-12-04 00:00:16;2026-12-04;0;Friday;mešká do 5 minút;15;53.57 %;53
+2026-12-04 00:00:16;2026-12-04;0;Friday;mešká 5-14 minút;2;7.14 %;7
+2026-12-04 00:00:16;2026-12-04;0;Friday;mešká 15-29 minút;6;21.43 %;21
+2026-12-04 00:00:16;2026-12-04;0;Friday;mešká 30-59 minút;2;7.14 %;7
+2026-12-04 00:00:16;2026-12-04;0;Friday;mešká 60 a viac minút;3;10.71 %;10
