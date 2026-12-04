@@ -1,6 +1,7 @@
 ﻿Vlak;Zaznamov;Priemer;Median;P90;Max;Std;Meskaju_pct;Nad5_pct;Nad15_pct;Nad60_pct
 Os 6333 6333smer Jesenské;7;20.57;21.0;22.4;23;1.99;100.0;100.0;100.0;0.0
-Os 8925smer Medzilaborce mesto;10;20.7;17.5;32.0;32;6.18;100.0;100.0;100.0;0.0
+Os 4320smer Bratislava hlavná stanica;20;20.8;20.5;26.0;29;3.44;100.0;100.0;100.0;0.0
+Os 4364smer Bratislava hlavná stanica;16;22.0;19.5;31.0;31;5.39;100.0;100.0;100.0;0.0
 Os 4360smer Bratislava-Nové Mesto;6;25.5;26.0;33.0;33;7.64;100.0;100.0;100.0;0.0
 Os 4360smer Bratislava hlavná stanica;6;26.33;27.0;28.0;28;1.97;100.0;100.0;100.0;0.0
 Os 4346smer Bratislava hlavná stanica;19;19.26;19.0;21.4;24;2.21;100.0;100.0;100.0;0.0
@@ -12,5 +13,4 @@ Os 4327smer Dunajská Streda;24;26.25;28.0;31.7;34;5.14;100.0;100.0;100.0;0.0
 Os 4326smer Bratislava-Nové Mesto;8;33.88;35.5;37.3;38;4.49;100.0;100.0;100.0;0.0
 Os 4322smer Bratislava-Nové Mesto;11;27.36;30.0;38.0;38;7.37;100.0;100.0;100.0;0.0
 Os 8580smer Prešov;13;22.77;23.0;26.0;31;4.27;100.0;100.0;100.0;0.0
-Os 4320smer Bratislava hlavná stanica;20;20.8;20.5;26.0;29;3.44;100.0;100.0;100.0;0.0
-Os 4318smer Bratislava hlavná stanica;30;27.87;27.5;40.1;42;7.29;100.0;100.0;100.0;0.0
+Os 8925smer Medzilaborce mesto;10;20.7;17.5;32.0;32;6.18;100.0;100.0;100.0;0.0
