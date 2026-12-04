@@ -133806,3 +133806,42 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-04 15:00:39;2026-12-04;15;Friday;mešká 15-29 minút;17;10.24 %;10
 2026-12-04 15:00:39;2026-12-04;15;Friday;mešká 30-59 minút;7;4.22 %;4
 2026-12-04 15:00:39;2026-12-04;15;Friday;mešká 60 a viac minút;3;1.81 %;1
+2026-12-04 15:10:38;2026-12-04;15;Friday;Ex 610 TATRAN;Šenkvice;mešká 48 min.;48
+2026-12-04 15:10:38;2026-12-04;15;Friday;Ex 621 TATRAN;Považská Bystrica;mešká 2 min.;2
+2026-12-04 15:10:38;2026-12-04;15;Friday;Ex 618 TATRAN;Štrba;mešká 18 min.;18
+2026-12-04 15:10:38;2026-12-04;15;Friday;Ex 614 TATRAN;Ilava;mešká 1 min.;1
+2026-12-04 15:10:38;2026-12-04;15;Friday;Ex 620 TATRAN;Markušovce;mešká 17 min.;17
+2026-12-04 15:10:38;2026-12-04;15;Friday;EC 189 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 90 minút= 1 hod, 30 min.;150
+2026-12-04 15:10:38;2026-12-04;15;Friday;REx 7733smer Bratislava-Petržalka;Bratislava-Petržalkateraz;+ 85 minút= 1 hod, 25 min.;145
+2026-12-04 15:10:38;2026-12-04;15;Friday;EC 186 HORNÁDsmer Košice;Čaňateraz;+ 56 minút;56
+2026-12-04 15:10:38;2026-12-04;15;Friday;Ex 610 TATRANsmer Bratislava hlavná stanica;Šenkviceodišiel pred 3 min.;+ 48 minút;48
+2026-12-04 15:10:38;2026-12-04;15;Friday;EC 1216 LEO EXPRESSsmer Kúty št. hr. - Praha hl.n.;Kúty št. hr.pred 2 min.;v cieli+ 47 minút;47
+2026-12-04 15:10:38;2026-12-04;15;Friday;R 10717 POVAŽANsmer Žilina;Žilinateraz;v cieli+ 47 minút;47
+2026-12-04 15:10:38;2026-12-04;15;Friday;Os 4721smer Galanta;Bernolákovoodišiel pred 8 min.;+ 34 minút;34
+2026-12-04 15:10:38;2026-12-04;15;Friday;R 10719 POVAŽANsmer Púchov;Dubnica nad Váhomprišiel teraz;+ 33 minút;33
+2026-12-04 15:10:38;2026-12-04;15;Friday;Os 8519smer Čierna nad Tisou;Ruskovodišiel pred 2 min.;+ 33 minút;33
+2026-12-04 15:10:38;2026-12-04;15;Friday;Os 1345smer Rusovce št. hr. - Hegyeshalom;Rusovceteraz;+ 29 minút;29
+2026-12-04 15:10:38;2026-12-04;15;Friday;REx 7737smer Bratislava-Petržalka;Bratislava-Petržalkateraz;+ 26 minút;26
+2026-12-04 15:10:38;2026-12-04;15;Friday;Os 7818smer Svit;Markušovceodišiel pred 4 min.;+ 26 minút;26
+2026-12-04 15:10:38;2026-12-04;15;Friday;EC 140 OSTRAVANsmer Čadca št. hr. - Praha jih;Kysucké Nové Mestoprešiel stanicou teraz;+ 23 minút;23
+2026-12-04 15:10:38;2026-12-04;15;Friday;Os 7254smer Banská Bystrica;Polomkaodišiel pred 3 min.;+ 23 minút;23
+2026-12-04 15:10:38;2026-12-04;15;Friday;RJ 1043 REGIOJETsmer Bratislava hlavná stanica;Veľké Leváreprešiel stanicou pred 4 min.;+ 20 minút;20
+2026-12-04 15:10:38;2026-12-04;15;Friday;Os 2020smer Kúty;Devínska Nová Vesodišiel teraz;+ 19 minút;19
+2026-12-04 15:10:38;2026-12-04;15;Friday;REx 1871smer Nové Zámky;Nové Zámkyprišiel pred 4 min.;v cieli+ 18 minút;18
+2026-12-04 15:10:38;2026-12-04;15;Friday;ra 276 METROPOLITANsmer Kúty št. hr. - Praha jih;Sekuleprešiel stanicou pred 3 min.;+ 18 minút;18
+2026-12-04 15:10:38;2026-12-04;15;Friday;Ex 618 TATRANsmer Bratislava hlavná stanica;Štrbateraz;+ 18 minút;18
+2026-12-04 15:10:38;2026-12-04;15;Friday;Ex 620 TATRANsmer Bratislava hlavná stanica;Markušovceprešiel stanicou teraz;+ 17 minút;17
+2026-12-04 15:10:38;2026-12-04;15;Friday;Os 2021smer Bratislava hlavná stanica;Bratislava-Lamačodišiel pred 2 min.;+ 17 minút;17
+2026-12-04 15:10:38;2026-12-04;15;Friday;Os 7823smer Košice;Spišská Nová Vesodišiel pred 8 min.;+ 16 minút;16
+2026-12-04 15:10:38;2026-12-04;15;Friday;R 939 FATRANsmer Zvolen osobná stanica;Čremošnéprešiel stanicou pred 3 min.;+ 16 minút;16
+2026-12-04 15:10:38;2026-12-04;15;Friday;Ex 613 TATRANsmer Košice;Kysakodišiel pred 2 min.;+ 16 minút;16
+2026-12-04 15:10:38;2026-12-04;15;Friday;Os 7564smer Vrútky;Vrútkyprišiel pred 9 min.;v cieli+ 16 minút;16
+2026-12-04 15:10:38;2026-12-04;15;Friday;R 347 KYSUČANsmer Žilina;Čadcapred 4 min.;+ 15 minút;15
+2026-12-04 15:10:38;2026-12-04;15;Friday;Os 8520smer Prešov;Košicepred 3 min.;+ 15 minút;15
+2026-12-04 15:10:38;2026-12-04;15;Friday;Os 3425smer Liptovský Mikuláš;Čadcaprišiel teraz;+ 15 minút;15
+2026-12-04 15:10:38;2026-12-04;15;Friday;Os 6220smer Zvolen osobná stanica;Kriváňodišiel pred 2 min.;+ 15 minút;15
+2026-12-04 15:10:38;2026-12-04;15;Friday;mešká do 5 minút;103;58.52 %;58
+2026-12-04 15:10:38;2026-12-04;15;Friday;mešká 5-14 minút;44;25.00 %;25
+2026-12-04 15:10:38;2026-12-04;15;Friday;mešká 15-29 minút;20;11.36 %;11
+2026-12-04 15:10:38;2026-12-04;15;Friday;mešká 30-59 minút;7;3.98 %;3
+2026-12-04 15:10:38;2026-12-04;15;Friday;mešká 60 a viac minút;2;1.14 %;1
