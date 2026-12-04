@@ -133637,3 +133637,35 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-04 14:10:20;2026-12-04;14;Friday;mešká 15-29 minút;14;8.33 %;8
 2026-12-04 14:10:20;2026-12-04;14;Friday;mešká 30-59 minút;7;4.17 %;4
 2026-12-04 14:10:20;2026-12-04;14;Friday;mešká 60 a viac minút;4;2.38 %;2
+2026-12-04 14:20:25;2026-12-04;14;Friday;Ex 610 TATRAN;Trenčianske Bohuslavice;mešká 47 min.;47
+2026-12-04 14:20:25;2026-12-04;14;Friday;Ex 621 TATRAN;Výh. Horná Streda;mešká 5 min.;5
+2026-12-04 14:20:25;2026-12-04;14;Friday;Ex 618 TATRAN;Spišská Nová Ves;mešká 14 min.;14
+2026-12-04 14:20:25;2026-12-04;14;Friday;Ex 614 TATRAN;Vrútky;mešká 3 min.;3
+2026-12-04 14:20:25;2026-12-04;14;Friday;Ex 620 TATRAN;Výh. Ružín;mešká 3 min.;3
+2026-12-04 14:20:25;2026-12-04;14;Friday;REx 7729smer Bratislava-Petržalka;Bratislava-Petržalkateraz;+ 95 minút= 1 hod, 35 min.;155
+2026-12-04 14:20:25;2026-12-04;14;Friday;EC 1216 LEO EXPRESSsmer Kúty št. hr. - Praha hl.n.;Bratislava-Lamačprešiel stanicou teraz;+ 69 minút= 1 hod, 9 min.;129
+2026-12-04 14:20:25;2026-12-04;14;Friday;Ex 610 TATRANsmer Bratislava hlavná stanica;Trenčianske Bohuslaviceprešiel stanicou pred 2 min.;+ 47 minút;47
+2026-12-04 14:20:25;2026-12-04;14;Friday;R 10717 POVAŽANsmer Žilina;Trenčianska Tepláodišiel pred 2 min.;+ 46 minút;46
+2026-12-04 14:20:25;2026-12-04;14;Friday;REx 7736smer Bratislava-Petržalka št. - Wien Hauptbahnhof (in Wbf;Bratislava-Petržalka št. hr.pred 10 min.;+ 42 minút;42
+2026-12-04 14:20:25;2026-12-04;14;Friday;EC 189 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 40 minút;40
+2026-12-04 14:20:25;2026-12-04;14;Friday;Os 4718smer Bratislava hlavná stanica;Bernolákovoodišiel pred 6 min.;+ 40 minút;40
+2026-12-04 14:20:25;2026-12-04;14;Friday;Os 7548smer Skalité;Krásno nad Kysucouodišiel teraz;+ 36 minút;36
+2026-12-04 14:20:25;2026-12-04;14;Friday;REx 7733smer Bratislava-Petržalka;Bratislava-Petržalkateraz;+ 36 minút;36
+2026-12-04 14:20:25;2026-12-04;14;Friday;REx 1956smer Lipany;Sabinovodišiel pred 2 min.;+ 34 minút;34
+2026-12-04 14:20:25;2026-12-04;14;Friday;R 10719 POVAŽANsmer Púchov;Veľké Kostoľanyprešiel stanicou teraz;+ 33 minút;33
+2026-12-04 14:20:25;2026-12-04;14;Friday;R 937 FATRANsmer Zvolen osobná stanica;Sliač kúpeleodišiel pred 2 min.;+ 30 minút;30
+2026-12-04 14:20:25;2026-12-04;14;Friday;Os 8519smer Čierna nad Tisou;Kostoľany nad Hornádomodišiel pred 2 min.;+ 28 minút;28
+2026-12-04 14:20:25;2026-12-04;14;Friday;Os 7251smer Červená Skala;Heľpaodišiel pred 2 min.;+ 26 minút;26
+2026-12-04 14:20:25;2026-12-04;14;Friday;Os 8516smer Prešov;Prešovprišiel pred 12 min.;v cieli+ 26 minút;26
+2026-12-04 14:20:25;2026-12-04;14;Friday;Os 7319smer Zvolen osobná stanica;Vlkanovápred 10 min.;+ 20 minút;20
+2026-12-04 14:20:25;2026-12-04;14;Friday;ra 276 METROPOLITANsmer Kúty št. hr. - Praha jih;Bratislava hlavná stanicaodišiel pred 2 min.;+ 18 minút;18
+2026-12-04 14:20:25;2026-12-04;14;Friday;Os 1342smer Bratislava-Nové Mesto;Rusovcepred 6 min.;+ 17 minút;17
+2026-12-04 14:20:25;2026-12-04;14;Friday;Ex 611 TATRANsmer Košice;Kostoľany nad Hornádomprešiel stanicou pred 7 min.;+ 16 minút;16
+2026-12-04 14:20:25;2026-12-04;14;Friday;SC 241 PENDOLINO KOŠIČANsmer Košice;Kysakodišiel teraz;+ 16 minút;16
+2026-12-04 14:20:25;2026-12-04;14;Friday;Os 7565smer Horná Štubňa obec;Horná Štubňa obecprišiel pred 2 min.;v cieli+ 15 minút;15
+2026-12-04 14:20:25;2026-12-04;14;Friday;Os 4719smer Galanta;Galantaprišiel pred 7 min.;v cieli+ 15 minút;15
+2026-12-04 14:20:25;2026-12-04;14;Friday;mešká do 5 minút;100;60.24 %;60
+2026-12-04 14:20:25;2026-12-04;14;Friday;mešká 5-14 minút;44;26.51 %;26
+2026-12-04 14:20:25;2026-12-04;14;Friday;mešká 15-29 minút;10;6.02 %;6
+2026-12-04 14:20:25;2026-12-04;14;Friday;mešká 30-59 minút;10;6.02 %;6
+2026-12-04 14:20:25;2026-12-04;14;Friday;mešká 60 a viac minút;2;1.20 %;1
