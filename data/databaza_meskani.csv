@@ -132136,3 +132136,20 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-04 05:50:20;2026-12-04;5;Friday;mešká 15-29 minút;4;2.50 %;2
 2026-12-04 05:50:20;2026-12-04;5;Friday;mešká 30-59 minút;1;0.63 %;0
 2026-12-04 05:50:20;2026-12-04;5;Friday;mešká 60 a viac minút;1;0.63 %;0
+2026-12-04 06:00:25;2026-12-04;6;Friday;Ex 610 TATRAN;Bratislava hlavná stanica;v cieli meškal 31 min.;31
+2026-12-04 06:00:25;2026-12-04;6;Friday;Ex 621 TATRAN;Košice;v cieli meškal 12 min.;12
+2026-12-04 06:00:25;2026-12-04;6;Friday;Ex 618 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-04 06:00:25;2026-12-04;6;Friday;Ex 614 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-04 06:00:25;2026-12-04;6;Friday;Ex 620 TATRAN;Žilina predmestie;mešká 7 min.;7
+2026-12-04 06:00:25;2026-12-04;6;Friday;RJ 1021 REGIOJETsmer Košice;Východnáprešiel stanicou pred 6 min.;+ 104 minút= 1 hod, 44 min.;164
+2026-12-04 06:00:25;2026-12-04;6;Friday;RJ 1008 REGIOJETsmer Čadca št. hr. - Praha-Malešice;Výh. Lučivnáprešiel stanicou pred 6 min.;+ 36 minút;36
+2026-12-04 06:00:25;2026-12-04;6;Friday;Os 7803smer Košice;Spišské Vlachyodišiel teraz;+ 20 minút;20
+2026-12-04 06:00:25;2026-12-04;6;Friday;REx 1761smer Košice;Kysakodišiel pred 3 min.;+ 17 minút;17
+2026-12-04 06:00:25;2026-12-04;6;Friday;REx 7701smer Bratislava-Petržalka;Bratislava-Petržalkateraz;+ 16 minút;16
+2026-12-04 06:00:25;2026-12-04;6;Friday;R 10703 POVAŽANsmer Púchov;Leopoldovodišiel teraz;+ 16 minút;16
+2026-12-04 06:00:25;2026-12-04;6;Friday;Ex 600 TATRANsmer Bratislava hlavná stanica;Svitprešiel stanicou pred 2 min.;+ 16 minút;16
+2026-12-04 06:00:25;2026-12-04;6;Friday;mešká do 5 minút;138;85.19 %;85
+2026-12-04 06:00:25;2026-12-04;6;Friday;mešká 5-14 minút;17;10.49 %;10
+2026-12-04 06:00:25;2026-12-04;6;Friday;mešká 15-29 minút;5;3.09 %;3
+2026-12-04 06:00:25;2026-12-04;6;Friday;mešká 30-59 minút;1;0.62 %;0
+2026-12-04 06:00:25;2026-12-04;6;Friday;mešká 60 a viac minút;1;0.62 %;0
