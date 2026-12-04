@@ -132248,3 +132248,25 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-04 06:50:23;2026-12-04;6;Friday;mešká 15-29 minút;7;4.02 %;4
 2026-12-04 06:50:23;2026-12-04;6;Friday;mešká 30-59 minút;2;1.15 %;1
 2026-12-04 06:50:23;2026-12-04;6;Friday;mešká 60 a viac minút;1;0.57 %;0
+2026-12-04 07:00:20;2026-12-04;7;Friday;Ex 610 TATRAN;Bratislava hlavná stanica;v cieli meškal 31 min.;31
+2026-12-04 07:00:20;2026-12-04;7;Friday;Ex 621 TATRAN;Košice;v cieli meškal 12 min.;12
+2026-12-04 07:00:20;2026-12-04;7;Friday;Ex 618 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-04 07:00:20;2026-12-04;7;Friday;Ex 614 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-04 07:00:20;2026-12-04;7;Friday;Ex 620 TATRAN;Žilina predmestie;mešká 7 min.;7
+2026-12-04 07:00:20;2026-12-04;7;Friday;RJ 1021 REGIOJETsmer Košice;Spišská Nová Vesodišiel pred 13 min.;+ 108 minút= 1 hod, 48 min.;168
+2026-12-04 07:00:20;2026-12-04;7;Friday;RJ 1008 REGIOJETsmer Čadca št. hr. - Praha-Malešice;Ľubochňaprešiel stanicou pred 2 min.;+ 38 minút;38
+2026-12-04 07:00:20;2026-12-04;7;Friday;R 960 ZAKARPATIAsmer Čierna nad Tisou št. hr. - MUKACEVO;Kuzmiceprešiel stanicou teraz;+ 34 minút;34
+2026-12-04 07:00:20;2026-12-04;7;Friday;Ex 502 KRIVÁŇsmer Bratislava hlavná stanica;Výh. Letanovceprešiel stanicou teraz;+ 26 minút;26
+2026-12-04 07:00:20;2026-12-04;7;Friday;Os 7803smer Košice;Košiceprišiel pred 7 min.;v cieli+ 20 minút;20
+2026-12-04 07:00:20;2026-12-04;7;Friday;Os 8502smer Prešov;Drienovská Nová Vesodišiel pred 9 min.;+ 20 minút;20
+2026-12-04 07:00:20;2026-12-04;7;Friday;Os 7807smer Košice;Výh. Gánovceprešiel stanicou pred 4 min.;+ 18 minút;18
+2026-12-04 07:00:20;2026-12-04;7;Friday;Ex 600 TATRANsmer Bratislava hlavná stanica;Ružomberokodišiel pred 5 min.;+ 18 minút;18
+2026-12-04 07:00:20;2026-12-04;7;Friday;Os 7802smer Svit;Markušovceodišiel pred 3 min.;+ 18 minút;18
+2026-12-04 07:00:20;2026-12-04;7;Friday;Os 740 BOJNICEsmer Bratislava-Nové Mesto;Pezinokodišiel teraz;+ 16 minút;16
+2026-12-04 07:00:20;2026-12-04;7;Friday;R 10703 POVAŽANsmer Púchov;Ilavaprišiel teraz;+ 16 minút;16
+2026-12-04 07:00:20;2026-12-04;7;Friday;REx 1763smer Košice;Malá Lodinaprešiel stanicou pred 5 min.;+ 15 minút;15
+2026-12-04 07:00:20;2026-12-04;7;Friday;mešká do 5 minút;137;76.54 %;76
+2026-12-04 07:00:20;2026-12-04;7;Friday;mešká 5-14 minút;30;16.76 %;16
+2026-12-04 07:00:20;2026-12-04;7;Friday;mešká 15-29 minút;9;5.03 %;5
+2026-12-04 07:00:20;2026-12-04;7;Friday;mešká 30-59 minút;2;1.12 %;1
+2026-12-04 07:00:20;2026-12-04;7;Friday;mešká 60 a viac minút;1;0.56 %;0
