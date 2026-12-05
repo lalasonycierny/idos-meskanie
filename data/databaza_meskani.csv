@@ -136230,3 +136230,19 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-05 08:00:16;2026-12-05;8;Saturday;mešká 15-29 minút;3;2.44 %;2
 2026-12-05 08:00:16;2026-12-05;8;Saturday;mešká 30-59 minút;3;2.44 %;2
 2026-12-05 08:00:16;2026-12-05;8;Saturday;mešká 60 a viac minút;1;0.81 %;0
+2026-12-05 08:10:19;2026-12-05;8;Saturday;Ex 610 TATRAN;Bratislava hlavná stanica;v cieli meškal 47 min.;47
+2026-12-05 08:10:19;2026-12-05;8;Saturday;Ex 621 TATRAN;Košice;v cieli meškal 15 min.;15
+2026-12-05 08:10:19;2026-12-05;8;Saturday;Ex 618 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-05 08:10:19;2026-12-05;8;Saturday;Ex 614 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-05 08:10:19;2026-12-05;8;Saturday;Ex 620 TATRAN;Bratislava hlavná stanica;v cieli meškal 13 min.;13
+2026-12-05 08:10:19;2026-12-05;8;Saturday;EN 477 METROPOLsmer Štúrovo št. hr. - Budapest-Nyugati;Galantaprešiel stanicou pred 2 min.;+ 95 minút= 1 hod, 35 min.;155
+2026-12-05 08:10:19;2026-12-05;8;Saturday;RJ 1008 REGIOJETsmer Čadca št. hr. - Praha-Malešice;Čadca št. hr.teraz;v cieli+ 42 minút;42
+2026-12-05 08:10:19;2026-12-05;8;Saturday;Os 3207smer Púchov;Púchovteraz;+ 42 minút;42
+2026-12-05 08:10:19;2026-12-05;8;Saturday;Ex 652 TATRANsmer Bratislava hlavná stanica;Bratislava hlavná stanicaprišiel teraz;v cieli+ 25 minút;25
+2026-12-05 08:10:19;2026-12-05;8;Saturday;RJ 1222 REGIOJETsmer Čierna nad Tisou št. hr.;Veľký Horešprešiel stanicou teraz;+ 22 minút;22
+2026-12-05 08:10:19;2026-12-05;8;Saturday;Os 8808smer Košice;Slovenské Nové Mestoodišiel pred 10 min.;+ 15 minút;15
+2026-12-05 08:10:19;2026-12-05;8;Saturday;mešká do 5 minút;95;73.64 %;73
+2026-12-05 08:10:19;2026-12-05;8;Saturday;mešká 5-14 minút;28;21.71 %;21
+2026-12-05 08:10:19;2026-12-05;8;Saturday;mešká 15-29 minút;3;2.33 %;2
+2026-12-05 08:10:19;2026-12-05;8;Saturday;mešká 30-59 minút;2;1.55 %;1
+2026-12-05 08:10:19;2026-12-05;8;Saturday;mešká 60 a viac minút;1;0.78 %;0
