@@ -138169,3 +138169,33 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-05 23:40:17;2026-12-05;23;Saturday;mešká 15-29 minút;11;18.64 %;18
 2026-12-05 23:40:17;2026-12-05;23;Saturday;mešká 30-59 minút;6;10.17 %;10
 2026-12-05 23:40:17;2026-12-05;23;Saturday;mešká 60 a viac minút;4;6.78 %;6
+2026-12-05 23:50:25;2026-12-05;23;Saturday;Ex 610 TATRAN;Bratislava hlavná stanica;v cieli meškal 2 min.;2
+2026-12-05 23:50:25;2026-12-05;23;Saturday;Ex 621 TATRAN;Košice;v cieli meškal 14 min.;14
+2026-12-05 23:50:25;2026-12-05;23;Saturday;Ex 618 TATRAN;Bratislava hlavná stanica;v cieli meškal 3 min.;3
+2026-12-05 23:50:25;2026-12-05;23;Saturday;Ex 614 TATRAN;Bratislava hlavná stanica;v cieli meškal 14 min.;14
+2026-12-05 23:50:25;2026-12-05;23;Saturday;Ex 620 TATRAN;Bratislava hlavná stanica;v cieli meškal 15 min.;15
+2026-12-05 23:50:25;2026-12-05;23;Saturday;EC 189 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 609 minút= 10 hod, 9 min.;1209
+2026-12-05 23:50:25;2026-12-05;23;Saturday;EC 191 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 489 minút= 8 hod, 9 min.;969
+2026-12-05 23:50:25;2026-12-05;23;Saturday;EC 193 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 369 minút= 6 hod, 9 min.;729
+2026-12-05 23:50:25;2026-12-05;23;Saturday;R 924 GEMERANsmer Zvolen osobná stanica;Zvolen osobná stanicapred 3 min.;v cieli+ 76 minút= 1 hod, 16 min.;136
+2026-12-05 23:50:25;2026-12-05;23;Saturday;Os 7336smer Banská Bystrica;Zvolen osobná stanicateraz;+ 75 minút= 1 hod, 15 min.;135
+2026-12-05 23:50:25;2026-12-05;23;Saturday;Os 7856smer Liptovský Mikuláš;Štrbapred 11 min.;+ 46 minút;46
+2026-12-05 23:50:25;2026-12-05;23;Saturday;RJ 1020 REGIOJETsmer Čadca št. hr. - Praha-Malešice;Výh. Lučivnáprešiel stanicou pred 3 min.;+ 39 minút;39
+2026-12-05 23:50:25;2026-12-05;23;Saturday;EC 283 Metropolitan Slovenská strelasmer Nové Zámky;Nové Zámkypred 10 min.;v cieli+ 36 minút;36
+2026-12-05 23:50:25;2026-12-05;23;Saturday;R 10736 POVAŽANsmer Bratislava hlavná stanica;Bratislava hlavná stanicateraz;v cieli+ 35 minút;35
+2026-12-05 23:50:25;2026-12-05;23;Saturday;R 680 ZEMPLÍNsmer Bratislava hlavná stanica;Košiceprišiel pred 3 min.;+ 28 minút;28
+2026-12-05 23:50:25;2026-12-05;23;Saturday;Os 8937smer Medzilaborce mesto;Koškovceodišiel pred 8 min.;+ 28 minút;28
+2026-12-05 23:50:25;2026-12-05;23;Saturday;Os 5138smer Nitra;Bánovodišiel teraz;+ 27 minút;27
+2026-12-05 23:50:25;2026-12-05;23;Saturday;Os 8337smer Stará Ľubovňa;Studený Potokodišiel pred 6 min.;+ 26 minút;26
+2026-12-05 23:50:25;2026-12-05;23;Saturday;Os 3038smer Bratislava hlavná stanica;Bratislava hlavná stanicaprišiel teraz;v cieli+ 22 minút;22
+2026-12-05 23:50:25;2026-12-05;23;Saturday;REx 1939smer Humenné;Ruskovprešiel stanicou pred 7 min.;+ 20 minút;20
+2026-12-05 23:50:25;2026-12-05;23;Saturday;Os 8537smer Čierna nad Tisou;Nižná Myšľaodišiel pred 5 min.;+ 20 minút;20
+2026-12-05 23:50:25;2026-12-05;23;Saturday;Os 9436smer Humenné;Humennéprišiel pred 5 min.;v cieli+ 20 minút;20
+2026-12-05 23:50:25;2026-12-05;23;Saturday;Os 9437smer Stakčín;Stakčínprišiel pred 5 min.;v cieli+ 20 minút;20
+2026-12-05 23:50:25;2026-12-05;23;Saturday;Ex 631 TATRANsmer Košice;Výh. Ružínprešiel stanicou teraz;+ 18 minút;18
+2026-12-05 23:50:25;2026-12-05;23;Saturday;Os 7436smer Nálepkovo;Nálepkovoprišiel pred 8 min.;v cieli+ 15 minút;15
+2026-12-05 23:50:25;2026-12-05;23;Saturday;mešká do 5 minút;17;36.17 %;36
+2026-12-05 23:50:25;2026-12-05;23;Saturday;mešká 5-14 minút;10;21.28 %;21
+2026-12-05 23:50:25;2026-12-05;23;Saturday;mešká 15-29 minút;11;23.40 %;23
+2026-12-05 23:50:25;2026-12-05;23;Saturday;mešká 30-59 minút;4;8.51 %;8
+2026-12-05 23:50:25;2026-12-05;23;Saturday;mešká 60 a viac minút;5;10.64 %;10
