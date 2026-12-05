@@ -136182,3 +136182,18 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-05 07:30:14;2026-12-05;7;Saturday;mešká 15-29 minút;1;0.83 %;0
 2026-12-05 07:30:14;2026-12-05;7;Saturday;mešká 30-59 minút;2;1.65 %;1
 2026-12-05 07:30:14;2026-12-05;7;Saturday;mešká 60 a viac minút;1;0.83 %;0
+2026-12-05 07:40:15;2026-12-05;7;Saturday;Ex 610 TATRAN;Bratislava hlavná stanica;v cieli meškal 47 min.;47
+2026-12-05 07:40:15;2026-12-05;7;Saturday;Ex 621 TATRAN;Košice;v cieli meškal 15 min.;15
+2026-12-05 07:40:15;2026-12-05;7;Saturday;Ex 618 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-05 07:40:15;2026-12-05;7;Saturday;Ex 614 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-05 07:40:15;2026-12-05;7;Saturday;Ex 620 TATRAN;Bratislava hlavná stanica;v cieli meškal 13 min.;13
+2026-12-05 07:40:15;2026-12-05;7;Saturday;EN 477 METROPOLsmer Štúrovo št. hr. - Budapest-Nyugati;Bratislava hlavná stanicaodišiel pred 2 min.;+ 92 minút= 1 hod, 32 min.;152
+2026-12-05 07:40:15;2026-12-05;7;Saturday;RJ 1008 REGIOJETsmer Čadca št. hr. - Praha-Malešice;Budatín odb.prešiel stanicou pred 2 min.;+ 41 minút;41
+2026-12-05 07:40:15;2026-12-05;7;Saturday;REx 2504smer Bratislava hlavná stanica;Devínska Nová Vesodišiel pred 2 min.;+ 38 minút;38
+2026-12-05 07:40:15;2026-12-05;7;Saturday;Ex 652 TATRANsmer Bratislava hlavná stanica;Trnava nákladná stanicaprešiel stanicou pred 2 min.;+ 28 minút;28
+2026-12-05 07:40:15;2026-12-05;7;Saturday;RJ 1222 REGIOJETsmer Čierna nad Tisou št. hr.;Kuzmiceprešiel stanicou teraz;+ 16 minút;16
+2026-12-05 07:40:15;2026-12-05;7;Saturday;mešká do 5 minút;100;79.37 %;79
+2026-12-05 07:40:15;2026-12-05;7;Saturday;mešká 5-14 minút;21;16.67 %;16
+2026-12-05 07:40:15;2026-12-05;7;Saturday;mešká 15-29 minút;2;1.59 %;1
+2026-12-05 07:40:15;2026-12-05;7;Saturday;mešká 30-59 minút;2;1.59 %;1
+2026-12-05 07:40:15;2026-12-05;7;Saturday;mešká 60 a viac minút;1;0.79 %;0
