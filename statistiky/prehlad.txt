@@ -1,36 +1,36 @@
 KOMPLETNÁ ŠTATISTIKA MEŠKANÍ VLAKOV
-Obdobie: 2026-10-23 08:57 – 2026-12-05 07:10
+Obdobie: 2026-10-23 08:57 – 2026-12-05 07:20
 
 === ZÁKLADNÉ ČÍSLA ===
-Meraní celkom: 136 154
-Snímok stránky: 4 898
+Meraní celkom: 136 169
+Snímok stránky: 4 899
 Dní s dátami: 37 z 44
 Unikátnych vlakov: 1560
 Unikátnych staníc: 6910
-Priemerné meškanie: 94.00 min
+Priemerné meškanie: 93.99 min
 Medián: 23.0 min
 P90: 147.0 min
 P95: 517.0 min
-P99: 1356.5 min
+P99: 1356.3 min
 Maximum: 2780 min
 Podiel meškajúcich (>0): 94.5 %
 Meškanie nad 5 min: 86.8 %
 Meškanie nad 15 min: 73.1 %
 Meškanie nad 60 min: 18.05 %
-Smerodajná odchýlka: 255.33 min
+Smerodajná odchýlka: 255.31 min
 
 === ZISTENIA A TRENDY ===
 • Najhoršia hodina: 1:00 (priemer 256.13 min)
 • Najlepšia hodina: 15:00 (priemer 48.46 min)
 • Najhorší deň v týždni: Streda (125.60 min)
 • Najlepší deň v týždni: Nedeľa (74.35 min)
-• Víkend vs. pracovný deň: 84.57 vs. 96.91 min
-• Najhorší deň: 2026-12-05 (197.84 min)
+• Víkend vs. pracovný deň: 84.55 vs. 96.91 min
+• Najhorší deň: 2026-12-05 (194.31 min)
 • Najlepší deň: 2026-10-25 (56.87 min)
-• Lineárny trend: situácia sa zhoršuje o 21.15 min / 30 dní
+• Lineárny trend: situácia sa zhoršuje o 20.79 min / 30 dní
 • Korelácia čas ↔ priemerné meškanie: +0.29
-• Posledných 7 dní: 101.01 min vs. predošlých 7 dní: 89.98 min (+12.3 %)
-• Posledných 30 dní: 95.85 min vs. predošlých 30 dní: 86.58 min (+10.7 %)
+• Posledných 7 dní: 100.97 min vs. predošlých 7 dní: 89.98 min (+12.2 %)
+• Posledných 30 dní: 95.84 min vs. predošlých 30 dní: 86.58 min (+10.7 %)
 • Korelácia hodina dňa ↔ meškanie: -0.07
 • Top 10 % staníc (691) tvorí 88.1 % všetkých minút meškania
 
@@ -41,18 +41,18 @@ Percentil  Minuty
       P75   44.00
       P90  147.00
       P95  517.00
-      P99 1356.47
+      P99 1356.32
     P99.9 2296.00
 
 === ROZDELENIE PODĽA ZÁVAŽNOSTI ===
            Zaznamov  Podiel_%
 Kategoria                    
-Včas (0)       7527      5.53
-1–5 min       10433      7.66
-6–15 min      18599     13.66
-16–30 min     49534     36.38
-31–60 min     25485     18.72
-60+ min       24576     18.05
+Včas (0)       7531      5.53
+1–5 min       10434      7.66
+6–15 min      18602     13.66
+16–30 min     49537     36.38
+31–60 min     25487     18.72
+60+ min       24578     18.05
 
 === PODĽA HODINY ===
         Zaznamov  Priemer  Median     P90   Max     Std  Meskaju_pct  Nad5_pct  Nad15_pct  Nad60_pct
@@ -64,7 +64,7 @@ Hodina
 4           2913   174.37    15.0   975.0  2321  429.71        84.62     66.74      49.40      25.61
 5           3623   135.97    19.0   138.8  2441  390.42        88.71     74.11      57.77      20.45
 6           4115    72.25    20.0    82.0  2561  283.42        90.38     79.00      64.28      14.75
-7           4952    62.51    21.0    76.0  2667  249.77        92.85     84.01      70.66      13.23
+7           4967    62.41    21.0    76.0  2667  249.41        92.79     83.95      70.59      13.23
 8           5398    55.86    22.0    76.0  2780  215.03        93.78     86.83      73.40      12.73
 9           6620    50.69    22.0    89.0  2779  171.35        95.76     88.49      74.15      11.96
 10          7160    54.43    23.0   127.0  2520  164.79        96.45     90.53      77.40      14.75
@@ -90,14 +90,14 @@ Utorok       21740    96.22    24.0  170.0  2085  235.73        95.49     88.06 
 Streda       21860   125.60    25.0  163.1  2779  339.77        94.70     87.47      74.82      23.59
 Štvrtok      20749    79.38    23.0  135.0  1707  200.47        93.99     88.50      75.24      18.83
 Piatok       23909    95.10    22.0  146.0  2780  266.89        96.09     89.27      74.66      16.14
-Sobota       17037    93.62    21.0  140.4  2542  269.33        93.29     84.62      66.63      16.16
+Sobota       17052    93.57    21.0  140.0  2542  269.23        93.27     84.61      66.61      16.16
 Nedeľa       15077    74.35    21.0  132.0  1491  195.92        92.72     82.95      67.98      14.65
 
 === PODĽA ČASTI DŇA ===
                                Zaznamov  Priemer  Median     P90   Max     Std  Meskaju_pct  Nad5_pct  Nad15_pct  Nad60_pct
 Cast_dna                                                                                                                   
 Noc (0–5)                         20277   207.44    23.0  1087.0  2441  437.59        87.34     79.36      62.25      26.98
-Ranná špička (6–9)                21085    59.00    21.0    79.0  2780  226.80        93.52     85.16      71.21      13.00
+Ranná špička (6–9)                21100    58.98    21.0    79.0  2780  226.72        93.50     85.15      71.19      13.00
 Dopoludnie/popoludnie (10–15)     40830    50.79    22.0   122.0  2542  143.50        96.19     88.23      75.45      13.90
 Popoludňajšia špička (16–19)      27532    69.68    23.0   152.0  2096  154.99        96.03     87.68      75.89      17.42
 Večer (20–23)                     26430   126.96    25.0   487.0  2545  275.02        96.43     90.74      76.64      22.30
@@ -106,16 +106,16 @@ Večer (20–23)                     26430   126.96    25.0   487.0  2545  275.0
            Zaznamov  Priemer  Median     P90   Max     Std  Meskaju_pct  Nad5_pct  Nad15_pct  Nad60_pct
 Typ_vlaku                                                                                              
 EC            10539   511.44   389.0  1228.0  2539  470.27       100.00    100.00      98.11      69.84
-REX            7078   134.53    27.0   273.0  2579  353.43       100.00    100.00      93.26      20.75
+REX            7079   134.51    27.0   273.0  2579  353.40       100.00    100.00      93.26      20.75
 OS            33243   106.94    24.0   142.0  2780  313.64       100.00    100.00      90.62      14.64
-RJ             4183    77.32    35.0   166.0  1253  117.12       100.00    100.00      96.03      24.86
-EN             1398    62.87    28.0   149.3   486   82.38       100.00    100.00      92.63      20.53
+RJ             4184    77.31    35.0   166.0  1253  117.10       100.00    100.00      96.03      24.86
+EN             1399    62.93    28.0   149.2   486   82.38       100.00    100.00      92.64      20.59
 SC              993    50.25    29.0   129.0   257   51.89       100.00    100.00      95.17      17.02
 R             11351    49.92    28.0   132.0   873   62.50       100.00    100.00      93.77      15.13
 RA             2611    47.84    26.0   132.0   276   54.36       100.00    100.00      93.26      14.55
-EX            39953    31.55    19.0    71.0   606   44.20        87.32     77.98      59.06      11.50
+EX            39960    31.54    19.0    71.0   606   44.20        87.31     77.98      59.06      11.49
 ZR              370    26.10    23.0    41.1    54    9.20       100.00    100.00      97.57       0.00
-MEŠKÁ         24435    19.56     9.0    62.0   100   23.25        89.94     62.50      37.79      11.03
+MEŠKÁ         24440    19.56     9.0    62.0   100   23.25        89.93     62.50      37.79      11.03
 
 === TOP 25 NAJHORŠÍCH STANÍC ===
                                            Zaznamov  Priemer  Median     P90   Max     Std  Meskaju_pct  Nad5_pct  Nad15_pct  Nad60_pct
