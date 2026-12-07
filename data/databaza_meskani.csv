@@ -140202,3 +140202,25 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-07 17:50:17;2026-12-07;17;Monday;mešká 15-29 minút;6;3.90 %;3
 2026-12-07 17:50:17;2026-12-07;17;Monday;mešká 30-59 minút;3;1.95 %;1
 2026-12-07 17:50:17;2026-12-07;17;Monday;mešká 60 a viac minút;2;1.30 %;1
+2026-12-07 18:00:15;2026-12-07;18;Monday;Ex 610 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-07 18:00:15;2026-12-07;18;Monday;Ex 621 TATRAN;Spišská Nová Ves;ide načas;0
+2026-12-07 18:00:15;2026-12-07;18;Monday;Ex 618 TATRAN;Nové Mesto nad Váhom;mešká 25 min.;25
+2026-12-07 18:00:15;2026-12-07;18;Monday;Ex 614 TATRAN;Bratislava hlavná stanica;v cieli meškal 29 min.;29
+2026-12-07 18:00:15;2026-12-07;18;Monday;Ex 620 TATRAN;Žilina;mešká 13 min.;13
+2026-12-07 18:00:15;2026-12-07;18;Monday;EC 189 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 259 minút= 4 hod, 19 min.;499
+2026-12-07 18:00:15;2026-12-07;18;Monday;EC 191 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 140 minút= 2 hod, 20 min.;260
+2026-12-07 18:00:15;2026-12-07;18;Monday;SC 240 PENDOLINO KOŠIČANsmer Čadca št. hr. - Praha jih;Ružomberokprišiel teraz;+ 51 minút;51
+2026-12-07 18:00:15;2026-12-07;18;Monday;EC 281 METROPOLITANsmer Štúrovo št. hr. - Budapest-Nyugati;Kútyodišiel teraz;+ 49 minút;49
+2026-12-07 18:00:15;2026-12-07;18;Monday;Ex 624 TATRANsmer Bratislava hlavná stanica;Vydrníkprešiel stanicou pred 9 min.;+ 36 minút;36
+2026-12-07 18:00:15;2026-12-07;18;Monday;Os 7822smer Svit;Svitteraz;v cieli+ 33 minút;33
+2026-12-07 18:00:15;2026-12-07;18;Monday;EC 131 BATHORYsmer Štúrovo št. hr. - Budapest-Nyugati;Bernolákovoprešiel stanicou teraz;+ 27 minút;27
+2026-12-07 18:00:15;2026-12-07;18;Monday;Ex 618 TATRANsmer Bratislava hlavná stanica;Nové Mesto nad Váhomteraz;+ 25 minút;25
+2026-12-07 18:00:15;2026-12-07;18;Monday;EC 193 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 19 minút;19
+2026-12-07 18:00:15;2026-12-07;18;Monday;R 921 GEMERANsmer Košice;Plešivecodišiel pred 3 min.;+ 19 minút;19
+2026-12-07 18:00:15;2026-12-07;18;Monday;Os 3127smer Trenčín;Čachticeodišiel teraz;+ 19 minút;19
+2026-12-07 18:00:15;2026-12-07;18;Monday;Ex 622 TATRANsmer Bratislava hlavná stanica;Ružomberokodišiel pred 8 min.;+ 15 minút;15
+2026-12-07 18:00:15;2026-12-07;18;Monday;mešká do 5 minút;117;72.22 %;72
+2026-12-07 18:00:15;2026-12-07;18;Monday;mešká 5-14 minút;33;20.37 %;20
+2026-12-07 18:00:15;2026-12-07;18;Monday;mešká 15-29 minút;6;3.70 %;3
+2026-12-07 18:00:15;2026-12-07;18;Monday;mešká 30-59 minút;4;2.47 %;2
+2026-12-07 18:00:15;2026-12-07;18;Monday;mešká 60 a viac minút;2;1.23 %;1
