@@ -139240,3 +139240,33 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-07 12:00:21;2026-12-07;12;Monday;mešká 15-29 minút;12;8.63 %;8
 2026-12-07 12:00:21;2026-12-07;12;Monday;mešká 30-59 minút;7;5.04 %;5
 2026-12-07 12:00:21;2026-12-07;12;Monday;mešká 60 a viac minút;1;0.72 %;0
+2026-12-07 12:10:34;2026-12-07;12;Monday;Ex 610 TATRAN;Kraľovany;mešká 13 min.;13
+2026-12-07 12:10:34;2026-12-07;12;Monday;Ex 621 TATRAN;Košice;v cieli meškal 11 min.;11
+2026-12-07 12:10:34;2026-12-07;12;Monday;Ex 618 TATRAN;Bratislava hlavná stanica;v cieli meškal 30 min.;30
+2026-12-07 12:10:34;2026-12-07;12;Monday;Ex 614 TATRAN;Spišské Vlachy;mešká 30 min.;30
+2026-12-07 12:10:34;2026-12-07;12;Monday;Ex 620 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-07 12:10:34;2026-12-07;12;Monday;EN 443 SLOVAKIAsmer Humenné;Kostoľany nad Hornádomprešiel stanicou pred 3 min.;+ 242 minút= 4 hod, 2 min.;482
+2026-12-07 12:10:34;2026-12-07;12;Monday;REx 7728smer Bratislava-Petržalka št. - Wien Hauptbahnhof (in Wbf;Bratislava-Petržalkateraz;+ 54 minút;54
+2026-12-07 12:10:34;2026-12-07;12;Monday;R 961smer Košice;Streda nad Bodrogomprešiel stanicou pred 10 min.;+ 37 minút;37
+2026-12-07 12:10:34;2026-12-07;12;Monday;REx 1869smer Nové Zámky;Bratislava hlavná stanicateraz;+ 37 minút;37
+2026-12-07 12:10:34;2026-12-07;12;Monday;Ex 606 TATRANsmer Bratislava hlavná stanica;Trenčianske Bohuslaviceprešiel stanicou pred 3 min.;+ 36 minút;36
+2026-12-07 12:10:34;2026-12-07;12;Monday;RJ 1012 REGIOJETsmer Čadca št. hr. - Praha-Malešice;Čadcaodišiel pred 4 min.;+ 34 minút;34
+2026-12-07 12:10:34;2026-12-07;12;Monday;REx 1952smer Lipany;Veľký Šarišodišiel pred 8 min.;+ 33 minút;33
+2026-12-07 12:10:34;2026-12-07;12;Monday;Ex 613 TATRANsmer Košice;Varínprešiel stanicou teraz;+ 32 minút;32
+2026-12-07 12:10:34;2026-12-07;12;Monday;Ex 614 TATRANsmer Bratislava hlavná stanica;Spišské Vlachyteraz;+ 30 minút;30
+2026-12-07 12:10:34;2026-12-07;12;Monday;Os 8512smer Prešov;Prešovteraz;+ 29 minút;29
+2026-12-07 12:10:34;2026-12-07;12;Monday;Ex 607 TATRANsmer Košice;Malá Lodinaprešiel stanicou teraz;+ 27 minút;27
+2026-12-07 12:10:34;2026-12-07;12;Monday;R 834 URPÍNsmer Bratislava hlavná stanica;Sládkovičovoprešiel stanicou pred 3 min.;+ 27 minút;27
+2026-12-07 12:10:34;2026-12-07;12;Monday;Os 7815smer Košice;Spišské Vlachyodišiel pred 3 min.;+ 27 minút;27
+2026-12-07 12:10:34;2026-12-07;12;Monday;R 836 URPÍNsmer Bratislava hlavná stanica;Nová Baňaodišiel pred 3 min.;+ 24 minút;24
+2026-12-07 12:10:34;2026-12-07;12;Monday;Os 2015smer Bratislava hlavná stanica;Bratislava-Lamačodišiel pred 7 min.;+ 24 minút;24
+2026-12-07 12:10:34;2026-12-07;12;Monday;Os 7915smer Trstená;Dolný Kubínteraz;+ 20 minút;20
+2026-12-07 12:10:34;2026-12-07;12;Monday;Os 5514smer Topoľčany;Veľké Uherceteraz;+ 18 minút;18
+2026-12-07 12:10:34;2026-12-07;12;Monday;EC 278 METROPOLITANsmer Kúty št. hr. - Praha jih;Odb. Močiarprešiel stanicou pred 3 min.;+ 17 minút;17
+2026-12-07 12:10:34;2026-12-07;12;Monday;Ex 604 TATRANsmer Bratislava hlavná stanica;Bratislava hlavná stanicaprišiel pred 10 min.;v cieli+ 15 minút;15
+2026-12-07 12:10:34;2026-12-07;12;Monday;Os 6215smer Lučenec;Lučenecprišiel pred 9 min.;v cieli+ 15 minút;15
+2026-12-07 12:10:34;2026-12-07;12;Monday;mešká do 5 minút;79;56.43 %;56
+2026-12-07 12:10:34;2026-12-07;12;Monday;mešká 5-14 minút;41;29.29 %;29
+2026-12-07 12:10:34;2026-12-07;12;Monday;mešká 15-29 minút;11;7.86 %;7
+2026-12-07 12:10:34;2026-12-07;12;Monday;mešká 30-59 minút;8;5.71 %;5
+2026-12-07 12:10:34;2026-12-07;12;Monday;mešká 60 a viac minút;1;0.71 %;0
