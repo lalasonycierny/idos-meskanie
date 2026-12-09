@@ -144756,3 +144756,17 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-09 01:50:18;2026-12-09;1;Wednesday;mešká 15-29 minút;2;33.33 %;33
 2026-12-09 01:50:18;2026-12-09;1;Wednesday;mešká 30-59 minút;0;0.00 %;0
 2026-12-09 01:50:18;2026-12-09;1;Wednesday;mešká 60 a viac minút;2;33.33 %;33
+2026-12-09 02:00:14;2026-12-09;2;Wednesday;Ex 610 TATRAN;Bratislava hlavná stanica;v cieli meškal 6 min.;6
+2026-12-09 02:00:14;2026-12-09;2;Wednesday;Ex 621 TATRAN;Košice;v cieli meškal 21 min.;21
+2026-12-09 02:00:14;2026-12-09;2;Wednesday;Ex 618 TATRAN;Bratislava hlavná stanica;v cieli meškal 16 min.;16
+2026-12-09 02:00:14;2026-12-09;2;Wednesday;Ex 614 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-09 02:00:14;2026-12-09;2;Wednesday;Ex 620 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-09 02:00:14;2026-12-09;2;Wednesday;EC 191 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 620 minút= 10 hod, 20 min.;1220
+2026-12-09 02:00:14;2026-12-09;2;Wednesday;EC 193 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 500 minút= 8 hod, 20 min.;980
+2026-12-09 02:00:14;2026-12-09;2;Wednesday;RJ 1020 REGIOJETsmer Čadca št. hr. - Praha-Malešice;Čadca št. hr.prišiel pred 10 min.;v cieli+ 28 minút;28
+2026-12-09 02:00:14;2026-12-09;2;Wednesday;R 680 ZEMPLÍNsmer Bratislava hlavná stanica;Kráľova Lehotaprešiel stanicou pred 2 min.;+ 19 minút;19
+2026-12-09 02:00:14;2026-12-09;2;Wednesday;mešká do 5 minút;1;16.67 %;16
+2026-12-09 02:00:14;2026-12-09;2;Wednesday;mešká 5-14 minút;1;16.67 %;16
+2026-12-09 02:00:14;2026-12-09;2;Wednesday;mešká 15-29 minút;2;33.33 %;33
+2026-12-09 02:00:14;2026-12-09;2;Wednesday;mešká 30-59 minút;0;0.00 %;0
+2026-12-09 02:00:14;2026-12-09;2;Wednesday;mešká 60 a viac minút;2;33.33 %;33
