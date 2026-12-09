@@ -145660,3 +145660,25 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-09 10:20:15;2026-12-09;10;Wednesday;mešká 15-29 minút;7;5.60 %;5
 2026-12-09 10:20:15;2026-12-09;10;Wednesday;mešká 30-59 minút;3;2.40 %;2
 2026-12-09 10:20:15;2026-12-09;10;Wednesday;mešká 60 a viac minút;2;1.60 %;1
+2026-12-09 10:30:14;2026-12-09;10;Wednesday;Ex 610 TATRAN;Vydrník;mešká 15 min.;15
+2026-12-09 10:30:14;2026-12-09;10;Wednesday;Ex 621 TATRAN;Košice;v cieli meškal 21 min.;21
+2026-12-09 10:30:14;2026-12-09;10;Wednesday;Ex 618 TATRAN;Bratislava hlavná stanica;v cieli meškal 16 min.;16
+2026-12-09 10:30:14;2026-12-09;10;Wednesday;Ex 614 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-09 10:30:14;2026-12-09;10;Wednesday;Ex 620 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-09 10:30:14;2026-12-09;10;Wednesday;REx 1949smer Košice;Kysakpred 12 min.;v cieli+ 79 minút= 1 hod, 19 min.;139
+2026-12-09 10:30:14;2026-12-09;10;Wednesday;R 961smer Košice;Čierna nad Tisouteraz;+ 73 minút= 1 hod, 13 min.;133
+2026-12-09 10:30:14;2026-12-09;10;Wednesday;REx 1948smer Lipany;Lipanyteraz;v cieli+ 33 minút;33
+2026-12-09 10:30:14;2026-12-09;10;Wednesday;ra 174 HUNGARIAsmer Kúty št. hr. - Hamburg-Altona;Bratislava hlavná stanicaprišiel teraz;+ 33 minút;33
+2026-12-09 10:30:14;2026-12-09;10;Wednesday;Os 8509smer Čierna nad Tisou;Michaľanyprišiel teraz;+ 28 minút;28
+2026-12-09 10:30:14;2026-12-09;10;Wednesday;Ex 609 TATRANsmer Košice;Kraľovanyprišiel teraz;+ 26 minút;26
+2026-12-09 10:30:14;2026-12-09;10;Wednesday;Ex 607 TATRANsmer Košice;Východnáprešiel stanicou pred 8 min.;+ 19 minút;19
+2026-12-09 10:30:14;2026-12-09;10;Wednesday;REx 1868smer Bratislava hlavná stanica;Senecodišiel pred 5 min.;+ 19 minút;19
+2026-12-09 10:30:14;2026-12-09;10;Wednesday;Os 7811smer Košice;Malá Lodinaodišiel pred 6 min.;+ 18 minút;18
+2026-12-09 10:30:14;2026-12-09;10;Wednesday;Os 7844smer Liptovský Mikuláš;Východnáodišiel teraz;+ 16 minút;16
+2026-12-09 10:30:14;2026-12-09;10;Wednesday;ra 273 METROPOLITANsmer Štúrovo št. hr. - Budapest-Nyugati;Bratislava-Vajnoryprešiel stanicou pred 2 min.;+ 15 minút;15
+2026-12-09 10:30:14;2026-12-09;10;Wednesday;Ex 610 TATRANsmer Bratislava hlavná stanica;Vydrníkprešiel stanicou teraz;+ 15 minút;15
+2026-12-09 10:30:14;2026-12-09;10;Wednesday;mešká do 5 minút;83;72.81 %;72
+2026-12-09 10:30:14;2026-12-09;10;Wednesday;mešká 5-14 minút;19;16.67 %;16
+2026-12-09 10:30:14;2026-12-09;10;Wednesday;mešká 15-29 minút;8;7.02 %;7
+2026-12-09 10:30:14;2026-12-09;10;Wednesday;mešká 30-59 minút;2;1.75 %;1
+2026-12-09 10:30:14;2026-12-09;10;Wednesday;mešká 60 a viac minút;2;1.75 %;1
