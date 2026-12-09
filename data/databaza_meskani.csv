@@ -146642,3 +146642,36 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-09 18:20:14;2026-12-09;18;Wednesday;mešká 15-29 minút;16;9.82 %;9
 2026-12-09 18:20:14;2026-12-09;18;Wednesday;mešká 30-59 minút;3;1.84 %;1
 2026-12-09 18:20:14;2026-12-09;18;Wednesday;mešká 60 a viac minút;2;1.23 %;1
+2026-12-09 18:30:14;2026-12-09;18;Wednesday;Ex 610 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-09 18:30:14;2026-12-09;18;Wednesday;Ex 621 TATRAN;Spišské Vlachy;mešká 16 min.;16
+2026-12-09 18:30:14;2026-12-09;18;Wednesday;Ex 618 TATRAN;Cífer;mešká 13 min.;13
+2026-12-09 18:30:14;2026-12-09;18;Wednesday;Ex 614 TATRAN;Bratislava hlavná stanica;v cieli meškal 2 min.;2
+2026-12-09 18:30:14;2026-12-09;18;Wednesday;Ex 620 TATRAN;Považská Bystrica;mešká 36 min.;36
+2026-12-09 18:30:14;2026-12-09;18;Wednesday;EC 189 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 289 minút= 4 hod, 49 min.;529
+2026-12-09 18:30:14;2026-12-09;18;Wednesday;EC 191 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 169 minút= 2 hod, 49 min.;289
+2026-12-09 18:30:14;2026-12-09;18;Wednesday;EC 193 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 50 minút;50
+2026-12-09 18:30:14;2026-12-09;18;Wednesday;Ex 620 TATRANsmer Bratislava hlavná stanica;Považská Bystricaodišiel pred 3 min.;+ 36 minút;36
+2026-12-09 18:30:14;2026-12-09;18;Wednesday;R 10725 POVAŽANsmer Žilina;Púchovodišiel pred 3 min.;+ 30 minút;30
+2026-12-09 18:30:14;2026-12-09;18;Wednesday;ra 272 METROPOLITANsmer Kúty št. hr. - Praha jih;Bratislava hlavná stanicaodišiel pred 3 min.;+ 27 minút;27
+2026-12-09 18:30:14;2026-12-09;18;Wednesday;REx 1880smer Bratislava hlavná stanica;Sládkovičovoodišiel pred 6 min.;+ 27 minút;27
+2026-12-09 18:30:14;2026-12-09;18;Wednesday;EC 131 BATHORYsmer Štúrovo št. hr. - Budapest-Nyugati;Palárikovoprešiel stanicou teraz;+ 25 minút;25
+2026-12-09 18:30:14;2026-12-09;18;Wednesday;Os 5927smer Levice;Čataodišiel pred 6 min.;+ 24 minút;24
+2026-12-09 18:30:14;2026-12-09;18;Wednesday;Os 5926smer Štúrovo;Čataodišiel pred 5 min.;+ 23 minút;23
+2026-12-09 18:30:14;2026-12-09;18;Wednesday;SC 240 PENDOLINO KOŠIČANsmer Čadca št. hr. - Praha jih;Budatín odb.prešiel stanicou pred 7 min.;+ 22 minút;22
+2026-12-09 18:30:14;2026-12-09;18;Wednesday;Ex 627 TATRANsmer Košice;Považská Bystricaprišiel teraz;+ 21 minút;21
+2026-12-09 18:30:14;2026-12-09;18;Wednesday;Os 8325smer Stará Ľubovňa;Stará Ľubovňaprišiel pred 11 min.;v cieli+ 19 minút;19
+2026-12-09 18:30:14;2026-12-09;18;Wednesday;Os 4528smer Trnava;Sereďodišiel teraz;+ 19 minút;19
+2026-12-09 18:30:14;2026-12-09;18;Wednesday;Os 8328smer Poprad-Tatry;Stará Ľubovňaodišiel pred 9 min.;+ 18 minút;18
+2026-12-09 18:30:14;2026-12-09;18;Wednesday;Os 1350smer Bratislava-Nové Mesto;Bratislava-Petržalkaodišiel pred 3 min.;+ 17 minút;17
+2026-12-09 18:30:14;2026-12-09;18;Wednesday;REx 1879smer Nové Zámky;Galantaprišiel pred 3 min.;+ 17 minút;17
+2026-12-09 18:30:14;2026-12-09;18;Wednesday;EC 281 METROPOLITANsmer Štúrovo št. hr. - Budapest-Nyugati;Bratislava-Vajnoryprešiel stanicou teraz;+ 16 minút;16
+2026-12-09 18:30:14;2026-12-09;18;Wednesday;Ex 526 KRIVÁŇsmer Bratislava hlavná stanica;Spišské Vlachyteraz;+ 16 minút;16
+2026-12-09 18:30:14;2026-12-09;18;Wednesday;Ex 621 TATRANsmer Košice;Spišské Vlachyteraz;+ 16 minút;16
+2026-12-09 18:30:14;2026-12-09;18;Wednesday;Os 3127smer Trenčín;Trenčín-Zlatovceprišiel pred 2 min.;+ 16 minút;16
+2026-12-09 18:30:14;2026-12-09;18;Wednesday;REx 2526smer Bratislava hlavná stanica;Bratislava hlavná stanicaprišiel pred 3 min.;v cieli+ 15 minút;15
+2026-12-09 18:30:14;2026-12-09;18;Wednesday;Os 8525smer Čierna nad Tisou;Slovenské Nové Mestoodišiel teraz;+ 15 minút;15
+2026-12-09 18:30:14;2026-12-09;18;Wednesday;mešká do 5 minút;96;62.75 %;62
+2026-12-09 18:30:14;2026-12-09;18;Wednesday;mešká 5-14 minút;34;22.22 %;22
+2026-12-09 18:30:14;2026-12-09;18;Wednesday;mešká 15-29 minút;18;11.76 %;11
+2026-12-09 18:30:14;2026-12-09;18;Wednesday;mešká 30-59 minút;3;1.96 %;1
+2026-12-09 18:30:14;2026-12-09;18;Wednesday;mešká 60 a viac minút;2;1.31 %;1
