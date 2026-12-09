@@ -144679,3 +144679,18 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-09 01:00:16;2026-12-09;1;Wednesday;mešká 15-29 minút;2;20.00 %;20
 2026-12-09 01:00:16;2026-12-09;1;Wednesday;mešká 30-59 minút;0;0.00 %;0
 2026-12-09 01:00:16;2026-12-09;1;Wednesday;mešká 60 a viac minút;4;40.00 %;40
+2026-12-09 01:10:22;2026-12-09;1;Wednesday;Ex 610 TATRAN;Bratislava hlavná stanica;v cieli meškal 6 min.;6
+2026-12-09 01:10:22;2026-12-09;1;Wednesday;Ex 621 TATRAN;Košice;v cieli meškal 21 min.;21
+2026-12-09 01:10:22;2026-12-09;1;Wednesday;Ex 618 TATRAN;Bratislava hlavná stanica;v cieli meškal 16 min.;16
+2026-12-09 01:10:22;2026-12-09;1;Wednesday;Ex 614 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-09 01:10:22;2026-12-09;1;Wednesday;Ex 620 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-09 01:10:22;2026-12-09;1;Wednesday;EC 189 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 690 minút= 11 hod, 30 min.;1350
+2026-12-09 01:10:22;2026-12-09;1;Wednesday;EC 191 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 570 minút= 9 hod, 30 min.;1110
+2026-12-09 01:10:22;2026-12-09;1;Wednesday;EC 193 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 450 minút= 7 hod, 30 min.;870
+2026-12-09 01:10:22;2026-12-09;1;Wednesday;RJ 1020 REGIOJETsmer Čadca št. hr. - Praha-Malešice;Výh. Váhprešiel stanicou pred 2 min.;+ 28 minút;28
+2026-12-09 01:10:22;2026-12-09;1;Wednesday;R 680 ZEMPLÍNsmer Bratislava hlavná stanica;Výh. Letanovceprešiel stanicou teraz;+ 22 minút;22
+2026-12-09 01:10:22;2026-12-09;1;Wednesday;mešká do 5 minút;1;14.29 %;14
+2026-12-09 01:10:22;2026-12-09;1;Wednesday;mešká 5-14 minút;1;14.29 %;14
+2026-12-09 01:10:22;2026-12-09;1;Wednesday;mešká 15-29 minút;2;28.57 %;28
+2026-12-09 01:10:22;2026-12-09;1;Wednesday;mešká 30-59 minút;0;0.00 %;0
+2026-12-09 01:10:22;2026-12-09;1;Wednesday;mešká 60 a viac minút;3;42.86 %;42
