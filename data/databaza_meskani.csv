@@ -145612,3 +145612,29 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-09 10:00:16;2026-12-09;10;Wednesday;mešká 15-29 minút;5;4.03 %;4
 2026-12-09 10:00:16;2026-12-09;10;Wednesday;mešká 30-59 minút;5;4.03 %;4
 2026-12-09 10:00:16;2026-12-09;10;Wednesday;mešká 60 a viac minút;1;0.81 %;0
+2026-12-09 10:10:24;2026-12-09;10;Wednesday;Ex 610 TATRAN;Spišské Vlachy;mešká 21 min.;21
+2026-12-09 10:10:24;2026-12-09;10;Wednesday;Ex 621 TATRAN;Košice;v cieli meškal 21 min.;21
+2026-12-09 10:10:24;2026-12-09;10;Wednesday;Ex 618 TATRAN;Bratislava hlavná stanica;v cieli meškal 16 min.;16
+2026-12-09 10:10:24;2026-12-09;10;Wednesday;Ex 614 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-09 10:10:24;2026-12-09;10;Wednesday;Ex 620 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-09 10:10:24;2026-12-09;10;Wednesday;REx 1949smer Košice;Prešovodišiel pred 7 min.;+ 80 minút= 1 hod, 20 min.;140
+2026-12-09 10:10:24;2026-12-09;10;Wednesday;R 961smer Košice;Čierna nad Tisouteraz;+ 53 minút;53
+2026-12-09 10:10:24;2026-12-09;10;Wednesday;RJ 1222 REGIOJETsmer Čierna nad Tisou št. hr.;Čierna nad Tisou št. hr.pred 5 min.;v cieli+ 35 minút;35
+2026-12-09 10:10:24;2026-12-09;10;Wednesday;ra 174 HUNGARIAsmer Kúty št. hr. - Hamburg-Altona;Sládkovičovoprešiel stanicou pred 6 min.;+ 32 minút;32
+2026-12-09 10:10:24;2026-12-09;10;Wednesday;REx 1948smer Lipany;Veľký Šarišodišiel pred 6 min.;+ 31 minút;31
+2026-12-09 10:10:24;2026-12-09;10;Wednesday;Os 8509smer Čierna nad Tisou;Ruskovodišiel pred 5 min.;+ 30 minút;30
+2026-12-09 10:10:24;2026-12-09;10;Wednesday;Ex 609 TATRANsmer Košice;Potok odb.prešiel stanicou pred 4 min.;+ 27 minút;27
+2026-12-09 10:10:24;2026-12-09;10;Wednesday;Ex 610 TATRANsmer Bratislava hlavná stanica;Spišské Vlachyodišiel pred 7 min.;+ 21 minút;21
+2026-12-09 10:10:24;2026-12-09;10;Wednesday;Os 8508smer Prešov;Prešovprišiel pred 8 min.;v cieli+ 20 minút;20
+2026-12-09 10:10:24;2026-12-09;10;Wednesday;REx 1868smer Bratislava hlavná stanica;Galantaodišiel pred 3 min.;+ 18 minút;18
+2026-12-09 10:10:24;2026-12-09;10;Wednesday;ra 273 METROPOLITANsmer Štúrovo št. hr. - Budapest-Nyugati;Devínska Nová Vesprešiel stanicou pred 4 min.;+ 16 minút;16
+2026-12-09 10:10:24;2026-12-09;10;Wednesday;Os 7811smer Košice;Krompachyodišiel pred 7 min.;+ 16 minút;16
+2026-12-09 10:10:24;2026-12-09;10;Wednesday;Os 7844smer Liptovský Mikuláš;Svitodišiel pred 3 min.;+ 15 minút;15
+2026-12-09 10:10:24;2026-12-09;10;Wednesday;Ex 607 TATRANsmer Košice;Liptovský Hrádokodišiel pred 2 min.;+ 15 minút;15
+2026-12-09 10:10:24;2026-12-09;10;Wednesday;Os 2010smer Kúty;Devínska Nová Vesodišiel pred 3 min.;+ 15 minút;15
+2026-12-09 10:10:24;2026-12-09;10;Wednesday;Os 7806smer Svit;Svitprišiel pred 5 min.;v cieli+ 15 minút;15
+2026-12-09 10:10:24;2026-12-09;10;Wednesday;mešká do 5 minút;91;71.65 %;71
+2026-12-09 10:10:24;2026-12-09;10;Wednesday;mešká 5-14 minút;20;15.75 %;15
+2026-12-09 10:10:24;2026-12-09;10;Wednesday;mešká 15-29 minút;10;7.87 %;7
+2026-12-09 10:10:24;2026-12-09;10;Wednesday;mešká 30-59 minút;5;3.94 %;3
+2026-12-09 10:10:24;2026-12-09;10;Wednesday;mešká 60 a viac minút;1;0.79 %;0
