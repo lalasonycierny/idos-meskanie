@@ -150585,3 +150585,26 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-10 23:10:24;2026-12-10;23;Thursday;mešká 15-29 minút;5;5.21 %;5
 2026-12-10 23:10:24;2026-12-10;23;Thursday;mešká 30-59 minút;3;3.13 %;3
 2026-12-10 23:10:24;2026-12-10;23;Thursday;mešká 60 a viac minút;6;6.25 %;6
+2026-12-10 23:20:21;2026-12-10;23;Thursday;Ex 610 TATRAN;Bratislava hlavná stanica;v cieli meškal 25 min.;25
+2026-12-10 23:20:21;2026-12-10;23;Thursday;Ex 621 TATRAN;Košice;v cieli meškal 9 min.;9
+2026-12-10 23:20:21;2026-12-10;23;Thursday;Ex 618 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-10 23:20:21;2026-12-10;23;Thursday;Ex 614 TATRAN;Bratislava hlavná stanica;v cieli meškal 24 min.;24
+2026-12-10 23:20:21;2026-12-10;23;Thursday;Ex 620 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-10 23:20:21;2026-12-10;23;Thursday;Os 2000smer Kúty;Malackyteraz;+ 1111 minút= 18 hod, 31 min.;2191
+2026-12-10 23:20:21;2026-12-10;23;Thursday;Os 7303smer Zvolen osobná stanica;Sliač kúpeleteraz;+ 1029 minút= 17 hod, 9 min.;2049
+2026-12-10 23:20:21;2026-12-10;23;Thursday;EC 189 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 580 minút= 9 hod, 40 min.;1120
+2026-12-10 23:20:21;2026-12-10;23;Thursday;EC 191 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 460 minút= 7 hod, 40 min.;880
+2026-12-10 23:20:21;2026-12-10;23;Thursday;EC 193 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 340 minút= 5 hod, 40 min.;640
+2026-12-10 23:20:21;2026-12-10;23;Thursday;ra 175 HUNGARIAsmer Štúrovo št. hr. - Budapest-Nyugati;Štúrovoprišiel pred 2 min.;+ 111 minút= 1 hod, 51 min.;171
+2026-12-10 23:20:21;2026-12-10;23;Thursday;REx 1764smer Poprad-Tatry;Poprad-Tatrypred 5 min.;v cieli+ 45 minút;45
+2026-12-10 23:20:21;2026-12-10;23;Thursday;Os 7856smer Liptovský Mikuláš;Poprad-Tatryteraz;+ 45 minút;45
+2026-12-10 23:20:21;2026-12-10;23;Thursday;Os 7873smer Margecany;Poprad-Tatryteraz;+ 41 minút;41
+2026-12-10 23:20:21;2026-12-10;23;Thursday;EC 283 Metropolitan Slovenská strelasmer Nové Zámky;Trnovec nad Váhomprešiel stanicou teraz;+ 31 minút;31
+2026-12-10 23:20:21;2026-12-10;23;Thursday;RJ 1020 REGIOJETsmer Čadca št. hr. - Praha-Malešice;Výh. Gánovceprešiel stanicou pred 7 min.;+ 22 minút;22
+2026-12-10 23:20:21;2026-12-10;23;Thursday;Os 2036smer Kúty;Devínska Nová Vesodišiel pred 6 min.;+ 21 minút;21
+2026-12-10 23:20:21;2026-12-10;23;Thursday;Os 8337smer Stará Ľubovňa;Poprad-Tatryteraz;+ 20 minút;20
+2026-12-10 23:20:21;2026-12-10;23;Thursday;mešká do 5 minút;57;71.25 %;71
+2026-12-10 23:20:21;2026-12-10;23;Thursday;mešká 5-14 minút;10;12.50 %;12
+2026-12-10 23:20:21;2026-12-10;23;Thursday;mešká 15-29 minút;3;3.75 %;3
+2026-12-10 23:20:21;2026-12-10;23;Thursday;mešká 30-59 minút;4;5.00 %;5
+2026-12-10 23:20:21;2026-12-10;23;Thursday;mešká 60 a viac minút;6;7.50 %;7
