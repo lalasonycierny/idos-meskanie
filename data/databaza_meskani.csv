@@ -149367,3 +149367,53 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-10 14:01:06;2026-12-10;14;Thursday;mešká 15-29 minút;10;6.41 %;6
 2026-12-10 14:01:06;2026-12-10;14;Thursday;mešká 30-59 minút;2;1.28 %;1
 2026-12-10 14:01:06;2026-12-10;14;Thursday;mešká 60 a viac minút;2;1.28 %;1
+2026-12-10 14:10:57;2026-12-10;14;Thursday;Ex 610 TATRAN;Výh. Horná Streda;mešká 31 min.;31
+2026-12-10 14:10:57;2026-12-10;14;Thursday;Ex 621 TATRAN;Veľké Kostoľany;mešká 5 min.;5
+2026-12-10 14:10:57;2026-12-10;14;Thursday;Ex 618 TATRAN;Markušovce;mešká 17 min.;17
+2026-12-10 14:10:57;2026-12-10;14;Thursday;Ex 614 TATRAN;Ľubochňa;mešká 21 min.;21
+2026-12-10 14:10:57;2026-12-10;14;Thursday;Ex 620 TATRAN;Kysak;mešká 1 min.;1
+2026-12-10 14:10:57;2026-12-10;14;Thursday;Os 2000smer Kúty;Malackyteraz;+ 561 minút= 9 hod, 21 min.;1101
+2026-12-10 14:10:57;2026-12-10;14;Thursday;Os 7303smer Zvolen osobná stanica;Sliač kúpeleteraz;+ 479 minút= 7 hod, 59 min.;899
+2026-12-10 14:10:57;2026-12-10;14;Thursday;Os 7919smer Trstená;Párnicapred 2 min.;+ 37 minút;37
+2026-12-10 14:10:57;2026-12-10;14;Thursday;Ex 610 TATRANsmer Bratislava hlavná stanica;Výh. Horná Stredaprešiel stanicou teraz;+ 31 minút;31
+2026-12-10 14:10:57;2026-12-10;14;Thursday;EC 189 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 30 minút;30
+2026-12-10 14:10:57;2026-12-10;14;Thursday;REx 2518smer Bratislava hlavná stanica;Devínska Nová Vespred 9 min.;+ 28 minút;28
+2026-12-10 14:10:57;2026-12-10;14;Thursday;R 10720 POVAŽANsmer Bratislava hlavná stanica;Trenčianske Bohuslaviceprešiel stanicou teraz;+ 23 minút;23
+2026-12-10 14:10:57;2026-12-10;14;Thursday;Os 4720smer Bratislava hlavná stanica;Galantapred 13 min.;+ 21 minút;21
+2026-12-10 14:10:57;2026-12-10;14;Thursday;Ex 614 TATRANsmer Bratislava hlavná stanica;Ľubochňaprešiel stanicou teraz;+ 21 minút;21
+2026-12-10 14:10:57;2026-12-10;14;Thursday;REx 1871smer Nové Zámky;Bernolákovoprišiel teraz;+ 19 minút;19
+2026-12-10 14:10:57;2026-12-10;14;Thursday;Os 8516smer Prešov;Prešovprišiel pred 9 min.;v cieli+ 19 minút;19
+2026-12-10 14:10:57;2026-12-10;14;Thursday;ra 277 METROPOLITANsmer Štúrovo št. hr. - Budapest-Nyugati;Devínska Nová Vesprešiel stanicou pred 2 min.;+ 19 minút;19
+2026-12-10 14:10:57;2026-12-10;14;Thursday;Os 2018smer Kúty;Devínska Nová Vesodišiel pred 3 min.;+ 17 minút;17
+2026-12-10 14:10:57;2026-12-10;14;Thursday;Ex 618 TATRANsmer Bratislava hlavná stanica;Markušovceprešiel stanicou pred 2 min.;+ 17 minút;17
+2026-12-10 14:10:57;2026-12-10;14;Thursday;REx 2519smer Devínska Nová Ves št. hr. - Wien Hauptbahnhof (in Wbf;Bratislava-Lamačprešiel stanicou teraz;+ 15 minút;15
+2026-12-10 14:10:57;2026-12-10;14;Thursday;mešká do 5 minút;119;72.12 %;72
+2026-12-10 14:10:57;2026-12-10;14;Thursday;mešká 5-14 minút;31;18.79 %;18
+2026-12-10 14:10:57;2026-12-10;14;Thursday;mešká 15-29 minút;10;6.06 %;6
+2026-12-10 14:10:57;2026-12-10;14;Thursday;mešká 30-59 minút;3;1.82 %;1
+2026-12-10 14:10:57;2026-12-10;14;Thursday;mešká 60 a viac minút;2;1.21 %;1
+2026-12-10 14:20:32;2026-12-10;14;Thursday;Ex 610 TATRAN;Veľké Kostoľany;mešká 30 min.;30
+2026-12-10 14:20:32;2026-12-10;14;Thursday;Ex 621 TATRAN;Piešťany;mešká 8 min.;8
+2026-12-10 14:20:32;2026-12-10;14;Thursday;Ex 618 TATRAN;Výh. Letanovce;mešká 9 min.;9
+2026-12-10 14:20:32;2026-12-10;14;Thursday;Ex 614 TATRAN;Kraľovany;mešká 20 min.;20
+2026-12-10 14:20:32;2026-12-10;14;Thursday;Ex 620 TATRAN;Výh. Ružín;mešká 2 min.;2
+2026-12-10 14:20:32;2026-12-10;14;Thursday;Os 2000smer Kúty;Malackyteraz;+ 571 minút= 9 hod, 31 min.;1111
+2026-12-10 14:20:32;2026-12-10;14;Thursday;Os 7303smer Zvolen osobná stanica;Sliač kúpeleteraz;+ 489 minút= 8 hod, 9 min.;969
+2026-12-10 14:20:32;2026-12-10;14;Thursday;EC 189 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 40 minút;40
+2026-12-10 14:20:32;2026-12-10;14;Thursday;Os 7919smer Trstená;Párnicapred 12 min.;+ 37 minút;37
+2026-12-10 14:20:32;2026-12-10;14;Thursday;Ex 610 TATRANsmer Bratislava hlavná stanica;Veľké Kostoľanyprešiel stanicou teraz;+ 30 minút;30
+2026-12-10 14:20:32;2026-12-10;14;Thursday;REx 1871smer Nové Zámky;Senecodišiel teraz;+ 25 minút;25
+2026-12-10 14:20:32;2026-12-10;14;Thursday;R 10720 POVAŽANsmer Bratislava hlavná stanica;Výh. Potvoriceprešiel stanicou teraz;+ 22 minút;22
+2026-12-10 14:20:32;2026-12-10;14;Thursday;Ex 614 TATRANsmer Bratislava hlavná stanica;Kraľovanyodišiel pred 6 min.;+ 20 minút;20
+2026-12-10 14:20:32;2026-12-10;14;Thursday;ra 277 METROPOLITANsmer Štúrovo št. hr. - Budapest-Nyugati;Bratislava-Lamačprešiel stanicou pred 6 min.;+ 18 minút;18
+2026-12-10 14:20:32;2026-12-10;14;Thursday;Os 2018smer Kúty;Devínska Nová Vesodišiel pred 12 min.;+ 17 minút;17
+2026-12-10 14:20:32;2026-12-10;14;Thursday;Os 2021smer Bratislava hlavná stanica;Zohorteraz;+ 16 minút;16
+2026-12-10 14:20:32;2026-12-10;14;Thursday;Os 2418smer Skalica na Slovensku;Skalica na Slovenskuteraz;+ 16 minút;16
+2026-12-10 14:20:32;2026-12-10;14;Thursday;Os 1342smer Bratislava-Nové Mesto;Rusovcepred 7 min.;+ 16 minút;16
+2026-12-10 14:20:32;2026-12-10;14;Thursday;Ex 613 TATRANsmer Košice;Markušovceteraz;+ 15 minút;15
+2026-12-10 14:20:32;2026-12-10;14;Thursday;REx 2519smer Devínska Nová Ves št. hr. - Wien Hauptbahnhof (in Wbf;Bratislava-Lamačprešiel stanicou pred 9 min.;+ 15 minút;15
+2026-12-10 14:20:32;2026-12-10;14;Thursday;mešká do 5 minút;114;72.61 %;72
+2026-12-10 14:20:32;2026-12-10;14;Thursday;mešká 5-14 minút;28;17.83 %;17
+2026-12-10 14:20:32;2026-12-10;14;Thursday;mešká 15-29 minút;10;6.37 %;6
+2026-12-10 14:20:32;2026-12-10;14;Thursday;mešká 30-59 minút;3;1.91 %;1
+2026-12-10 14:20:32;2026-12-10;14;Thursday;mešká 60 a viac minút;2;1.27 %;1
