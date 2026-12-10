@@ -150474,3 +150474,24 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-10 22:20:16;2026-12-10;22;Thursday;mešká 15-29 minút;4;4.26 %;4
 2026-12-10 22:20:16;2026-12-10;22;Thursday;mešká 30-59 minút;1;1.06 %;1
 2026-12-10 22:20:16;2026-12-10;22;Thursday;mešká 60 a viac minút;6;6.38 %;6
+2026-12-10 22:30:17;2026-12-10;22;Thursday;Ex 610 TATRAN;Bratislava hlavná stanica;v cieli meškal 25 min.;25
+2026-12-10 22:30:17;2026-12-10;22;Thursday;Ex 621 TATRAN;Košice;v cieli meškal 9 min.;9
+2026-12-10 22:30:17;2026-12-10;22;Thursday;Ex 618 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-10 22:30:17;2026-12-10;22;Thursday;Ex 614 TATRAN;Bratislava hlavná stanica;v cieli meškal 24 min.;24
+2026-12-10 22:30:17;2026-12-10;22;Thursday;Ex 620 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-10 22:30:17;2026-12-10;22;Thursday;Os 2000smer Kúty;Malackyteraz;+ 1061 minút= 17 hod, 41 min.;2081
+2026-12-10 22:30:17;2026-12-10;22;Thursday;Os 7303smer Zvolen osobná stanica;Sliač kúpeleteraz;+ 979 minút= 16 hod, 19 min.;1939
+2026-12-10 22:30:17;2026-12-10;22;Thursday;EC 189 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 530 minút= 8 hod, 50 min.;1010
+2026-12-10 22:30:17;2026-12-10;22;Thursday;EC 191 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 410 minút= 6 hod, 50 min.;770
+2026-12-10 22:30:17;2026-12-10;22;Thursday;EC 193 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 290 minút= 4 hod, 50 min.;530
+2026-12-10 22:30:17;2026-12-10;22;Thursday;ra 175 HUNGARIAsmer Štúrovo št. hr. - Budapest-Nyugati;Šaľaprešiel stanicou teraz;+ 110 minút= 1 hod, 50 min.;170
+2026-12-10 22:30:17;2026-12-10;22;Thursday;rj 167 railjet xpresssmer Bratislava hlavná stanica;Bratislava-Petržalkateraz;+ 64 minút= 1 hod, 4 min.;124
+2026-12-10 22:30:17;2026-12-10;22;Thursday;REx 1764smer Poprad-Tatry;Spišské Vlachyodišiel pred 3 min.;+ 36 minút;36
+2026-12-10 22:30:17;2026-12-10;22;Thursday;Os 7835smer Košice;Výh. Ružínprešiel stanicou teraz;+ 27 minút;27
+2026-12-10 22:30:17;2026-12-10;22;Thursday;EC 283 Metropolitan Slovenská strelasmer Nové Zámky;Bratislava hlavná stanicaprišiel pred 3 min.;+ 24 minút;24
+2026-12-10 22:30:17;2026-12-10;22;Thursday;EN 476 METROPOLsmer Kúty št. hr. - Břeclav os.n.;Devínska Nová Vesprešiel stanicou pred 2 min.;+ 15 minút;15
+2026-12-10 22:30:17;2026-12-10;22;Thursday;mešká do 5 minút;64;75.29 %;75
+2026-12-10 22:30:17;2026-12-10;22;Thursday;mešká 5-14 minút;10;11.76 %;11
+2026-12-10 22:30:17;2026-12-10;22;Thursday;mešká 15-29 minút;3;3.53 %;3
+2026-12-10 22:30:17;2026-12-10;22;Thursday;mešká 30-59 minút;1;1.18 %;1
+2026-12-10 22:30:17;2026-12-10;22;Thursday;mešká 60 a viac minút;7;8.24 %;8
