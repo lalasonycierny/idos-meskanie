@@ -150351,3 +150351,23 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-10 21:20:17;2026-12-10;21;Thursday;mešká 15-29 minút;4;3.42 %;3
 2026-12-10 21:20:17;2026-12-10;21;Thursday;mešká 30-59 minút;1;0.85 %;0
 2026-12-10 21:20:17;2026-12-10;21;Thursday;mešká 60 a viac minút;7;5.98 %;5
+2026-12-10 21:30:19;2026-12-10;21;Thursday;Ex 610 TATRAN;Bratislava hlavná stanica;v cieli meškal 25 min.;25
+2026-12-10 21:30:19;2026-12-10;21;Thursday;Ex 621 TATRAN;Košice;v cieli meškal 9 min.;9
+2026-12-10 21:30:19;2026-12-10;21;Thursday;Ex 618 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-10 21:30:19;2026-12-10;21;Thursday;Ex 614 TATRAN;Bratislava hlavná stanica;v cieli meškal 24 min.;24
+2026-12-10 21:30:19;2026-12-10;21;Thursday;Ex 620 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-10 21:30:19;2026-12-10;21;Thursday;Os 2000smer Kúty;Malackyteraz;+ 1001 minút= 16 hod, 41 min.;1961
+2026-12-10 21:30:19;2026-12-10;21;Thursday;Os 7303smer Zvolen osobná stanica;Sliač kúpeleteraz;+ 919 minút= 15 hod, 19 min.;1819
+2026-12-10 21:30:19;2026-12-10;21;Thursday;EC 189 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 470 minút= 7 hod, 50 min.;890
+2026-12-10 21:30:19;2026-12-10;21;Thursday;EC 191 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 350 minút= 5 hod, 50 min.;650
+2026-12-10 21:30:19;2026-12-10;21;Thursday;EC 193 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 230 minút= 3 hod, 50 min.;410
+2026-12-10 21:30:19;2026-12-10;21;Thursday;ra 175 HUNGARIAsmer Štúrovo št. hr. - Budapest-Nyugati;Malackyprešiel stanicou pred 7 min.;+ 116 minút= 1 hod, 56 min.;176
+2026-12-10 21:30:19;2026-12-10;21;Thursday;Os 6235smer Lučenec;Vígľašteraz;+ 40 minút;40
+2026-12-10 21:30:19;2026-12-10;21;Thursday;EN 442 SLOVAKIAsmer Čadca št. hr. - Praha jih;Košiceteraz;+ 31 minút;31
+2026-12-10 21:30:19;2026-12-10;21;Thursday;EC 283 Metropolitan Slovenská strelasmer Nové Zámky;Kútyteraz;+ 25 minút;25
+2026-12-10 21:30:19;2026-12-10;21;Thursday;Ex 627 TATRANsmer Košice;Markušovceodišiel pred 7 min.;+ 15 minút;15
+2026-12-10 21:30:19;2026-12-10;21;Thursday;mešká do 5 minút;76;67.26 %;67
+2026-12-10 21:30:19;2026-12-10;21;Thursday;mešká 5-14 minút;27;23.89 %;23
+2026-12-10 21:30:19;2026-12-10;21;Thursday;mešká 15-29 minút;2;1.77 %;1
+2026-12-10 21:30:19;2026-12-10;21;Thursday;mešká 30-59 minút;2;1.77 %;1
+2026-12-10 21:30:19;2026-12-10;21;Thursday;mešká 60 a viac minút;6;5.31 %;5
