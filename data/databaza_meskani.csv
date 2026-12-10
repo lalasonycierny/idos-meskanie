@@ -150561,3 +150561,27 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-10 23:00:20;2026-12-10;23;Thursday;mešká 15-29 minút;5;5.38 %;5
 2026-12-10 23:00:20;2026-12-10;23;Thursday;mešká 30-59 minút;2;2.15 %;2
 2026-12-10 23:00:20;2026-12-10;23;Thursday;mešká 60 a viac minút;6;6.45 %;6
+2026-12-10 23:10:24;2026-12-10;23;Thursday;Ex 610 TATRAN;Bratislava hlavná stanica;v cieli meškal 25 min.;25
+2026-12-10 23:10:24;2026-12-10;23;Thursday;Ex 621 TATRAN;Košice;v cieli meškal 9 min.;9
+2026-12-10 23:10:24;2026-12-10;23;Thursday;Ex 618 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-10 23:10:24;2026-12-10;23;Thursday;Ex 614 TATRAN;Bratislava hlavná stanica;v cieli meškal 24 min.;24
+2026-12-10 23:10:24;2026-12-10;23;Thursday;Ex 620 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-10 23:10:24;2026-12-10;23;Thursday;Os 2000smer Kúty;Malackyteraz;+ 1101 minút= 18 hod, 21 min.;2181
+2026-12-10 23:10:24;2026-12-10;23;Thursday;Os 7303smer Zvolen osobná stanica;Sliač kúpeleteraz;+ 1019 minút= 16 hod, 59 min.;1979
+2026-12-10 23:10:24;2026-12-10;23;Thursday;EC 189 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 570 minút= 9 hod, 30 min.;1110
+2026-12-10 23:10:24;2026-12-10;23;Thursday;EC 191 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 450 minút= 7 hod, 30 min.;870
+2026-12-10 23:10:24;2026-12-10;23;Thursday;EC 193 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 330 minút= 5 hod, 30 min.;630
+2026-12-10 23:10:24;2026-12-10;23;Thursday;ra 175 HUNGARIAsmer Štúrovo št. hr. - Budapest-Nyugati;Gbelceprešiel stanicou pred 2 min.;+ 112 minút= 1 hod, 52 min.;172
+2026-12-10 23:10:24;2026-12-10;23;Thursday;REx 1764smer Poprad-Tatry;Výh. Gánovceprešiel stanicou pred 2 min.;+ 44 minút;44
+2026-12-10 23:10:24;2026-12-10;23;Thursday;Os 7856smer Liptovský Mikuláš;Poprad-Tatryteraz;+ 35 minút;35
+2026-12-10 23:10:24;2026-12-10;23;Thursday;Os 7873smer Margecany;Poprad-Tatryteraz;+ 31 minút;31
+2026-12-10 23:10:24;2026-12-10;23;Thursday;EC 283 Metropolitan Slovenská strelasmer Nové Zámky;Galantaodišiel pred 4 min.;+ 29 minút;29
+2026-12-10 23:10:24;2026-12-10;23;Thursday;Os 7835smer Košice;Košiceprišiel pred 13 min.;v cieli+ 22 minút;22
+2026-12-10 23:10:24;2026-12-10;23;Thursday;RJ 1020 REGIOJETsmer Čadca št. hr. - Praha-Malešice;Vydrníkprešiel stanicou pred 3 min.;+ 19 minút;19
+2026-12-10 23:10:24;2026-12-10;23;Thursday;Os 2036smer Kúty;Bratislava-Lamačodišiel pred 7 min.;+ 19 minút;19
+2026-12-10 23:10:24;2026-12-10;23;Thursday;R 10737 POVAŽANsmer Považská Bystrica;Piešťanyodišiel pred 2 min.;+ 15 minút;15
+2026-12-10 23:10:24;2026-12-10;23;Thursday;mešká do 5 minút;66;68.75 %;68
+2026-12-10 23:10:24;2026-12-10;23;Thursday;mešká 5-14 minút;16;16.67 %;16
+2026-12-10 23:10:24;2026-12-10;23;Thursday;mešká 15-29 minút;5;5.21 %;5
+2026-12-10 23:10:24;2026-12-10;23;Thursday;mešká 30-59 minút;3;3.13 %;3
+2026-12-10 23:10:24;2026-12-10;23;Thursday;mešká 60 a viac minút;6;6.25 %;6
