@@ -150208,3 +150208,25 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-10 20:10:26;2026-12-10;20;Thursday;mešká 15-29 minút;7;5.07 %;5
 2026-12-10 20:10:26;2026-12-10;20;Thursday;mešká 30-59 minút;0;0.00 %;0
 2026-12-10 20:10:26;2026-12-10;20;Thursday;mešká 60 a viac minút;5;3.62 %;3
+2026-12-10 20:20:19;2026-12-10;20;Thursday;Ex 610 TATRAN;Bratislava hlavná stanica;v cieli meškal 25 min.;25
+2026-12-10 20:20:19;2026-12-10;20;Thursday;Ex 621 TATRAN;Košice;v cieli meškal 9 min.;9
+2026-12-10 20:20:19;2026-12-10;20;Thursday;Ex 618 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-10 20:20:19;2026-12-10;20;Thursday;Ex 614 TATRAN;Bratislava hlavná stanica;v cieli meškal 24 min.;24
+2026-12-10 20:20:19;2026-12-10;20;Thursday;Ex 620 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-10 20:20:19;2026-12-10;20;Thursday;Os 2000smer Kúty;Malackyteraz;+ 931 minút= 15 hod, 31 min.;1831
+2026-12-10 20:20:19;2026-12-10;20;Thursday;Os 7303smer Zvolen osobná stanica;Sliač kúpeleteraz;+ 849 minút= 14 hod, 9 min.;1689
+2026-12-10 20:20:19;2026-12-10;20;Thursday;EC 189 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 400 minút= 6 hod, 40 min.;760
+2026-12-10 20:20:19;2026-12-10;20;Thursday;EC 191 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 280 minút= 4 hod, 40 min.;520
+2026-12-10 20:20:19;2026-12-10;20;Thursday;EC 193 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 160 minút= 2 hod, 40 min.;280
+2026-12-10 20:20:19;2026-12-10;20;Thursday;RJ 1011 REGIOJETsmer Košice;Kysucké Nové Mestoprešiel stanicou pred 3 min.;+ 25 minút;25
+2026-12-10 20:20:19;2026-12-10;20;Thursday;RJ 1223 REGIOJETsmer Košice;Ruskovprešiel stanicou pred 2 min.;+ 23 minút;23
+2026-12-10 20:20:19;2026-12-10;20;Thursday;Ex 623 TATRANsmer Košice;Košiceprišiel pred 8 min.;v cieli+ 17 minút;17
+2026-12-10 20:20:19;2026-12-10;20;Thursday;Ex 640 TATRANsmer Žilina;Spišská Nová Vesprišiel teraz;+ 17 minút;17
+2026-12-10 20:20:19;2026-12-10;20;Thursday;Os 4931smer Štúrovo;Štúrovoprišiel pred 13 min.;v cieli+ 15 minút;15
+2026-12-10 20:20:19;2026-12-10;20;Thursday;Os 8532smer Prešov;Kuzmiceodišiel teraz;+ 15 minút;15
+2026-12-10 20:20:19;2026-12-10;20;Thursday;R 10732 POVAŽANsmer Bratislava hlavná stanica;Piešťanyodišiel teraz;+ 15 minút;15
+2026-12-10 20:20:19;2026-12-10;20;Thursday;mešká do 5 minút;93;68.89 %;68
+2026-12-10 20:20:19;2026-12-10;20;Thursday;mešká 5-14 minút;30;22.22 %;22
+2026-12-10 20:20:19;2026-12-10;20;Thursday;mešká 15-29 minút;7;5.19 %;5
+2026-12-10 20:20:19;2026-12-10;20;Thursday;mešká 30-59 minút;0;0.00 %;0
+2026-12-10 20:20:19;2026-12-10;20;Thursday;mešká 60 a viac minút;5;3.70 %;3
