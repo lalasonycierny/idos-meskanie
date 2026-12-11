@@ -153493,3 +153493,38 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-11 22:50:20;2026-12-11;22;Friday;mešká 15-29 minút;16;18.39 %;18
 2026-12-11 22:50:20;2026-12-11;22;Friday;mešká 30-59 minút;1;1.15 %;1
 2026-12-11 22:50:20;2026-12-11;22;Friday;mešká 60 a viac minút;5;5.75 %;5
+2026-12-11 23:00:24;2026-12-11;23;Friday;Ex 610 TATRAN;Bratislava hlavná stanica;v cieli meškal 16 min.;16
+2026-12-11 23:00:24;2026-12-11;23;Friday;Ex 621 TATRAN;Košice;v cieli meškal 32 min.;32
+2026-12-11 23:00:24;2026-12-11;23;Friday;Ex 618 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-11 23:00:24;2026-12-11;23;Friday;Ex 614 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-11 23:00:24;2026-12-11;23;Friday;Ex 620 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-11 23:00:24;2026-12-11;23;Friday;EC 189 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 559 minút= 9 hod, 19 min.;1099
+2026-12-11 23:00:24;2026-12-11;23;Friday;EC 191 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 439 minút= 7 hod, 19 min.;859
+2026-12-11 23:00:24;2026-12-11;23;Friday;EC 188 HORNÁDsmer Košice;Čaňateraz;+ 405 minút= 6 hod, 45 min.;765
+2026-12-11 23:00:24;2026-12-11;23;Friday;EC 193 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 319 minút= 5 hod, 19 min.;619
+2026-12-11 23:00:24;2026-12-11;23;Friday;Os 8532smer Prešov;Prešovpred 13 min.;v cieli+ 64 minút= 1 hod, 4 min.;124
+2026-12-11 23:00:24;2026-12-11;23;Friday;EN 442 SLOVAKIAsmer Čadca št. hr. - Praha jih;Kysakteraz;+ 43 minút;43
+2026-12-11 23:00:24;2026-12-11;23;Friday;Os 8537smer Čierna nad Tisou;Prešovodišiel pred 5 min.;+ 35 minút;35
+2026-12-11 23:00:24;2026-12-11;23;Friday;Os 7571smer Horná Štubňa;Príbovce-Rakovoodišiel teraz;+ 28 minút;28
+2026-12-11 23:00:24;2026-12-11;23;Friday;Ex 640 TATRANsmer Žilina;Žilinaprišiel pred 6 min.;v cieli+ 26 minút;26
+2026-12-11 23:00:24;2026-12-11;23;Friday;Ex 526 KRIVÁŇsmer Bratislava hlavná stanica;Odb. Vinohradyprešiel stanicou pred 5 min.;+ 23 minút;23
+2026-12-11 23:00:24;2026-12-11;23;Friday;REx 1974smer Lipany;Veľký Šarišodišiel pred 8 min.;+ 23 minút;23
+2026-12-11 23:00:24;2026-12-11;23;Friday;REx 1977smer Košice;Veľký Šarišodišiel pred 8 min.;+ 23 minút;23
+2026-12-11 23:00:24;2026-12-11;23;Friday;Os 5159smer Nitra;Hlohovecodišiel pred 3 min.;+ 23 minút;23
+2026-12-11 23:00:24;2026-12-11;23;Friday;Os 9237smer Bardejov;Šarišské Lúkyodišiel pred 5 min.;+ 23 minút;23
+2026-12-11 23:00:24;2026-12-11;23;Friday;Os 7436smer Nálepkovo;Margecanyteraz;+ 22 minút;22
+2026-12-11 23:00:24;2026-12-11;23;Friday;REx 1764smer Poprad-Tatry;Poprad-Tatryprišiel pred 10 min.;v cieli+ 19 minút;19
+2026-12-11 23:00:24;2026-12-11;23;Friday;Os 4537smer Galanta;Trnavaodišiel pred 5 min.;+ 18 minút;18
+2026-12-11 23:00:24;2026-12-11;23;Friday;Os 7856smer Liptovský Mikuláš;Poprad-Tatryodišiel pred 5 min.;+ 18 minút;18
+2026-12-11 23:00:24;2026-12-11;23;Friday;R 10737 POVAŽANsmer Považská Bystrica;Leopoldovodišiel teraz;+ 18 minút;18
+2026-12-11 23:00:24;2026-12-11;23;Friday;R 10736 POVAŽANsmer Bratislava hlavná stanica;Cíferodišiel pred 2 min.;+ 17 minút;17
+2026-12-11 23:00:24;2026-12-11;23;Friday;RJ 1011 REGIOJETsmer Košice;Markušovceteraz;+ 17 minút;17
+2026-12-11 23:00:24;2026-12-11;23;Friday;Os 3038smer Bratislava hlavná stanica;Trnava nákladná stanicaprešiel stanicou pred 3 min.;+ 16 minút;16
+2026-12-11 23:00:24;2026-12-11;23;Friday;Os 8533smer Čierna nad Tisou;Veľký Horešodišiel pred 2 min.;+ 16 minút;16
+2026-12-11 23:00:24;2026-12-11;23;Friday;Os 7834smer Spišská Nová Ves;Spišské Vlachyodišiel pred 14 min.;+ 16 minút;16
+2026-12-11 23:00:24;2026-12-11;23;Friday;Os 3037smer Trnava;Bratislava-Račaodišiel pred 3 min.;+ 15 minút;15
+2026-12-11 23:00:24;2026-12-11;23;Friday;mešká do 5 minút;55;59.14 %;59
+2026-12-11 23:00:24;2026-12-11;23;Friday;mešká 5-14 minút;13;13.98 %;13
+2026-12-11 23:00:24;2026-12-11;23;Friday;mešká 15-29 minút;18;19.35 %;19
+2026-12-11 23:00:24;2026-12-11;23;Friday;mešká 30-59 minút;2;2.15 %;2
+2026-12-11 23:00:24;2026-12-11;23;Friday;mešká 60 a viac minút;5;5.38 %;5
