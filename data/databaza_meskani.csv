@@ -151580,3 +151580,24 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-11 09:10:38;2026-12-11;9;Friday;mešká 15-29 minút;9;6.67 %;6
 2026-12-11 09:10:38;2026-12-11;9;Friday;mešká 30-59 minút;1;0.74 %;0
 2026-12-11 09:10:38;2026-12-11;9;Friday;mešká 60 a viac minút;2;1.48 %;1
+2026-12-11 09:20:23;2026-12-11;9;Friday;Ex 610 TATRAN;Výh. Ružín;mešká 4 min.;4
+2026-12-11 09:20:23;2026-12-11;9;Friday;Ex 621 TATRAN;Košice;v cieli meškal 9 min.;9
+2026-12-11 09:20:23;2026-12-11;9;Friday;Ex 618 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-11 09:20:23;2026-12-11;9;Friday;Ex 614 TATRAN;Bratislava hlavná stanica;v cieli meškal 24 min.;24
+2026-12-11 09:20:23;2026-12-11;9;Friday;Ex 620 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-11 09:20:23;2026-12-11;9;Friday;RJ 1222 REGIOJETsmer Čierna nad Tisou št. hr.;Čierna nad Tisouteraz;+ 88 minút= 1 hod, 28 min.;148
+2026-12-11 09:20:23;2026-12-11;9;Friday;Os 4309smer Dunajská Streda;Bratislava hlavná stanicateraz;+ 46 minút;46
+2026-12-11 09:20:23;2026-12-11;9;Friday;Os 8808smer Košice;Krásna nad Hornádomteraz;+ 39 minút;39
+2026-12-11 09:20:23;2026-12-11;9;Friday;Os 8505smer Čierna nad Tisou;Čierna nad Tisouprišiel pred 2 min.;v cieli+ 27 minút;27
+2026-12-11 09:20:23;2026-12-11;9;Friday;Os 9111smer Humenné;Šarišské Lúkyodišiel teraz;+ 26 minút;26
+2026-12-11 09:20:23;2026-12-11;9;Friday;EN 443 SLOVAKIAsmer Humenné;Košicepred 12 min.;+ 26 minút;26
+2026-12-11 09:20:23;2026-12-11;9;Friday;Os 5145smer Nitra;Zbehyodišiel pred 2 min.;+ 25 minút;25
+2026-12-11 09:20:23;2026-12-11;9;Friday;R 343 KYSUČANsmer Žilina;Čadcateraz;+ 22 minút;22
+2026-12-11 09:20:23;2026-12-11;9;Friday;Ex 609 TATRANsmer Košice;Púchovprišiel pred 2 min.;+ 20 minút;20
+2026-12-11 09:20:23;2026-12-11;9;Friday;Ex 502 KRIVÁŇsmer Bratislava hlavná stanica;Ladceprešiel stanicou pred 2 min.;+ 18 minút;18
+2026-12-11 09:20:23;2026-12-11;9;Friday;Ex 611 TATRANsmer Košice;Veľké Kostoľanyprišiel teraz;+ 15 minút;15
+2026-12-11 09:20:23;2026-12-11;9;Friday;mešká do 5 minút;84;67.74 %;67
+2026-12-11 09:20:23;2026-12-11;9;Friday;mešká 5-14 minút;29;23.39 %;23
+2026-12-11 09:20:23;2026-12-11;9;Friday;mešká 15-29 minút;8;6.45 %;6
+2026-12-11 09:20:23;2026-12-11;9;Friday;mešká 30-59 minút;2;1.61 %;1
+2026-12-11 09:20:23;2026-12-11;9;Friday;mešká 60 a viac minút;1;0.81 %;0
