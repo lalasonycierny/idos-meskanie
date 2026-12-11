@@ -153224,3 +153224,34 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-11 21:20:25;2026-12-11;21;Friday;mešká 15-29 minút;12;9.84 %;9
 2026-12-11 21:20:25;2026-12-11;21;Friday;mešká 30-59 minút;4;3.28 %;3
 2026-12-11 21:20:25;2026-12-11;21;Friday;mešká 60 a viac minút;5;4.10 %;4
+2026-12-11 21:30:23;2026-12-11;21;Friday;Ex 610 TATRAN;Bratislava hlavná stanica;v cieli meškal 16 min.;16
+2026-12-11 21:30:23;2026-12-11;21;Friday;Ex 621 TATRAN;Košice;v cieli meškal 32 min.;32
+2026-12-11 21:30:23;2026-12-11;21;Friday;Ex 618 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-11 21:30:23;2026-12-11;21;Friday;Ex 614 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-11 21:30:23;2026-12-11;21;Friday;Ex 620 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-11 21:30:23;2026-12-11;21;Friday;EC 189 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 469 minút= 7 hod, 49 min.;889
+2026-12-11 21:30:23;2026-12-11;21;Friday;EC 191 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 349 minút= 5 hod, 49 min.;649
+2026-12-11 21:30:23;2026-12-11;21;Friday;EC 188 HORNÁDsmer Košice;Čaňateraz;+ 315 minút= 5 hod, 15 min.;615
+2026-12-11 21:30:23;2026-12-11;21;Friday;EC 193 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 229 minút= 3 hod, 49 min.;409
+2026-12-11 21:30:23;2026-12-11;21;Friday;REx 1971smer Košice;Kysakodišiel pred 4 min.;+ 86 minút= 1 hod, 26 min.;146
+2026-12-11 21:30:23;2026-12-11;21;Friday;Os 8532smer Prešov;Krásna nad Hornádomteraz;+ 48 minút;48
+2026-12-11 21:30:23;2026-12-11;21;Friday;Os 7831smer Košice;Košicepred 6 min.;v cieli+ 43 minút;43
+2026-12-11 21:30:23;2026-12-11;21;Friday;REx 1970smer Lipany;Lipanyteraz;v cieli+ 33 minút;33
+2026-12-11 21:30:23;2026-12-11;21;Friday;EN 442 SLOVAKIAsmer Čadca št. hr. - Praha jih;Košiceteraz;+ 31 minút;31
+2026-12-11 21:30:23;2026-12-11;21;Friday;Os 8533smer Čierna nad Tisou;Košiceteraz;+ 30 minút;30
+2026-12-11 21:30:23;2026-12-11;21;Friday;Ex 640 TATRANsmer Žilina;Východnáprešiel stanicou teraz;+ 29 minút;29
+2026-12-11 21:30:23;2026-12-11;21;Friday;REx 1972smer Lipany;Kysakodišiel pred 3 min.;+ 28 minút;28
+2026-12-11 21:30:23;2026-12-11;21;Friday;Ex 526 KRIVÁŇsmer Bratislava hlavná stanica;Púchovprešiel stanicou pred 6 min.;+ 28 minút;28
+2026-12-11 21:30:23;2026-12-11;21;Friday;Os 4835smer Komárno;Nové Zámkyodišiel pred 5 min.;+ 22 minút;22
+2026-12-11 21:30:23;2026-12-11;21;Friday;EC 145 OSTRAVANsmer Žilina;Čadcaodišiel pred 5 min.;+ 22 minút;22
+2026-12-11 21:30:23;2026-12-11;21;Friday;ra 175 HUNGARIAsmer Štúrovo št. hr. - Budapest-Nyugati;Pribetaprešiel stanicou teraz;+ 22 minút;22
+2026-12-11 21:30:23;2026-12-11;21;Friday;Os 8333smer Stará Ľubovňa;Studený Potokodišiel pred 5 min.;+ 21 minút;21
+2026-12-11 21:30:23;2026-12-11;21;Friday;REx 1935smer Humenné;Barca St. 1prešiel stanicou pred 2 min.;+ 20 minút;20
+2026-12-11 21:30:23;2026-12-11;21;Friday;R 10734 POVAŽANsmer Bratislava hlavná stanica;Veľké Kostoľanyprešiel stanicou teraz;+ 18 minút;18
+2026-12-11 21:30:23;2026-12-11;21;Friday;Os 6432smer Moldava nad Bodvou mesto;Moldava nad Bodvou mestoprišiel pred 3 min.;v cieli+ 17 minút;17
+2026-12-11 21:30:23;2026-12-11;21;Friday;Os 3036smer Bratislava hlavná stanica;Trnavapred 5 min.;+ 16 minút;16
+2026-12-11 21:30:23;2026-12-11;21;Friday;mešká do 5 minút;66;59.46 %;59
+2026-12-11 21:30:23;2026-12-11;21;Friday;mešká 5-14 minút;24;21.62 %;21
+2026-12-11 21:30:23;2026-12-11;21;Friday;mešká 15-29 minút;11;9.91 %;9
+2026-12-11 21:30:23;2026-12-11;21;Friday;mešká 30-59 minút;5;4.50 %;4
+2026-12-11 21:30:23;2026-12-11;21;Friday;mešká 60 a viac minút;5;4.50 %;4
