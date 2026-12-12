@@ -154641,3 +154641,18 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-12 10:40:20;2026-12-12;10;Saturday;mešká 15-29 minút;2;1.64 %;1
 2026-12-12 10:40:20;2026-12-12;10;Saturday;mešká 30-59 minút;1;0.82 %;0
 2026-12-12 10:40:20;2026-12-12;10;Saturday;mešká 60 a viac minút;1;0.82 %;0
+2026-12-12 10:50:21;2026-12-12;10;Saturday;Ex 610 TATRAN;Štrba;ide načas;0
+2026-12-12 10:50:21;2026-12-12;10;Saturday;Ex 621 TATRAN;Košice;v cieli meškal 32 min.;32
+2026-12-12 10:50:21;2026-12-12;10;Saturday;Ex 618 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-12 10:50:21;2026-12-12;10;Saturday;Ex 614 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-12 10:50:21;2026-12-12;10;Saturday;Ex 620 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-12 10:50:21;2026-12-12;10;Saturday;R 961smer Košice;Čierna nad Tisouteraz;+ 93 minút= 1 hod, 33 min.;153
+2026-12-12 10:50:21;2026-12-12;10;Saturday;Os 6780smer Brezno;Breznopred 7 min.;v cieli+ 64 minút= 1 hod, 4 min.;124
+2026-12-12 10:50:21;2026-12-12;10;Saturday;Os 6783smer Tisovec;Breznoodišiel teraz;+ 60 minút= 1 hod, 0 min.;120
+2026-12-12 10:50:21;2026-12-12;10;Saturday;Ex 613 TATRANsmer Košice;Výh. Nivyprešiel stanicou pred 2 min.;+ 19 minút;19
+2026-12-12 10:50:21;2026-12-12;10;Saturday;Os 7513smer Prievidza;Príbovce-Rakovoteraz;+ 15 minút;15
+2026-12-12 10:50:21;2026-12-12;10;Saturday;mešká do 5 minút;102;83.61 %;83
+2026-12-12 10:50:21;2026-12-12;10;Saturday;mešká 5-14 minút;15;12.30 %;12
+2026-12-12 10:50:21;2026-12-12;10;Saturday;mešká 15-29 minút;2;1.64 %;1
+2026-12-12 10:50:21;2026-12-12;10;Saturday;mešká 30-59 minút;0;0.00 %;0
+2026-12-12 10:50:21;2026-12-12;10;Saturday;mešká 60 a viac minút;3;2.46 %;2
