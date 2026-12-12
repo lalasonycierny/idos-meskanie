@@ -155758,3 +155758,23 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-12 22:50:14;2026-12-12;22;Saturday;mešká 15-29 minút;6;7.32 %;7
 2026-12-12 22:50:14;2026-12-12;22;Saturday;mešká 30-59 minút;0;0.00 %;0
 2026-12-12 22:50:14;2026-12-12;22;Saturday;mešká 60 a viac minút;3;3.66 %;3
+2026-12-12 23:00:15;2026-12-12;23;Saturday;Ex 610 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-12 23:00:15;2026-12-12;23;Saturday;Ex 621 TATRAN;Košice;v cieli meškal 13 min.;13
+2026-12-12 23:00:15;2026-12-12;23;Saturday;Ex 618 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-12 23:00:15;2026-12-12;23;Saturday;Ex 614 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-12 23:00:15;2026-12-12;23;Saturday;Ex 620 TATRAN;Bratislava hlavná stanica;v cieli meškal 1 min.;1
+2026-12-12 23:00:15;2026-12-12;23;Saturday;EC 189 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 560 minút= 9 hod, 20 min.;1100
+2026-12-12 23:00:15;2026-12-12;23;Saturday;EC 191 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 440 minút= 7 hod, 20 min.;860
+2026-12-12 23:00:15;2026-12-12;23;Saturday;EC 193 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 320 minút= 5 hod, 20 min.;620
+2026-12-12 23:00:15;2026-12-12;23;Saturday;Os 7834smer Spišská Nová Ves;Spišské Vlachyteraz;+ 31 minút;31
+2026-12-12 23:00:15;2026-12-12;23;Saturday;Os 8533smer Čierna nad Tisou;Streda nad Bodrogomodišiel pred 7 min.;+ 23 minút;23
+2026-12-12 23:00:15;2026-12-12;23;Saturday;R 10739 POVAŽANsmer Nové Mesto nad Váhom;Bratislava hlavná stanicateraz;+ 20 minút;20
+2026-12-12 23:00:15;2026-12-12;23;Saturday;Ex 526 KRIVÁŇsmer Bratislava hlavná stanica;Odb. Vinohradyprešiel stanicou pred 9 min.;+ 20 minút;20
+2026-12-12 23:00:15;2026-12-12;23;Saturday;Os 7336smer Banská Bystrica;Zvolen osobná stanicaodišiel pred 3 min.;+ 20 minút;20
+2026-12-12 23:00:15;2026-12-12;23;Saturday;Os 5159smer Nitra;Hlohovecodišiel pred 7 min.;+ 19 minút;19
+2026-12-12 23:00:15;2026-12-12;23;Saturday;R 924 GEMERANsmer Zvolen osobná stanica;Zvolen osobná stanicaprišiel pred 12 min.;v cieli+ 17 minút;17
+2026-12-12 23:00:15;2026-12-12;23;Saturday;mešká do 5 minút;51;66.23 %;66
+2026-12-12 23:00:15;2026-12-12;23;Saturday;mešká 5-14 minút;16;20.78 %;20
+2026-12-12 23:00:15;2026-12-12;23;Saturday;mešká 15-29 minút;6;7.79 %;7
+2026-12-12 23:00:15;2026-12-12;23;Saturday;mešká 30-59 minút;1;1.30 %;1
+2026-12-12 23:00:15;2026-12-12;23;Saturday;mešká 60 a viac minút;3;3.90 %;3
