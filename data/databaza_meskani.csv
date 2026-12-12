@@ -153810,3 +153810,23 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-12 01:00:24;2026-12-12;1;Saturday;mešká 15-29 minút;3;25.00 %;25
 2026-12-12 01:00:24;2026-12-12;1;Saturday;mešká 30-59 minút;2;16.67 %;16
 2026-12-12 01:00:24;2026-12-12;1;Saturday;mešká 60 a viac minút;5;41.67 %;41
+2026-12-12 01:10:25;2026-12-12;1;Saturday;Ex 610 TATRAN;Bratislava hlavná stanica;v cieli meškal 16 min.;16
+2026-12-12 01:10:25;2026-12-12;1;Saturday;Ex 621 TATRAN;Košice;v cieli meškal 32 min.;32
+2026-12-12 01:10:25;2026-12-12;1;Saturday;Ex 618 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-12 01:10:25;2026-12-12;1;Saturday;Ex 614 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-12 01:10:25;2026-12-12;1;Saturday;Ex 620 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-12 01:10:25;2026-12-12;1;Saturday;EC 189 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 689 minút= 11 hod, 29 min.;1349
+2026-12-12 01:10:25;2026-12-12;1;Saturday;EC 191 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 569 minút= 9 hod, 29 min.;1109
+2026-12-12 01:10:25;2026-12-12;1;Saturday;EC 188 HORNÁDsmer Košice;Čaňateraz;+ 535 minút= 8 hod, 55 min.;1015
+2026-12-12 01:10:25;2026-12-12;1;Saturday;EC 193 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 449 minút= 7 hod, 29 min.;869
+2026-12-12 01:10:25;2026-12-12;1;Saturday;R 10739 POVAŽANsmer Trenčín;Trenčianske Bohuslaviceprešiel stanicou pred 2 min.;+ 68 minút= 1 hod, 8 min.;128
+2026-12-12 01:10:25;2026-12-12;1;Saturday;EN 442 SLOVAKIAsmer Čadca št. hr. - Praha jih;Liptovský Hrádokprešiel stanicou pred 2 min.;+ 58 minút;58
+2026-12-12 01:10:25;2026-12-12;1;Saturday;Os 8537smer Čierna nad Tisou;Veľký Horešodišiel pred 5 min.;+ 30 minút;30
+2026-12-12 01:10:25;2026-12-12;1;Saturday;R 681 ZEMPLÍNsmer Humenné;Dubnica nad Váhomprešiel stanicou teraz;+ 28 minút;28
+2026-12-12 01:10:25;2026-12-12;1;Saturday;RJ 1020 REGIOJETsmer Čadca št. hr. - Praha-Malešice;Budatín odb.prešiel stanicou pred 2 min.;+ 19 minút;19
+2026-12-12 01:10:25;2026-12-12;1;Saturday;R 680 ZEMPLÍNsmer Bratislava hlavná stanica;Vydrníkprešiel stanicou teraz;+ 17 minút;17
+2026-12-12 01:10:25;2026-12-12;1;Saturday;mešká do 5 minút;0;0.00 %;0
+2026-12-12 01:10:25;2026-12-12;1;Saturday;mešká 5-14 minút;0;0.00 %;0
+2026-12-12 01:10:25;2026-12-12;1;Saturday;mešká 15-29 minút;3;30.00 %;30
+2026-12-12 01:10:25;2026-12-12;1;Saturday;mešká 30-59 minút;2;20.00 %;20
+2026-12-12 01:10:25;2026-12-12;1;Saturday;mešká 60 a viac minút;5;50.00 %;50
