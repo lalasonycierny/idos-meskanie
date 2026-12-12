@@ -155398,3 +155398,23 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-12 19:30:22;2026-12-12;19;Saturday;mešká 15-29 minút;2;1.71 %;1
 2026-12-12 19:30:22;2026-12-12;19;Saturday;mešká 30-59 minút;1;0.85 %;0
 2026-12-12 19:30:22;2026-12-12;19;Saturday;mešká 60 a viac minút;5;4.27 %;4
+2026-12-12 19:40:17;2026-12-12;19;Saturday;Ex 610 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-12 19:40:17;2026-12-12;19;Saturday;Ex 621 TATRAN;Košice;v cieli meškal 13 min.;13
+2026-12-12 19:40:17;2026-12-12;19;Saturday;Ex 618 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-12 19:40:17;2026-12-12;19;Saturday;Ex 614 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-12 19:40:17;2026-12-12;19;Saturday;Ex 620 TATRAN;Odb. Vinohrady;mešká 3 min.;3
+2026-12-12 19:40:17;2026-12-12;19;Saturday;EC 189 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 360 minút= 6 hod, 0 min.;720
+2026-12-12 19:40:17;2026-12-12;19;Saturday;EC 191 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 240 minút= 4 hod, 0 min.;480
+2026-12-12 19:40:17;2026-12-12;19;Saturday;EC 193 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 120 minút= 2 hod, 0 min.;240
+2026-12-12 19:40:17;2026-12-12;19;Saturday;EC 281 METROPOLITANsmer Štúrovo št. hr. - Budapest-Nyugati;Galantaprešiel stanicou pred 6 min.;+ 62 minút= 1 hod, 2 min.;122
+2026-12-12 19:40:17;2026-12-12;19;Saturday;Os 8528smer Prešov;Košiceprišiel teraz;+ 49 minút;49
+2026-12-12 19:40:17;2026-12-12;19;Saturday;Ex 526 KRIVÁŇsmer Bratislava hlavná stanica;Štrbapred 6 min.;+ 25 minút;25
+2026-12-12 19:40:17;2026-12-12;19;Saturday;Os 8529smer Čierna nad Tisou;Krásna nad Hornádomodišiel pred 3 min.;+ 20 minút;20
+2026-12-12 19:40:17;2026-12-12;19;Saturday;R 924 GEMERANsmer Zvolen osobná stanica;Košiceteraz;+ 19 minút;19
+2026-12-12 19:40:17;2026-12-12;19;Saturday;Os 8532smer Prešov;Veľký Horešodišiel pred 2 min.;+ 18 minút;18
+2026-12-12 19:40:17;2026-12-12;19;Saturday;RJ 1223 REGIOJETsmer Košice;Streda nad Bodrogomprešiel stanicou pred 4 min.;+ 17 minút;17
+2026-12-12 19:40:17;2026-12-12;19;Saturday;mešká do 5 minút;95;77.87 %;77
+2026-12-12 19:40:17;2026-12-12;19;Saturday;mešká 5-14 minút;17;13.93 %;13
+2026-12-12 19:40:17;2026-12-12;19;Saturday;mešká 15-29 minút;5;4.10 %;4
+2026-12-12 19:40:17;2026-12-12;19;Saturday;mešká 30-59 minút;1;0.82 %;0
+2026-12-12 19:40:17;2026-12-12;19;Saturday;mešká 60 a viac minút;4;3.28 %;3
