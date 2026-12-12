@@ -154754,3 +154754,17 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-12 12:00:19;2026-12-12;12;Saturday;mešká 15-29 minút;1;0.80 %;0
 2026-12-12 12:00:19;2026-12-12;12;Saturday;mešká 30-59 minút;2;1.60 %;1
 2026-12-12 12:00:19;2026-12-12;12;Saturday;mešká 60 a viac minút;0;0.00 %;0
+2026-12-12 12:10:26;2026-12-12;12;Saturday;Ex 610 TATRAN;Vrútky;mešká 3 min.;3
+2026-12-12 12:10:26;2026-12-12;12;Saturday;Ex 621 TATRAN;Košice;v cieli meškal 32 min.;32
+2026-12-12 12:10:26;2026-12-12;12;Saturday;Ex 618 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-12 12:10:26;2026-12-12;12;Saturday;Ex 614 TATRAN;Spišská Nová Ves;mešká 1 min.;1
+2026-12-12 12:10:26;2026-12-12;12;Saturday;Ex 620 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-12 12:10:26;2026-12-12;12;Saturday;R 961smer Košice;Veľký Horešprešiel stanicou pred 12 min.;+ 49 minút;49
+2026-12-12 12:10:26;2026-12-12;12;Saturday;REx 2514smer Bratislava hlavná stanica;Devínska Nová Vespred 8 min.;+ 22 minút;22
+2026-12-12 12:10:26;2026-12-12;12;Saturday;Os 5713smer Hronská Dúbrava;Hronská Dúbravaprišiel pred 5 min.;v cieli+ 19 minút;19
+2026-12-12 12:10:26;2026-12-12;12;Saturday;Ex 613 TATRANsmer Košice;Vrútky nákladná stanicaprešiel stanicou pred 2 min.;+ 16 minút;16
+2026-12-12 12:10:26;2026-12-12;12;Saturday;mešká do 5 minút;108;83.72 %;83
+2026-12-12 12:10:26;2026-12-12;12;Saturday;mešká 5-14 minút;17;13.18 %;13
+2026-12-12 12:10:26;2026-12-12;12;Saturday;mešká 15-29 minút;3;2.33 %;2
+2026-12-12 12:10:26;2026-12-12;12;Saturday;mešká 30-59 minút;1;0.78 %;0
+2026-12-12 12:10:26;2026-12-12;12;Saturday;mešká 60 a viac minút;0;0.00 %;0
