@@ -154796,3 +154796,18 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-12 12:30:23;2026-12-12;12;Saturday;mešká 15-29 minút;4;3.36 %;3
 2026-12-12 12:30:23;2026-12-12;12;Saturday;mešká 30-59 minút;1;0.84 %;0
 2026-12-12 12:30:23;2026-12-12;12;Saturday;mešká 60 a viac minút;0;0.00 %;0
+2026-12-12 12:40:23;2026-12-12;12;Saturday;Ex 610 TATRAN;Žilina predmestie;mešká 3 min.;3
+2026-12-12 12:40:23;2026-12-12;12;Saturday;Ex 621 TATRAN;Košice;v cieli meškal 32 min.;32
+2026-12-12 12:40:23;2026-12-12;12;Saturday;Ex 618 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-12 12:40:23;2026-12-12;12;Saturday;Ex 614 TATRAN;Poprad-Tatry;ide načas;0
+2026-12-12 12:40:23;2026-12-12;12;Saturday;Ex 620 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-12 12:40:23;2026-12-12;12;Saturday;R 961smer Košice;Michaľanyprešiel stanicou pred 2 min.;+ 61 minút= 1 hod, 1 min.;121
+2026-12-12 12:40:23;2026-12-12;12;Saturday;REx 2514smer Bratislava hlavná stanica;Bratislava hlavná stanicaprišiel pred 8 min.;v cieli+ 22 minút;22
+2026-12-12 12:40:23;2026-12-12;12;Saturday;R 10713 POVAŽANsmer Žilina;Žilinaprišiel teraz;v cieli+ 17 minút;17
+2026-12-12 12:40:23;2026-12-12;12;Saturday;Ex 613 TATRANsmer Košice;Ružomberokodišiel pred 3 min.;+ 16 minút;16
+2026-12-12 12:40:23;2026-12-12;12;Saturday;Os 7814smer Svit;Spišské Vlachyodišiel pred 2 min.;+ 15 minút;15
+2026-12-12 12:40:23;2026-12-12;12;Saturday;mešká do 5 minút;104;83.87 %;83
+2026-12-12 12:40:23;2026-12-12;12;Saturday;mešká 5-14 minút;15;12.10 %;12
+2026-12-12 12:40:23;2026-12-12;12;Saturday;mešká 15-29 minút;4;3.23 %;3
+2026-12-12 12:40:23;2026-12-12;12;Saturday;mešká 30-59 minút;0;0.00 %;0
+2026-12-12 12:40:23;2026-12-12;12;Saturday;mešká 60 a viac minút;1;0.81 %;0
