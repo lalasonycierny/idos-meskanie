@@ -155500,3 +155500,24 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-12 20:20:20;2026-12-12;20;Saturday;mešká 15-29 minút;6;5.04 %;5
 2026-12-12 20:20:20;2026-12-12;20;Saturday;mešká 30-59 minút;1;0.84 %;0
 2026-12-12 20:20:20;2026-12-12;20;Saturday;mešká 60 a viac minút;4;3.36 %;3
+2026-12-12 20:30:24;2026-12-12;20;Saturday;Ex 610 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-12 20:30:24;2026-12-12;20;Saturday;Ex 621 TATRAN;Košice;v cieli meškal 13 min.;13
+2026-12-12 20:30:24;2026-12-12;20;Saturday;Ex 618 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-12 20:30:24;2026-12-12;20;Saturday;Ex 614 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-12 20:30:24;2026-12-12;20;Saturday;Ex 620 TATRAN;Bratislava hlavná stanica;v cieli meškal 1 min.;1
+2026-12-12 20:30:24;2026-12-12;20;Saturday;EC 189 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 410 minút= 6 hod, 50 min.;770
+2026-12-12 20:30:24;2026-12-12;20;Saturday;EC 191 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 290 minút= 4 hod, 50 min.;530
+2026-12-12 20:30:24;2026-12-12;20;Saturday;EC 193 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 170 minút= 2 hod, 50 min.;290
+2026-12-12 20:30:24;2026-12-12;20;Saturday;EC 281 METROPOLITANsmer Štúrovo št. hr. - Budapest-Nyugati;Štúrovoprišiel pred 5 min.;+ 60 minút= 1 hod, 0 min.;120
+2026-12-12 20:30:24;2026-12-12;20;Saturday;Os 8528smer Prešov;Drienovská Nová Vesodišiel pred 8 min.;+ 51 minút;51
+2026-12-12 20:30:24;2026-12-12;20;Saturday;Os 8532smer Prešov;Kuzmiceprišiel teraz;+ 28 minút;28
+2026-12-12 20:30:24;2026-12-12;20;Saturday;Ex 526 KRIVÁŇsmer Bratislava hlavná stanica;Ľubochňaprešiel stanicou pred 3 min.;+ 26 minút;26
+2026-12-12 20:30:24;2026-12-12;20;Saturday;Os 9033smer Trebišov;Michaľanyodišiel pred 3 min.;+ 24 minút;24
+2026-12-12 20:30:24;2026-12-12;20;Saturday;R 924 GEMERANsmer Zvolen osobná stanica;Výh. Tunelprešiel stanicou pred 2 min.;+ 23 minút;23
+2026-12-12 20:30:24;2026-12-12;20;Saturday;RJ 1223 REGIOJETsmer Košice;Nižná Myšľaprešiel stanicou teraz;+ 23 minút;23
+2026-12-12 20:30:24;2026-12-12;20;Saturday;Os 8529smer Čierna nad Tisou;Michaľanyodišiel pred 12 min.;+ 15 minút;15
+2026-12-12 20:30:24;2026-12-12;20;Saturday;mešká do 5 minút;74;66.67 %;66
+2026-12-12 20:30:24;2026-12-12;20;Saturday;mešká 5-14 minút;26;23.42 %;23
+2026-12-12 20:30:24;2026-12-12;20;Saturday;mešká 15-29 minút;6;5.41 %;5
+2026-12-12 20:30:24;2026-12-12;20;Saturday;mešká 30-59 minút;1;0.90 %;0
+2026-12-12 20:30:24;2026-12-12;20;Saturday;mešká 60 a viac minút;4;3.60 %;3
