@@ -155544,3 +155544,25 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-12 20:40:20;2026-12-12;20;Saturday;mešká 15-29 minút;8;6.72 %;6
 2026-12-12 20:40:20;2026-12-12;20;Saturday;mešká 30-59 minút;2;1.68 %;1
 2026-12-12 20:40:20;2026-12-12;20;Saturday;mešká 60 a viac minút;3;2.52 %;2
+2026-12-12 20:50:24;2026-12-12;20;Saturday;Ex 610 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-12 20:50:24;2026-12-12;20;Saturday;Ex 621 TATRAN;Košice;v cieli meškal 13 min.;13
+2026-12-12 20:50:24;2026-12-12;20;Saturday;Ex 618 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-12 20:50:24;2026-12-12;20;Saturday;Ex 614 TATRAN;Bratislava hlavná stanica;prišiel načas;0
+2026-12-12 20:50:24;2026-12-12;20;Saturday;Ex 620 TATRAN;Bratislava hlavná stanica;v cieli meškal 1 min.;1
+2026-12-12 20:50:24;2026-12-12;20;Saturday;EC 189 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 430 minút= 7 hod, 10 min.;850
+2026-12-12 20:50:24;2026-12-12;20;Saturday;EC 191 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 310 minút= 5 hod, 10 min.;610
+2026-12-12 20:50:24;2026-12-12;20;Saturday;EC 193 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 190 minút= 3 hod, 10 min.;370
+2026-12-12 20:50:24;2026-12-12;20;Saturday;EC 281 METROPOLITANsmer Štúrovo št. hr. - Budapest-Nyugati;Štúrovo št. hr.pred 11 min.;v cieli+ 59 minút;59
+2026-12-12 20:50:24;2026-12-12;20;Saturday;RJ 1223 REGIOJETsmer Košice;Košiceprišiel pred 5 min.;v cieli+ 26 minút;26
+2026-12-12 20:50:24;2026-12-12;20;Saturday;Os 7233smer Brezno mesto;Banská Bystricaodišiel pred 5 min.;+ 26 minút;26
+2026-12-12 20:50:24;2026-12-12;20;Saturday;Ex 526 KRIVÁŇsmer Bratislava hlavná stanica;Varínprešiel stanicou teraz;+ 25 minút;25
+2026-12-12 20:50:24;2026-12-12;20;Saturday;Os 9033smer Trebišov;Trebišovprišiel teraz;v cieli+ 24 minút;24
+2026-12-12 20:50:24;2026-12-12;20;Saturday;Os 8532smer Prešov;Ruskovodišiel pred 3 min.;+ 23 minút;23
+2026-12-12 20:50:24;2026-12-12;20;Saturday;R 924 GEMERANsmer Zvolen osobná stanica;Plešivecteraz;+ 21 minút;21
+2026-12-12 20:50:24;2026-12-12;20;Saturday;RJ 1047 REGIOJETsmer Bratislava hlavná stanica;Kútyteraz;+ 19 minút;19
+2026-12-12 20:50:24;2026-12-12;20;Saturday;Os 8529smer Čierna nad Tisou;Streda nad Bodrogomodišiel pred 9 min.;+ 19 minút;19
+2026-12-12 20:50:24;2026-12-12;20;Saturday;mešká do 5 minút;90;72.00 %;72
+2026-12-12 20:50:24;2026-12-12;20;Saturday;mešká 5-14 minút;23;18.40 %;18
+2026-12-12 20:50:24;2026-12-12;20;Saturday;mešká 15-29 minút;8;6.40 %;6
+2026-12-12 20:50:24;2026-12-12;20;Saturday;mešká 30-59 minút;1;0.80 %;0
+2026-12-12 20:50:24;2026-12-12;20;Saturday;mešká 60 a viac minút;3;2.40 %;2
