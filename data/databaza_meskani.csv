@@ -160445,3 +160445,40 @@ Timestamp;Datum;Hodina;Den_V_Tyzdnu;Vlak;Stanica_Poloha;Meskanie_Text;Meskanie_M
 2026-12-18 03:50:14;2026-12-18;3;Friday;mešká 15-29 minút;0;0.00 %;0
 2026-12-18 03:50:14;2026-12-18;3;Friday;mešká 30-59 minút;0;0.00 %;0
 2026-12-18 03:50:14;2026-12-18;3;Friday;mešká 60 a viac minút;6;30.00 %;30
+2026-12-18 04:10:18;2026-12-18;4;Friday;Ex 610 TATRAN;Bratislava hlavná stanica;v cieli meškal 16 min.;16
+2026-12-18 04:10:18;2026-12-18;4;Friday;Ex 621 TATRAN;Košice;v cieli meškal 5 min.;5
+2026-12-18 04:10:18;2026-12-18;4;Friday;Ex 618 TATRAN;Bratislava hlavná stanica;v cieli meškal 15 min.;15
+2026-12-18 04:10:18;2026-12-18;4;Friday;Ex 614 TATRAN;Bratislava hlavná stanica;v cieli meškal 21 min.;21
+2026-12-18 04:10:18;2026-12-18;4;Friday;Ex 620 TATRAN;Bratislava hlavná stanica;v cieli meškal 6 min.;6
+2026-12-18 04:10:18;2026-12-18;4;Friday;Os 4014smer Makov;Makovteraz;+ 978 minút= 16 hod, 18 min.;1938
+2026-12-18 04:10:18;2026-12-18;4;Friday;EC 189 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 861 minút= 14 hod, 21 min.;1701
+2026-12-18 04:10:18;2026-12-18;4;Friday;EC 191 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 741 minút= 12 hod, 21 min.;1461
+2026-12-18 04:10:18;2026-12-18;4;Friday;Os 5427smer Trenčianska Teplá;Trenčianska Tepláteraz;+ 675 minút= 11 hod, 15 min.;1335
+2026-12-18 04:10:18;2026-12-18;4;Friday;EC 193 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 621 minút= 10 hod, 21 min.;1221
+2026-12-18 04:10:18;2026-12-18;4;Friday;REx 7777smer Bratislava-Petržalka;Bratislava-Petržalkateraz;+ 206 minút= 3 hod, 26 min.;386
+2026-12-18 04:10:18;2026-12-18;4;Friday;R 680 ZEMPLÍNsmer Bratislava hlavná stanica;Ilavaprešiel stanicou teraz;+ 17 minút;17
+2026-12-18 04:10:18;2026-12-18;4;Friday;R 681 ZEMPLÍNsmer Humenné;Výh. Letanovceprešiel stanicou pred 6 min.;+ 17 minút;17
+2026-12-18 04:10:18;2026-12-18;4;Friday;Os 4700smer Bratislava hlavná stanica;Galantaprišiel pred 4 min.;+ 16 minút;16
+2026-12-18 04:10:18;2026-12-18;4;Friday;mešká do 5 minút;39;76.47 %;76
+2026-12-18 04:10:18;2026-12-18;4;Friday;mešká 5-14 minút;3;5.88 %;5
+2026-12-18 04:10:18;2026-12-18;4;Friday;mešká 15-29 minút;3;5.88 %;5
+2026-12-18 04:10:18;2026-12-18;4;Friday;mešká 30-59 minút;0;0.00 %;0
+2026-12-18 04:10:18;2026-12-18;4;Friday;mešká 60 a viac minút;6;11.76 %;11
+2026-12-18 04:20:14;2026-12-18;4;Friday;Ex 610 TATRAN;Bratislava hlavná stanica;v cieli meškal 16 min.;16
+2026-12-18 04:20:14;2026-12-18;4;Friday;Ex 621 TATRAN;Košice;v cieli meškal 5 min.;5
+2026-12-18 04:20:14;2026-12-18;4;Friday;Ex 618 TATRAN;Bratislava hlavná stanica;v cieli meškal 15 min.;15
+2026-12-18 04:20:14;2026-12-18;4;Friday;Ex 614 TATRAN;Bratislava hlavná stanica;v cieli meškal 21 min.;21
+2026-12-18 04:20:14;2026-12-18;4;Friday;Ex 620 TATRAN;Bratislava hlavná stanica;v cieli meškal 6 min.;6
+2026-12-18 04:20:14;2026-12-18;4;Friday;Os 4014smer Makov;Makovteraz;+ 988 minút= 16 hod, 28 min.;1948
+2026-12-18 04:20:14;2026-12-18;4;Friday;EC 189 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 871 minút= 14 hod, 31 min.;1711
+2026-12-18 04:20:14;2026-12-18;4;Friday;EC 191 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 751 minút= 12 hod, 31 min.;1471
+2026-12-18 04:20:14;2026-12-18;4;Friday;Os 5427smer Trenčianska Teplá;Trenčianska Tepláteraz;+ 685 minút= 11 hod, 25 min.;1345
+2026-12-18 04:20:14;2026-12-18;4;Friday;EC 193 HORNÁDsmer Čaňa št. hr. - Budapest-Keleti;Barcateraz;+ 631 minút= 10 hod, 31 min.;1231
+2026-12-18 04:20:14;2026-12-18;4;Friday;REx 7777smer Bratislava-Petržalka;Bratislava-Petržalkateraz;+ 216 minút= 3 hod, 36 min.;396
+2026-12-18 04:20:14;2026-12-18;4;Friday;R 681 ZEMPLÍNsmer Humenné;Markušovceprešiel stanicou teraz;+ 19 minút;19
+2026-12-18 04:20:14;2026-12-18;4;Friday;R 680 ZEMPLÍNsmer Bratislava hlavná stanica;Trenčianska Tepláodišiel pred 3 min.;+ 17 minút;17
+2026-12-18 04:20:14;2026-12-18;4;Friday;mešká do 5 minút;49;79.03 %;79
+2026-12-18 04:20:14;2026-12-18;4;Friday;mešká 5-14 minút;5;8.06 %;8
+2026-12-18 04:20:14;2026-12-18;4;Friday;mešká 15-29 minút;2;3.23 %;3
+2026-12-18 04:20:14;2026-12-18;4;Friday;mešká 30-59 minút;0;0.00 %;0
+2026-12-18 04:20:14;2026-12-18;4;Friday;mešká 60 a viac minút;6;9.68 %;9
