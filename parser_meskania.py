@@ -43,9 +43,9 @@ MAX_MESKANIE_MINUT = 600
 # Vlak vzdy zacina kategoriou a cislom, napr. "Ex 613", "REx 7725",
 # "Os 810", "RJ 1003". Suhrnne riadky zacinaju "meska ...".
 VLAK_RE = re.compile(r"^[A-Za-z]{1,3}\s+\d+")
-SUHRNNY_RE = re.compile(r"^meska\b", re.IGNORECASE)
+SUHRNNY_RE = re.compile(r"^me[sš]k[aá]\b", re.IGNORECASE)
 
-CELKOVE_MINUTY_RE = re.compile(r"(\d+)\s*minut")
+CELKOVE_MINUTY_RE = re.compile(r"(\d+)\s*min[úu]t")
 KRATKE_MINUTY_RE = re.compile(r"(\d+)\s*min\.")
 HODINY_RE = re.compile(r"(\d+)\s*hod(?:,?\s*(\d+)\s*min)?")
 
